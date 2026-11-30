@@ -1,7 +1,7 @@
 # 🌱 PIPELINE GARDEN US — Local-First (Script Production)
 
 > Sơ đồ pipeline sản xuất kịch bản YouTube kênh làm vườn US.
-> Cập nhật: 2026-11-26 (tích hợp Auto Trend Studio vào Bước 0; khóa cứng `en-US` & tắt dịch ES `translate_es: false` theo L28; thumbnail tách nền sạch ghép chữ tay/Pillow theo L29)
+> Cập nhật: 2026-11-29 (Auto Trend Studio thành đường tìm chủ đề CHÍNH, tạm ngưng do_trend.py / sinh_y.py / san-y-tuong); 2026-11-26 (tích hợp Auto Trend Studio vào Bước 0; khóa cứng `en-US` & tắt dịch ES `translate_es: false` theo L28; thumbnail tách nền sạch ghép chữ tay/Pillow theo L29)
 
 ---
 
@@ -12,13 +12,16 @@
   GIAI ĐOẠN 0 — TÌM CHỦ ĐỀ  (một đường duy nhất, 0 credit tới cổng ③)
 ═══════════════════════════════════════════════════════════════════
 
-  [0] tools/do_trend.py  (CN + giữa tuần, chạy nền ~20 phút)
-       ├─ trend 10 ngày: video đang lên + từ khoá ĐA_KENH
-       ├─ trend mùa: cùng kỳ năm ngoái (đăng trước đỉnh 2–4 tuần)
-       └─ đà kênh
-       ↓ tools/kiem_de_tai.py kiem  (CHẶN = dừng)
-       ↓ TOPIC GATE ①②③ (references/topic-gate-en.md) · ② = báo cáo trend · ③ = vidIQ keyword US
-       ↓ san-y-tuong Vòng A/B (chỉ khi chọn giữa ≥ 2 ý) · cú đánh lớn: ý từ tools/sinh_y.py
+  [0] Auto Trend Studio — dự án kenh-lam-vuon-us  (CN + T4, 0 credit)
+       │   quy trình: references/tim-chu-de-ats.md  (⏸️ do_trend.py / sinh_y.py / san-y-tuong tạm ngưng 29/11)
+       ├─ video đang lên: quet_video_moi → video_moi · danh_sach_video (outlier ≥ 2)
+       ├─ từ khoá: tu_khoa (đòn bẩy / bẫy) · lay_google_trends → xu_huong_tim_kiem
+       ├─ sức khoẻ ngách: suc_khoe_ngach · nhu cầu khán giả: cum_binh_luan
+       └─ → research/trend-ats/<YYYYMMDD>/bao-cao-ats.md (bảng ứng viên)
+       ↓ tools/kiem_de_tai.py kiem  (CHẶN = dừng · ⭐ HIT = ①)
+       ↓ TOPIC GATE ①②③ (references/topic-gate-en.md) · ② = ATS (≥ 2 kênh / Trends đang lên / độ bền mùa)
+       │   ⓑ bão hoà = chay_do_de_tai · ③ = nhu_cau_tu_khoa_vidiq (có cổng)
+       ↓ chọn giữa ≥ 2 ý: số tín hiệu → số kênh ② → độ bền → ③ · cú đánh lớn: video outlier ≥ 5 của ATS
        ↓ GATE: chọn ý → title A/B/C đều chứa từ khoá trend (~25 ký tự đầu)
 
 ═══════════════════════════════════════════════════════════════════
@@ -144,7 +147,7 @@ Tầng 2 (full audit):     youtube-garden-us Phase 2.2 — phản biện kép 3R
 
 | Bước | Skill | Trạng thái | Vai trò |
 |------|-------|-----------|---------|
-| 0 | `tools/do_trend.py` → TOPIC GATE → `san-y-tuong` | **Mới 18/11** | Một đường tìm chủ đề, 0 credit tới cổng ③ |
+| 0 | Auto Trend Studio → `kiem_de_tai.py` → TOPIC GATE | **Mới 29/11** | Một đường tìm chủ đề, 0 credit tới cổng ③ (`references/tim-chu-de-ats.md`) |
 | **R1–R3** *(lane B)* | `seed-brief.template.md` | **Mới 09/04** | Tái thẩm seed + giải phẫu lời hứa + đổi vật chủ → 🔴 GATE 0 |
 | 1 | `mkt-youtube-outline` | Mới + guardrail | Outline + 3 titles + thumbnail |
 | 1.5 | `mkt-youtube-deep-research` | Mới | 5 câu hỏi + fact-check + YMYL flag |
@@ -189,7 +192,7 @@ Tầng 2 (full audit):     youtube-garden-us Phase 2.2 — phản biện kép 3R
 | Bước | Gõ gì | Output |
 |------|-------|--------|
 | Dò trend | `dò trend` | `research/trend-us/<YYYYMMDD>/bao-cao-trend.md` (báo cáo > 3 ngày tuổi thì chạy lại) |
-| Kiểm ý | `kiểm định ý X` | Topic Gate ①②③ trong `pipeline-state.md` (+ `san-y-tuong` khi chọn giữa ≥ 2 ý) |
+| Kiểm ý | `kiểm định ý X` | Topic Gate ①②③ trong `pipeline-state.md` (dữ liệu ②③ⓑ từ Auto Trend Studio) |
 
 ### LANE B — REMAKE
 

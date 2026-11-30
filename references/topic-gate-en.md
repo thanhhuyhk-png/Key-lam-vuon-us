@@ -9,15 +9,17 @@ derived_from: health audit W41 + kiểm chứng 49 video (research/keyword-title
 
 # 🚦 TOPIC GATE — 3 tín hiệu, cần ≥2/3
 
+> 🛰️ **TỪ 29/11/2026 (user chốt): nguồn dữ liệu cho ② ③ ⓑ và nguồn ý = Auto Trend Studio** — quy trình ở `references/tim-chu-de-ats.md`. Ngưỡng, phán quyết, chặn cứng, luật tiêu đề giữ nguyên. ⏸️ Tạm ngưng: `do_trend.py`, `sinh_y.py`, `san-y-tuong` Vòng A/B (bậc 2–3 phễu dưới), gọi `vidiq_*` trực tiếp. Các đoạn dưới nhắc tới chúng là luật cũ, chỉ đọc khi bật lại.
+
 ## 🔗 PHỄU GỘP Topic Gate + san-y-tuong (từ 2026-11-08) — đọc mục này trước
 Trước đây hai cổng chạy song song, gọi lại cùng lệnh vidIQ (cổng này 10–20 credit + san-y-tuong 40–60 credit/ý; lượt 01/11 tiêu 135 credit cho 3 ý). Nay là **một phễu 4 bậc**, dữ liệu bậc trước dùng lại ở bậc sau, ⛔ không gọi lại `vidiq_outliers` / `vidiq_keyword_research` cho cùng chủ đề.
 
 | Bậc | Việc | Tốn | Dừng khi |
 |---|---|---|---|
 | **0 · Máy** | `python -X utf8 tools/kiem_de_tai.py kiem "<tiêu đề dự kiến>" --goc "<góc>"` → CHẶN / CẢNH BÁO / ĐẠT. Dòng ⭐ HIT CÙNG CHỦ THỂ = **tín hiệu ① chấm sẵn** (nối hit cũ). Cùng lúc: soát chặn cứng (mục dưới) bằng mắt. | 0 credit | CHẶN → đổi chủ thể hoặc đổi KHUNG rồi kiểm lại; không lách bằng từ đồng nghĩa |
-| **1 · Topic Gate** | ② đọc báo cáo `tools/do_trend.py` (0 credit) + ③ 1–2 lệnh `vidiq_keyword_research` → phán quyết ≥2/3 như bảng PHÁN QUYẾT. ⓑ ⓒ như cũ. | ≤ 10 | BACKLOG / BỎ |
-| **2 · Vòng A san-y-tuong** | C2 bão hoà **dùng lại** kết quả ② · C3 góc · C6 chính sách · mổ comment · C0 gói (`score_title`). | ≤ 15 | Đỏ ở cổng nào thì dừng ý đó |
-| **3 · Vòng B san-y-tuong** | C1 chỉ số (THR, P(thắng), P25–P75) · C7 video mồi · C4 · C5. **Chỉ chạy** khi chọn giữa ≥ 2 ý, hoặc ý là GO-TEST / thăm dò. | ≤ 30 | — |
+| **1 · Topic Gate** | ② đọc `bao-cao-ats.md` + công cụ ATS (0 credit) + ③ `nhu_cau_tu_khoa_vidiq` (ATS, có cổng) → phán quyết ≥2/3 như bảng PHÁN QUYẾT. ⓑ ⓒ như cũ. | ≤ 10 | BACKLOG / BỎ |
+| **2 · Vòng A san-y-tuong** ⏸️ | C2 bão hoà **dùng lại** kết quả ② · C3 góc · C6 chính sách · mổ comment · C0 gói (`score_title`). | ≤ 15 | Đỏ ở cổng nào thì dừng ý đó |
+| **3 · Vòng B san-y-tuong** ⏸️ | C1 chỉ số (THR, P(thắng), P25–P75) · C7 video mồi · C4 · C5. **Chỉ chạy** khi chọn giữa ≥ 2 ý, hoặc ý là GO-TEST / thăm dò. | ≤ 30 | — |
 
 - **Trần mỗi ý: 60 credit** (bậc 1+2 ≤ 30, bậc 3 ≤ 30). Xem số dư trước và sau (`python ~/.claude/tools/vidiq_call.py balance`, hoặc `vidiq_balance`), báo dùng tài khoản nào; vượt trần thì hỏi user trước, không tự chạy tiếp.
 - Ý vào sản xuất có phiếu san-y-tuong → 1 dòng `research/du-bao.csv`, **bắt buộc điền cột `thu_muc`** (tên thư mục `scripts/…`) để máy ghép kết quả.
@@ -26,7 +28,7 @@ Trước đây hai cổng chạy song song, gọi lại cùng lệnh vidIQ (cổ
 
 ## 🔀 TỶ LỆ LANE — ~1/3 remake (C6, user duyệt 22/11/2026 · TEST 6 video)
 
-- Cứ **3 video thì 1 video Lane B remake** (seed lấy từ báo cáo trend `do_trend.py` hoặc link user đưa; vẫn qua bậc 0 + TOPIC GATE như mọi lane). Hai video còn lại là Lane A; suất «cú đánh lớn» 1/4 vẫn giữ và có thể rơi vào lane nào cũng được.
+- Cứ **3 video thì 1 video Lane B remake** (seed lấy từ bảng ứng viên `bao-cao-ats.md` / `video_moi` của ATS hoặc link user đưa; vẫn qua bậc 0 + TOPIC GATE như mọi lane). Hai video còn lại là Lane A; suất «cú đánh lớn» 1/4 vẫn giữ và có thể rơi vào lane nào cũng được.
 - Căn cứ: cùng tháng 9/2026, 3 remake trung vị views_5d **763** so với Lane A **531** (×1,4) — mẫu nhỏ, nên là TEST.
 - Khi chọn đề tài: đếm 2 video gần nhất trong `research/kiem-dinh-ky/video-ledger.tsv` (cột `lane`); cả hai đều A → đề xuất 1 seed remake trước.
 - Chấm lại sau 6 video từ 22/11 (≈ 2 remake): `tools/kiem_dinh_ky.py` mục «Chấm luật» dòng «Lane B remake». Remake thua Lane A cùng kỳ → trình user hạ về tỷ lệ cũ.
@@ -43,19 +45,19 @@ Trước đây hai cổng chạy song song, gọi lại cùng lệnh vidIQ (cổ
 Vì sao: từ T9/2026 kênh có 0 % video đạt ≥ 3× trung vị (T2–T4: 20 %). Cổng ①②③ chọn tốt video **không trượt**, nhưng phạt đúng những ý có thể bứt (`research/chan-doan-kenh-2026-11-08.md`).
 - **Hai mức thắng** (`channel.config.json` → `scoring`, đọc lại từ `references/dna-kenh.json` mỗi CN): **an toàn** ≥ 1,5× trung vị views_5d · **bứt** ≥ 5× trung vị.
 - **Danh mục 3 : 1:** cứ 4 video có 1 cú đánh lớn. Ghi `HẠNG: CÚ ĐÁNH LỚN` ngay dưới block TOPIC GATE trong `pipeline-state.md`; `tools/du_bao.py cong` đếm 8 video gần nhất (mục tiêu 2).
-- **Nguồn ý:** `python -X utf8 tools/sinh_y.py` → `research/sinh-y-<năm>-W<tuần>.md` (hạt ý ở `references/dna-but.tsv`, xếp theo hệ số DNA kênh). Chọn 2–3 ý.
+- **Nguồn ý (từ 29/11):** video `outlier ≥ 5` trong ATS (`danh_sach_video outlier_toi_thieu=5`), chỉ lấy chủ thể hợp kênh. Chọn 2–3 ý. *(⏸️ cũ: `tools/sinh_y.py` → `research/sinh-y-*.md`.)*
 - **Cổng riêng (thay ①②③ cho hạng này):**
   | Cổng | Đạt khi | Nguồn |
   |---|---|---|
   | Bậc 0 | kiểm trùng không CHẶN | `kiem_de_tai.py` (sinh_y đã chạy sẵn) |
-  | DNA | điểm ưu tiên `sinh_y` ≥ 1,0 **hoặc** có hit cùng chủ thể ≥ 10K | `sinh-y-*.md` |
+  | DNA | có hit cùng chủ thể ≥ 10K (⏸️ vế `sinh_y` ≥ 1,0 tạm ngưng) | `kiem_de_tai.py` |
   | Độ rộng tệp | cụm từ khoá RỘNG (không phải cụm cụ thể) ≥ 10.000/tháng US, **hoặc** ≥ 1 video cùng CHỦ THỂ (góc nào cũng được) ≥ 100K view trong 2 năm | 1 `vidiq_keyword_research` + 1 `vidiq_outliers` (bậc 1, ≤ 15 credit) |
   | Gói | 3 tiêu đề, ≥ 1 cái `score_title` ≥ 80, ≤ 70 ký tự; 3 ý thumbnail có vật cụ thể + biến đổi thấy được | san-y-tuong C0 |
   | Lời hứa giữ được | claim chính chứng minh được trong 20 s đầu (L6) bằng nguồn hạng A/B; cột `ghi_chu` của hạt ý có nguồn | ⓒ chất liệu |
   | Chặn cứng | như mục CHẶN CỨNG dưới — **không nới** | — |
   Không phạt vì "chưa có outlier cùng góc" (②) hay "không nối franchise" (①). Vòng B của san-y-tuong chạy khi có credit, `nguong_thang_view` = ngưỡng BỨT, cột `hang` = `cu-danh-lon`.
 - **Khung "Stop … Instead"** (đảo niềm tin, ×1,39 thời kênh còn ra hit): **được dùng từ 08/11 theo L20** (`lessons-learned.md`) — vế sau là thứ được thêm, không chữ sợ, có nguồn A/B, chứng minh ≤ 20 s, tối đa 1 video/4.
-- **Nhịp Chủ Nhật** (0 credit): `do_trend.py` (dò trend, chạy nền) → `du_bao.py dong-bo` → `dna_kenh.py do` → `du_bao.py dien` → `du_bao.py cong` → `kiem_de_tai.py lap` → `sinh_y.py`. Có file export Studio thì đặt vào `research/studio/` trước khi chạy `dna_kenh.py`.
+- **Nhịp Chủ Nhật** (0 credit): dò trend ATS (`tim-chu-de-ats.md` mục A) → `du_bao.py dong-bo` → `dna_kenh.py do` → `du_bao.py dien` → `du_bao.py cong` → `kiem_de_tai.py lap`. Có file export Studio thì đặt vào `research/studio/` trước khi chạy `dna_kenh.py`.
 
 > **Vì sao có cổng này.** "Thấy video đang nổ → làm theo" KHÔNG đủ. Dữ liệu chính kênh:
 >
@@ -79,7 +81,10 @@ Chủ đề có nối được với **hit cũ** hoặc **video mới tốt nh�
 - Hit hiện tại (05/10): Aloe 53K · Avocado từ hạt 45K · 7 cây trồng trong nước 23K · Lemon 15K · Giâm cành 13K. Video mới tốt nhất: Water Culture 1,456 · 1 Spoon 1,011 · October 906.
 - Lý do mạnh nhất: thuật toán đã biết tệp khán giả của chủ đề này trên kênh mình → mẻ thử đầu đi đúng người.
 
-### ② Ngách — TREND ĐANG LÊN (máy `tools/do_trend.py`, 0 credit — thay `vidiq_outliers` từ 18/11/2026)
+### ② Ngách — TREND ĐANG LÊN (Auto Trend Studio từ 29/11/2026, 0 credit)
+- **Đạt khi MỘT trong** (chi tiết `tim-chu-de-ats.md` mục B): (a) chủ thể có video `outlier ≥ 2` ở **≥ 2 kênh** trong 30 ngày · (b) cụm đòn bẩy (`tu_khoa`) phủ ≥ 2 kênh **và** Google Trends «đang lên» (`xu_huong_tim_kiem`) · (c) `kiem_do_ben_365_ngay` = chu kỳ/mùa và mùa sắp tới. Một kênh đơn lẻ (kể cả Model Link) = theo dõi. Hạn đăng, ghi `pipeline-state.md`, LUẬT TIÊU ĐỀ CÓ TỪ KHOÁ TREND bên dưới: giữ nguyên.
+
+*⏸️ Luật cũ (máy `tools/do_trend.py`, 18–28/11/2026) — chỉ đọc khi bật lại:*
 - Nguồn: báo cáo **≤ 3 ngày tuổi** `research/trend-us/<YYYYMMDD>/bao-cao-trend.md`. Cũ hơn thì chạy lại:
   `python -X utf8 tools/do_trend.py --ds research/trend-us/kenh-ngach.txt --video-dir research/top20-<ngày>/thu-video --tim "<2–4 cụm mùa>" --out-dir research/trend-us/<YYYYMMDD>` (~20 phút, chạy nền).
 - Đạt khi MỘT trong:
@@ -93,7 +98,7 @@ Chủ đề có nối được với **hit cũ** hoặc **video mới tốt nh�
 - **LUẬT TIÊU ĐỀ CÓ TỪ KHOÁ TREND (18/11/2026, user chốt; ghi đè bước 2 «soi outlier» của KEYWORD-FIRST GATE):** cả 3 phương án title **A/B/C đều chứa ≥ 1 từ khoá trend** của báo cáo trong ~25 ký tự đầu, **chỉ khi video nói đúng về nó** (không gắn từ khoá để câu view — chính sách metadata gây hiểu lầm). Lấy **chủ thể** (cây · vật · việc làm), ⛔ không chép khuôn câu của video nóng (stem dùng lần 2 suy giảm 8–118×). Có cụm search ③ ≥ 3,000/th US thì cụm đó đứng đầu. Không có từ khoá trend nào hợp video = chưa qua ②, quay lại chọn đề tài. Vẫn giữ L9, X1–X5, ≤ 65 ký tự.
 
 ### ③ Keyword — NHU CẦU TÌM KIẾM
-- Lệnh: `vidiq_keyword_research` · `country:"US"` cho 2–3 cụm (chung + cụ thể đúng ý định video).
+- Lệnh (từ 29/11): `nhu_cau_tu_khoa_vidiq` của ATS (có cổng, gộp cụm của 3–5 ý vào 1 lần; lọc trước bằng Google Trends — «cầu quá thấp» thì khỏi đo). 2–3 cụm/ý (chung + cụ thể đúng ý định video). *(⏸️ cũ: `vidiq_keyword_research country:"US"`.)*
 - Đạt khi: cụm chính **≥3,000/tháng US** HOẶC `searchDemandGrowthPct` **≥ +30%** so nền 30 ngày.
 - ⚠️ Cụm chung ≠ cụm cụ thể (vd "how to plant garlic" 15,990 vs "grow garlic in pots" <750) — ghi cả hai.
 - Đạt ③ → title theo **KEYWORD-FIRST GATE** (`title-keyword-strategy-en.md`, lesson L10).
@@ -106,7 +111,7 @@ Chủ đề có nối được với **hit cũ** hoặc **video mới tốt nh�
 
 ### ⓑ Bão hoà GÓC
 - Câu hỏi: trong **3–4 tháng gần đây**, **≥3 kênh** đã làm **đúng góc này** (cùng chủ thể + cùng khung lời hứa) mà phần lớn chỉ đạt mức trung bình của chính họ?
-- Cách kiểm: đọc lại báo cáo `do_trend.py` của ② (cột «video nóng / tất cả», bảng video đang lên và trend mùa). Kênh nào chỉ có 1 video nổ, các bản cùng góc còn lại lẹt đẹt → tính là bão hoà.
+- Cách kiểm (từ 29/11): `chay_do_de_tai` của ATS (`lam_giau_api=false`, 2–4 truy vấn đúng góc, 90 ngày) → `xem_do_de_tai`; ngách «bão hoà» trong `suc_khoe_ngach` = bắt buộc đổi góc. *(⏸️ cũ: đọc báo cáo `do_trend.py`.)* Kênh nào chỉ có 1 video nổ, các bản cùng góc còn lại lẹt đẹt → tính là bão hoà.
 - Bằng chứng kênh: nhánh listicle faceless cho người cao tuổi (Backyard Buddy · Verdant · SereneGreen 2–7K view/video, `health-log` W41). Mình làm *7 Plants … Darkest Room* = **427** trong khi gốc *20 Plants…* = 89K.
 - Trúng → **bắt buộc đổi GÓC** (theo mùa · theo vùng khí hậu US · theo lỗi phổ biến · sang video QUY TRÌNH thấy được), không chỉ đổi 1 trục nhỏ. Không tìm ra góc mới thì hạ 1 bậc phán quyết.
 
@@ -141,7 +146,7 @@ Chủ đề có nối được với **hit cũ** hoặc **video mới tốt nh�
 
 ## CHI PHÍ & NHỊP
 - Mỗi video: **2–3 lệnh vidIQ** (1 outliers + 1–2 keyword) ≈ **10–20 credit** — đây là bậc 1 của PHỄU GỘP; trần cả phễu 60 credit/ý.
-- ⛔ KHÔNG chạy lại `do_trend.py` mỗi lần viết nếu báo cáo còn ≤ 3 ngày tuổi. Cổng này chỉ đo đúng chủ đề đang xét.
+- ⛔ KHÔNG chạy lại dò trend ATS mỗi lần viết nếu `bao-cao-ats.md` còn ≤ 3 ngày tuổi. Cổng này chỉ đo đúng chủ đề đang xét.
 - Nhiều ứng viên cùng lúc (chọn bài từ backlog) → chạy cổng cho 3–5 ứng viên, xếp theo số tín hiệu rồi theo ③ growth.
 
 ## OUTPUT — ghi vào `pipeline-state.md` (block đặt ngay dưới tiêu đề)

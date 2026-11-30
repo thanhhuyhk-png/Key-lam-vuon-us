@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Production workspace cho kênh YouTube làm vườn US (Garden US). Pipeline chạy local-first: từ Radar xu hướng (Auto Trend Studio + `do_trend.py`) → Big Idea/Remake → Outline → Research → Hook → Retention Spine → Script (EN) → SEO `en-US` *(đã tắt dịch ES từ 26/11/2026)*.
+Production workspace cho kênh YouTube làm vườn US (Garden US). Pipeline chạy local-first: từ Radar xu hướng (Auto Trend Studio — đường chính từ 29/11/2026) → Big Idea/Remake → Outline → Research → Hook → Retention Spine → Script (EN) → SEO `en-US` *(đã tắt dịch ES từ 26/11/2026)*.
 
 Brand Voice: **Lazy Grandma Wisdom meets Science-Backed Proof** — nguồn sự thật gộp (voice + số liệu kênh) trong `references/channel-truth.md`; deep-dive tone trong `references/brand-voice-dna.md`.  
 Pipeline đầy đủ: xem `PIPELINE-GARDEN-US.md`.
@@ -20,7 +20,7 @@ Pipeline đầy đủ: xem `PIPELINE-GARDEN-US.md`.
 | Khi user nói… | Gọi skill này | KHÔNG gọi |
 |---------------|---------------|-----------|
 | "viết kịch bản big idea #N" / "script big idea N" / "làm video big idea N" / "chạy pipeline big idea N" | **`skill-garden-us-pipeline`** | ~~mkt-ideas-to-script-notion~~ |
-| "dò trend" / "trend tuần này" / "tìm chủ đề mới" / "làm video gì tiếp" / "tuần này làm video gì" / "video nào đang được đẩy" / "quét seed" / "radar tuần" | **ĐƯỜNG TÌM CHỦ ĐỀ DUY NHẤT** (mục «Tìm chủ đề» ngay dưới): `tools/do_trend.py` → `kiem_de_tai.py` → TOPIC GATE ①②③ → `san-y-tuong` (khi chọn giữa ≥ 2 ý) | ~~mkt-big-idea~~ ~~youtube-trend-finder~~ ~~breakout-video-finder~~ ~~mkt-topic-to-video-ideas~~ ~~mkt-youtube-topic-researcher~~ ~~notion-video-trend-sync~~ ~~10x-youtube-niche-*~~ ~~R0 vidiq_outliers vph~~ |
+| "dò trend" / "trend tuần này" / "tìm chủ đề mới" / "làm video gì tiếp" / "tuần này làm video gì" / "video nào đang được đẩy" / "quét seed" / "radar tuần" | **ĐƯỜNG TÌM CHỦ ĐỀ DUY NHẤT** (mục «Tìm chủ đề» ngay dưới): **Auto Trend Studio** (`references/tim-chu-de-ats.md`) → `kiem_de_tai.py` → TOPIC GATE ①②③ | ~~mkt-big-idea~~ ~~youtube-trend-finder~~ ~~breakout-video-finder~~ ~~mkt-topic-to-video-ideas~~ ~~mkt-youtube-topic-researcher~~ ~~notion-video-trend-sync~~ ~~10x-youtube-niche-*~~ ~~R0 vidiq_outliers vph~~ ⏸️ `do_trend.py` `sinh_y.py` `san-y-tuong` (tạm ngưng 29/11) |
 | "remake video này" / "viết kịch bản remake" / đưa link YouTube kèm ý định làm bản của mình (hoặc chọn 1 video trong báo cáo trend) | **`skill-garden-us-pipeline` — LANE REMAKE** (Bước 0-B: R1 → lọc SEED PHẢI BỎ → **R1.5 phân loại archetype** → R2/R3 → title → 🔴 GATE 0) | ~~mkt-big-idea~~ |
 | "tạo outline" / "outline video" | **`mkt-youtube-outline`** (qua pipeline) | |
 | "viết hook" | **`mkt-hook-kallaway`** (qua pipeline) | |
@@ -33,20 +33,20 @@ Pipeline đầy đủ: xem `PIPELINE-GARDEN-US.md`.
 
 **Quy tắc vàng:** Mọi yêu cầu liên quan đến "viết kịch bản" cho kênh Garden US đều đi qua `skill-garden-us-pipeline`. Skill này là orchestrator — nó tự gọi các skill con.
 
-### Tìm chủ đề — MỘT đường duy nhất (user chốt 18/11/2026)
+### Tìm chủ đề — Auto Trend Studio làm CHÍNH (user chốt 29/11/2026)
 
-1. **Dò trend** (0 credit, ~20 phút, chạy nền; CN + một lần giữa tuần — lần 2 có tốc độ view [ĐO] thật):
-   `python -X utf8 tools/do_trend.py --ds research/trend-us/kenh-ngach.txt --video-dir research/top20-<ngày>/thu-video --tim "<10–15 cụm mùa, đổi theo tháng>" --goi-y --lich research/trend-us/lich-vuon-us.tsv --out-dir research/trend-us/<YYYYMMDD>`
-   → `bao-cao-trend.md`: mốc mùa vụ 45 ngày · từ khoá trend 10 ngày (kèm gợi ý tìm kiếm US) · trend mùa (cùng kỳ năm ngoái) · video đang lên (hệ số + VPH tb/đo) · đà kênh. Báo cáo > 3 ngày tuổi thì chạy lại. Chỉnh bộ lọc xong thì chấm lại không tải: `--nap-meta research/trend-us/<ngày>/meta-video.jsonl`. Test: `python -X utf8 -m pytest -q tools/tests/test_do_trend.py -p no:cacheprovider`.
-   Thứ tự tin tín hiệu cổng ② (nâng cấp 22/11/2026, `references/do-trend-garden-de-xuat.md`): trend mùa ≥ 2 kênh + gợi ý US ≥ 1 → mốc mùa vụ PHIM_DAI (≥ 21 ngày) + gợi ý US ≥ 1 → ĐA_KENH 10 ngày (làm gấp) → còn lại chỉ theo dõi. Cờ YMYL: không tự đề xuất.
-2. **Kiểm trùng** `tools/kiem_de_tai.py kiem` (CHẶN = dừng).
-3. **TOPIC GATE ①②③** (`references/topic-gate-en.md`): ② lấy từ báo cáo trend, ③ vidIQ keyword US. Hạn: trend 10 ngày → đăng ≤ 10 ngày; trend mùa → đăng trước đỉnh 2–4 tuần.
-4. **`san-y-tuong`** Vòng A/B chỉ khi phải chọn giữa ≥ 2 ý. Suất «cú đánh lớn» (1/4 video) lấy ý từ `tools/sinh_y.py`, cũng qua bước 1–3.
-5. **Tiêu đề A/B/C** đều chứa ≥ 1 từ khoá trend trong ~25 ký tự đầu, chỉ khi video nói đúng về nó (luật ở `topic-gate-en.md` ②).
+Quy trình đầy đủ: **`references/tim-chu-de-ats.md`** (MCP `autotrend`, dự án `kenh-lam-vuon-us`).
+1. **Dò trend bằng ATS** (0 credit; CN + T4 trong task `garden-us-kiem-dinh-ky`): `quet_video_moi` → `video_moi` + `danh_sach_video` (outlier ≥ 2) · `tu_khoa` (đòn bẩy / bẫy) · `lay_google_trends` → `xu_huong_tim_kiem` · `suc_khoe_ngach` · bình luận → `cum_binh_luan` → `research/trend-ats/<YYYYMMDD>/bao-cao-ats.md` (bảng ứng viên). > 3 ngày tuổi thì chạy lại.
+2. **Kiểm trùng** `tools/kiem_de_tai.py kiem` (GIỮ — CHẶN = dừng; ⭐ HIT = tín hiệu ①).
+3. **TOPIC GATE ①②③** (`references/topic-gate-en.md`): ② từ ATS (video vượt trội ≥ 2 kênh / đòn bẩy + Trends đang lên / `kiem_do_ben_365_ngay` mùa) · ⓑ bão hoà bằng `chay_do_de_tai` · ③ `nhu_cau_tu_khoa_vidiq` (có cổng, credit vidIQ của ATS).
+4. **Chọn giữa ≥ 2 ý:** xếp theo số tín hiệu → số kênh ② → độ bền → ③ (thay san-y-tuong). Cú đánh lớn (1/4): ý từ video outlier ≥ 5 của ATS (thay `sinh_y.py`).
+5. **Tiêu đề A/B/C** đều chứa ≥ 1 từ khoá trend trong ~25 ký tự đầu, chỉ khi video nói đúng về nó; tránh cụm «bẫy» của `tu_khoa`.
+
+⏸️ **Tạm ngưng từ 29/11/2026** (giữ tệp, bật lại được): `tools/do_trend.py` (lệnh cũ: `python -X utf8 tools/do_trend.py --ds research/trend-us/kenh-ngach.txt --video-dir research/top20-<ngày>/thu-video --tim "<cụm mùa>" --goi-y --lich research/trend-us/lich-vuon-us.tsv --out-dir research/trend-us/<YYYYMMDD>`; luật đọc ở `references/do-trend-garden-de-xuat.md`) · `tools/sinh_y.py` · skill `san-y-tuong` · gọi `vidiq_*` trực tiếp để tìm chủ đề. Chấm lại sau 6 video đường ATS.
 
 **Top 20 và Model Link trong đường này (user duyệt 18/11/2026):**
-- **Top 20** (`tu-duy-top-20-ytb`, đo lại mỗi tháng, lần tới 16/12) chỉ là **danh sách kênh + nền đo**: kênh lõi làm vườn → `research/trend-us/kenh-ngach.txt`; `thu-video/` → nền view từng kênh cho `do_trend.py --video-dir`. Đo top 20 mới thì cập nhật cả hai.
-- **Model Link** (Frugal Solutions) chỉ là **mẫu cách làm** (đóng gói tiêu đề, cách dựng). ⛔ Không bám đề tài của Model Link — đề tài chỉ từ báo cáo trend. Theo dõi đà Model Link bằng `trend-kenh.tsv` (`da_view_60`); kênh cờ NGUNG không được làm Model Link. Thôi bám khi 3 video bám mà views_5d không vượt 896.
+- **Top 20** (đo lại mỗi tháng, lần tới 16/12) chỉ là **danh sách kênh + nền đo**: từ 29/11 là 19 kênh đã cào trong ATS (`xem_top20`, nhóm theo dõi `dat_nhom_kenh`). Đo top 20 mới thì `cao_kenh` kênh mới vào ATS + cập nhật nhóm theo dõi.
+- **Model Link** (Frugal Solutions) chỉ là **mẫu cách làm** (đóng gói tiêu đề, cách dựng). ⛔ Không bám đề tài của Model Link — đề tài chỉ từ báo cáo trend. Chốt trong ATS bằng `chot_model_link` (có cổng), theo dõi đà bằng `canh_bao_theo_doi` / `danh_sach_kenh`; kênh cờ NGUNG không được làm Model Link. Thôi bám khi 3 video bám mà views_5d không vượt 896.
 - Tab «ý tưởng» trong YouTube Studio: không dùng (10 video kênh đã làm theo chủ đề kiểu này, 9/10 dưới trung vị kênh, đo 16/11).
 
 Đã cất 18/11/2026 (không dùng nữa): R0 radar seed `vidiq_outliers sort=vph` + kho seed tuần, `trend-radar` chạy tay, Lane A «Big Idea #N từ Notion» (`mkt-big-idea`), và 6 skill chung tìm ý (`~/.claude/_luu-tru/skills-2026-11-18/`). Tệp cũ ở `_luu-tru/2026-11-18/`.
@@ -69,13 +69,13 @@ Pipeline đầy đủ: xem `PIPELINE-GARDEN-US.md`.
 Kiểm định kỳ → tools/kiem_dinh_ky.py → research/kiem-dinh-ky/latest.md (đo mọi video ≥7 ngày · retro-auto.md · CTR từ export Studio · chấm luật bằng số kênh)
             └─ CN: phiên tự viết retro.md 3 video mới nhất + Evidence log · đề xuất hiệu chỉnh luật CHỜ user duyệt (không tự sửa ACTIVE RULES)
             └─ User: thả export Studio (Analytics → Nội dung → Xuất) vào research/ mỗi tuần — nguồn CTR duy nhất
-Dò trend → tools/do_trend.py → research/trend-us/<YYYYMMDD>/bao-cao-trend.md (0 credit; task trên chạy cả CN lẫn T4)
+Dò trend → Auto Trend Studio (references/tim-chu-de-ats.md) → research/trend-ats/<YYYYMMDD>/bao-cao-ats.md (0 credit; task trên chạy cả CN lẫn T4)
             └─ KHÔNG có GATE. Đây là nguồn ý + bằng chứng cổng ②, không phải lệnh sản xuất.
 
 ── NHỊP MỖI VIDEO ──
-Bước 0-T → 🚦 PHỄU GỘP: bậc 0 `tools/kiem_de_tai.py kiem` (0 credit, CHẶN = dừng) → TOPIC GATE (mọi lane): ① kênh mình (franchise hit cũ) · ② trend ngách (`do_trend.py`: ĐA_KENH hoặc trend mùa ≥2 kênh) · ③ keyword US (≥3K/th hoặc +30%) → san-y-tuong Vòng A/B dùng lại dữ liệu · trần 60 credit/ý
-            └─ danh mục 3 an toàn : 1 CÚ ĐÁNH LỚN (ý từ `tools/sinh_y.py`, cổng riêng ở topic-gate-en.md) · thắng: an toàn ≥1,5× · bứt ≥5× trung vị views_5d
-            └─ CN (0 credit): du_bao.py dong-bo → dna_kenh.py do → du_bao.py dien → du_bao.py cong → kiem_de_tai.py lap → sinh_y.py
+Bước 0-T → 🚦 PHỄU GỘP: bậc 0 `tools/kiem_de_tai.py kiem` (0 credit, CHẶN = dừng) → TOPIC GATE (mọi lane): ① kênh mình (franchise hit cũ) · ② trend ngách (ATS: video vượt trội ≥2 kênh / đòn bẩy + Trends đang lên / độ bền mùa) · ③ keyword US (`nhu_cau_tu_khoa_vidiq`, ≥3K/th hoặc +30%) · trần 60 credit/ý
+            └─ danh mục 3 an toàn : 1 CÚ ĐÁNH LỚN (ý từ video outlier ≥5 của ATS, cổng riêng ở topic-gate-en.md) · thắng: an toàn ≥1,5× · bứt ≥5× trung vị views_5d
+            └─ CN (0 credit): du_bao.py dong-bo → dna_kenh.py do → du_bao.py dien → du_bao.py cong → kiem_de_tai.py lap (⏸️ sinh_y.py tạm ngưng 29/11)
             └─ cần ≥2/3 · ghi block vào pipeline-state.md · chi tiết `references/topic-gate-en.md`
 Bước 0   → LANE A: ý đã qua TOPIC GATE · LANE B: R1 tái thẩm seed (monthly_growth ≥5%) → lọc SEED PHẢI BỎ
             ├─ LANE B 🔴 R1.5 PHÂN LOẠI ARCHETYPE (A1..A6) — quyết định 8 biến cho mọi bước sau
@@ -115,7 +115,7 @@ Bước 0   → LANE A: ý đã qua TOPIC GATE · LANE B: R1 tái thẩm seed (m
 >    luật MỘT TRỤC · nợ giao hàng) · §0 **đường vào** (báo cáo trend · link video · **dán mẫu kịch bản → bắt buộc truy ngược nguồn**) · §2 bộ phân loại 5 câu → chốt gói **A1…A10** · §3 gói (mỗi gói khai 8 biến:
 >    tài sản khoá · trục đổi · bộ xương · nhịp · spine template · tải [1.5] · Pha D thêm · R7 delta) ·
 >    §4 **SEED PHẢI BỎ** (X1/X3/X4/X5/L9 — không override được). Gói ✅ có số thật: A1 · A2 · A6. Gói 🟡 suy ra (A3–A5, A7–A10) → bắt buộc ghi TEST KHUÔN vào prediction.
-> 2. `references/remake-playbook-en.md` — **bằng chứng + gói A1**: ~~R0 radar~~ (cất 18/11 — tìm seed bằng `do_trend.py`; R1 vẫn chấm
+> 2. `references/remake-playbook-en.md` — **bằng chứng + gói A1**: ~~R0 radar~~ (cất 18/11 — tìm seed bằng Auto Trend Studio từ 29/11, trước đó `do_trend.py`; R1 vẫn chấm
 >    bằng `monthly_growth_pct` ≥5%) · R0-B port khuôn · R5 thumbnail *(FACELESS, ảnh mới)* · R6 người kể ·
 >    R7-CORE 9 điểm chung + R7-DELTA theo gói · đọc 3 đường cong sau khi đăng.
 >
@@ -207,4 +207,4 @@ scripts\big-idea-[NNN]-[slug]\   ← hoặc remake-[NNN]-[slug]\
 - **KEYWORD-FIRST** — trước khi chốt title: đo keyword vidIQ (US, growth vs nền 30d) + soi outlier cùng chủ đề; keyword chính exact-phrase ở ~25 ký tự đầu khi how-to/theo mùa/nhu cầu +30% (`references/title-keyword-strategy-en.md` § KEYWORD-FIRST GATE · lesson L10)
 - **Narrator = educator**, không phải người trồng có kinh nghiệm cá nhân (xem Narrator Integrity Rules trong `references/brand-voice-dna.md`)
 - **Khóa tệp Mỹ & Thumbnail ảnh sạch ghép chữ tay (L28, L29 — user duyệt 26/11/2026):** chỉ xuất bản `en-US` (`translate_es: false`, cấm bật Auto-dubbing/Localization ngôn ngữ ngoài Mỹ); thumbnail tách **ảnh nền sạch không chữ** (`no text`) + ghép chữ 2 tầng & badge ❌/✅ bằng Canva/Photoshop hoặc Pillow (`tools/garden_thumb_real.py`) để sắc nét trên cả **Smart TV** lẫn **mobile**.
-- **Auto Trend Studio (Radar Bước 0):** dự án `Kênh làm vườn US` (`kenh-lam-vuon-us`) bổ trợ song song `do_trend.py` ở Bước 0 & 1.5 (quét video mới, từ khóa US, kho bình luận thật US cho L13/Q&A, quản trị Model Link `Frugal Solutions`).
+- **Auto Trend Studio = đường tìm chủ đề CHÍNH (user chốt 29/11/2026):** dự án `Kênh làm vườn US` (`kenh-lam-vuon-us`) — dò trend, cổng ②③ⓑ, kho bình luận thật US cho L13/Q&A, Model Link `Frugal Solutions`. Quy trình: `references/tim-chu-de-ats.md`. `do_trend.py` / `sinh_y.py` / `san-y-tuong` tạm ngưng.
