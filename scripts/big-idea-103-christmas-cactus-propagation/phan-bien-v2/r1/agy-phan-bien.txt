@@ -1,0 +1,58 @@
+**Phản biện Vòng 2 — "Christmas Cactus in Water: 10 Free Plants by Next Christmas"** *(chỉ soi các đoạn MỚI trong `vung-da-sua.md`, `Header đã đổi`, và 3 phương án mở `A / A2 / A3` @165 wpm)*
+
+### 1. Dữ kiện theo Claim Ledger & `allowed-numbers.json`
+- `[NÊN SỬA] Mục 1 (Vùng 1) · @1:52 ·` Rút gọn thành `"let them be in fall"` gây mâu thuẫn nhẹ với M5 (`@9:04`: vẫn bón phân qua tháng 10 tới khi thấy nụ); bản cũ có `"while the buds set"` rõ nghĩa hơn.
+  Before: `"Here's the year in a nutshell. Enjoy the blooms now, cut once they fade and before it starts growing hard in March or early April, pot them up come spring, and let them be in fall [C02, C03]."`
+  After:  `"Here's the year in a nutshell. Enjoy the blooms now, cut once they fade and before it starts growing hard in March or early April, pot them up come spring, and let the buds set in fall [C02, C03, C28]."` *(C02, C03, C28)*
+- `[NÊN SỬA] Mục 1 (Phần mở A) · @0:33 ·` Bản A vẫn gắn `[C09, C10]` cho vế cơ chế chống thối trong nước (`"helps keep it from turning to mush"`), dù C09–C10 chỉ nói callus trước khi cắm giá thể và không nêu cơ chế phân tử.
+  Before: `"And there's one free step before a cutting ever touches the water that helps keep it from turning to mush [C09, C10]."`
+  After:  `"And there's one free step before a cutting ever touches the water. It won't cost you a dime."` *(đồng bộ A2/A3; C09, C10 đặt ở M2)*
+- *(Kiểm số `allowed-numbers.json`: các vùng MỚI và A/A2/A3 chỉ dùng 1, 2, 3, 4, 5, 8, 10, 15, 30 — khớp 100%; Vùng 2–10 khớp C01–C40 và mục NEED DATA.)*
+
+### 2. An toàn
+Đã soi: Vùng 1 MỚI (`@2:33`: cảnh báo ASPCA non-toxic cho chó/mèo, nhắc kiểm đúng giống Thanksgiving vs Christmas cactus và gọi bác sĩ thú y nếu ăn nhiều đau bụng [C32, C37]) và Vùng 9 MỚI (`@9:14`: cất phân bón lên cao xa trẻ em/thú cưng, đọc nhãn) — không thấy lỗi.
+
+### 3. Chính sách YouTube + nội dung "inauthentic"
+Đã soi: toàn bộ đoạn MỚI (Vùng 1–10) và 3 bản mở A/A2/A3 về nhân chứng bịa (L11), narrator tự trồng/thử (X5), conspiracy/health-fear/oversimplify (X1/X3/X4), claim tuyệt đối (X2 — đã gỡ `"won't have that trouble"` ở Vùng 5 và `"every bud"` ở Vùng 8), nhãn tuổi trên title/hook (L9) — không thấy lỗi.
+
+### 4. Giữ chân
+- `[CHẶN] Mục 4 (Phần mở A — L6) · @0:28 ·` Bản A (đang dùng trong `script.md`) đẩy con số chứng minh điều kiện `"about thirty tips"` sang tận `@0:28` (rơi vào vùng chết 20–33s của L6), chưa nêu quy tắc `"one-third"` trong hook và không có câu hỏi/loop ở 10s đầu.
+  Before: `"That Christmas cactus blooming on your windowsill right now can turn into ten free plants by next Christmas [C38]. It doesn't take anything fancy, folks. Just a glass of water and a little patience [C13]. But don't reach for the scissors yet. While it's in bloom, it's best left alone [C01, C02]. Wait till the flowers fade, and for most of us that's late January or February [C02, C03]. So here's step one you can do tonight: count the branch tips. A plant with about thirty tips can spare ten cuttings, no problem [C38]."`
+  After:  `"Got a Christmas cactus blooming on your windowsill? If it's got about thirty branch tips, you can take ten cuttings and still stay under the one-third rule for a single year [C38]. That's ten free plants by next Christmas, folks, from a glass of water and a little patience [C13]. But don't reach for the scissors yet. While it's in bloom, it's best left alone [C01, C02]. You'll cut once the flowers fade, before it starts growing hard in March or early April [C02, C03]. So here's step one you can do tonight: count the branch tips."` *(C38, C13, C01, C02, C03 — thay bằng bản A3)*
+- *(Bản đồ loop kiểm trong `script.md` + `Header`: **Loop A** `@0:34` `"one free step before a cutting ever touches the water"` → `@3:14` `"let it sit out overnight before it ever goes near water"` = **160s** · **Loop B** `@4:53` `"five weeks apart on how fast roots show up"` → `@6:27` `"take the setup as a clue, not a sure thing"` = **94s** · **Loop C** `@8:59` `"one fall feeding habit"` → `@9:24` `"stop feeding right away"` = **25s** — đều ≤180s, L27 đạt; `FIRST_STEP` ≤30s, L24 đạt; `ACTION_TIP` @1:34, L16 đạt; `COMMENT_Q` @2:58, L22 đạt; `ENDING_FROM` 31 từ ≈11,3s, L23 đạt.)*
+
+### 5. Chấm phần mở (0–60 s) — 7 tiêu chí × 5 = /35
+- **Phương án A (đang dùng): 28/35**
+  - ① Câu hỏi/loop ≤10s (**3/5**): `"That Christmas cactus blooming on your windowsill right now can turn into ten free plants by next Christmas"` (`@0:00–0:07`) chỉ khẳng định kết quả, không hỏi và chưa gieo loop (tới `@0:33` mới gieo).
+  - ② Bằng chứng/con số <20s (**2/5**): Trước 20s mới có `"ten free plants"` (lặp title); con số điều kiện `"A plant with about thirty tips can spare ten cuttings, no problem"` tới `@0:28–0:33` mới xuất hiện (trượt L6).
+  - ③ Trả lời lời hứa title ≤60s (**4/5**): Có `"glass of water"`, `"late January or February"`, `"count the branch tips"` (`@0:24`), `"thirty tips"` (`@0:28`), nhưng chưa nhắc quy tắc `"one-third"` trong hook.
+  - ④ Dựng được bằng footage/đồ hoạ (**5/5**): `"Christmas cactus blooming on your windowsill"`, `"glass of water"`, `"count the branch tips"` đều quay thật được.
+  - ⑤ Đúng Claim Ledger (**4/5**): Khớp C38, C13, C01–C03 nhưng `"helps keep it from turning to mush [C09, C10]"` gắn mã giá thể vào cơ chế chống thối trong nước.
+  - ⑥ Giọng kênh (**5/5**): 7/10 câu ≥5 từ rút gọn (70%), có `"folks"`, ấm, không nhãn tuổi, không tự nhận trồng.
+  - ⑦ Khác góc đối thủ (**5/5**): Mở bằng nhân 10 cây làm quà Giáng sinh năm sau, không trùng góc chăm tháng 10 / so nước vs đất / thay chậu.
+- **Phương án A2 (theo R2 vòng 1): 33/35**
+  - ① Câu hỏi/loop ≤10s (**5/5**): Mở ngay câu hỏi `"Got a Christmas cactus blooming on your windowsill?"` (`@0:00–0:03`) và `"About thirty?"` (`@0:05`).
+  - ② Bằng chứng/con số <20s (**4/5**): Có `"About thirty?"` (`@0:05`) và `"Take no more than one-third of the plant in a year, and a third of thirty's ten"` (`@0:14–0:21`, chỉ lố nhẹ mốc 20s 1 giây).
+  - ③ Trả lời lời hứa title ≤60s (**5/5**): Giao bước 1 `"Tonight, count the branch tips"` ở `@0:03`, điều kiện `"up to ten"`, `"only fifteen tips? Take five"`, `"glass of water"`, `"before it starts growing hard in March or early April"`, và loop A (`@0:34–0:44`).
+  - ④ Dựng được (**5/5**): Cảnh cây nở hoa, cốc nước, đếm ngọn, đồ hoạ 30→10 / 15→5.
+  - ⑤ Đúng Claim Ledger (**5/5**): Khớp C38, C13, C01–C03; bỏ vế cơ chế ở cuối (`"And there's one free step before a cutting ever touches the water. It won't cost you a dime"`).
+  - ⑥ Giọng kênh (**4/5**): 70% rút gọn, có `"folks"`, không nhãn tuổi, nhưng 3 nhịp hỏi-đáp ngắn liên tiếp (`"About thirty?"` / `"Here's the math, folks."` / `"Only fifteen tips? Take five."`) hơi dồn phép tính cho người nghe TV.
+  - ⑦ Khác góc đối thủ (**5/5**): Góc nhân 1→10 cây quà Giáng sinh theo quy tắc 1/3.
+- **Phương án A3 (theo R1 vòng 1): 35/35**
+  - ① Câu hỏi/loop ≤10s (**5/5**): Mở bằng `"Got a Christmas cactus blooming on your windowsill?"` (`@0:00–0:03`).
+  - ② Bằng chứng/con số <20s (**5/5**): Giải thích trọn vẹn điều kiện ngay `@0:03–0:12`: `"If it's got about thirty branch tips, you can take ten cuttings and still stay under the one-third rule for a single year"` — xong trước 20s rất xa (11,6s).
+  - ③ Trả lời lời hứa title ≤60s (**5/5**): Đủ 10 cây miễn phí Giáng sinh sau, cốc nước, điều kiện 30 ngọn & 1/3, mốc cắt (`"once the flowers fade, before it starts growing hard in March or early April"`), bước 1 (`"count the branch tips"` @0:30), và loop A (`@0:35–0:44`).
+  - ④ Dựng được (**5/5**): Toàn cảnh quay thật cây cửa sổ, cốc nước, tay đếm ngọn.
+  - ⑤ Đúng Claim Ledger (**5/5**): Khớp C38, C13, C01–C03; đã bỏ vế cơ chế chống thối chưa có nguồn ở câu loop A.
+  - ⑥ Giọng kênh (**5/5**): 9/10 câu ≥5 từ rút gọn (90%), nhịp chảy tự nhiên dễ nghe trên TV, có `"folks"`, `"won't cost you a dime"`, không nhãn tuổi.
+  - ⑦ Khác góc đối thủ (**5/5**): Góc 12 tháng nhân 10 cây quà Giáng sinh, tách hẳn video tháng 10 / nước vs đất / thay chậu.
+- **Khuyến nghị chọn bản:** **Nên dùng A3 (35/35)** vì chốt xong bằng chứng `30 ngọn + quy tắc 1/3` ngay giây 11,6 (đạt L6 mạnh nhất), nhịp nói mượt nhất cho khán giả 60–80 nghe TV (90% rút gọn), và không vướng lỗi C09–C10 của bản A. (Xếp nhì: A2 33/35; bỏ bản A 28/35.)
+
+### 6. Cảnh báo cho người dựng (vùng đã sửa)
+- **Vùng 1 (`@2:05–2:54`):** Phải dùng đúng ảnh/clip phân biệt cạnh lá nhọn (**Thanksgiving cactus**) vs cạnh tròn (**Christmas cactus**) [C36]; cảnh thú cưng chỉ ngồi cạnh cây, không quay cảnh nhai lá, kèm thẻ nguồn `ASPCA Plant List (C32)`.
+- **Vùng 2 (`@3:10–3:50`):** Cảnh phơi cành trên khăn giấy phải ở chỗ **khô ráo, râm mát** (không đặt nắng gắt ngoài cửa sổ) và hiện thẻ 4 nguồn extension C09–C12.
+- **Vùng 5–6 (`@5:36–6:40`):** Cốc nước chỉ ngập **đáy cành** [C14]; `GFX M3` giữ nguyên 4 dòng số liệu kết bằng `CHECK WEEK 3 · WAIT TO WEEK 8`, **không** để nhãn giải thích `HUMIDITY = SPEED`.
+- **Vùng 7 (`@7:21–8:14`):** Quay chậu 4 inch cắm 3 cành sâu ~1 inch có **nhãn ghi tháng cắt**, không tưới sũng nước khi mới sang chậu.
+- **Vùng 9 (`@9:04–9:32`) & Phần mở:** Bón phân phải có cảnh cất chai trên cao xa trẻ em/thú cưng; ở Hook tuyệt đối **không** quay cảnh cắt cành khi cây đang nở hoa.
+
+**Hook: A3 35/35 (A2 33/35 · A 28/35)** · **3 điểm mạnh nhất:** (1) Đưa cảnh báo ASPCA + phân biệt Thanksgiving/Christmas cactus lên ngay M1 đúng chuẩn CR5; (2) Bảng đối chiếu M3 ở Vùng 6 giữ trung thực tuyệt đối (`"Nobody spells out why, so take the setup as a clue, not a sure thing"`); (3) Bản A3 vừa đóng trọn điều kiện 30 ngọn / quy tắc 1/3 ở giây 11,6 vừa giữ giọng rút gọn 90% · **ĐẠT CÓ SỬA** *(thay Hook A trong `script.md` bằng A3 và chỉnh câu cuối đoạn tổng quan Vùng 1 `"let the buds set in fall"`).*

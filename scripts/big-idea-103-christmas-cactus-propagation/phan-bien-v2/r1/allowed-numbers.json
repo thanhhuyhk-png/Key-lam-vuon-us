@@ -1,0 +1,26 @@
+{
+  "allowed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    15,
+    30
+  ],
+  "_ghi_chu": {
+    "1": "one-third rule (C38) · one inch roots (C21) · one inch deep (C34) · one left over (10−9) · once a month (C29–C31) · first week or two (lời kênh)",
+    "2": "two to three weeks (C17) · two or three days callus (C11) · two to five segments (C06) · at least two segments (C35) · two minutes yarn (mẹo kênh)",
+    "3": "three segments middle (C08) · three to eight weeks (C18, C19) · three cuttings per pot (C33) · every three years (C22, C23) · three full gift pots (C33 phép tính) · week three (D1)",
+    "4": "four-inch pot (C33) · three or four / four or five years (C24, C25)",
+    "5": "two to five segments (C06) · take five of fifteen (C38) · five weeks apart (C17 vs C20) · four or five years (C25)",
+    "6": "six to eight weeks (C20)",
+    "8": "three to eight / six to eight / as many as eight weeks (C16, C18–C20) · week eight",
+    "10": "ten cuttings = 1/3 of ~30 tips (C38) · title",
+    "15": "fifteen tips → five (C38 phép tính)",
+    "30": "about thirty tips (C38 phép tính)"
+  }
+}
