@@ -15,6 +15,11 @@ Mỗi scene:
   alt   hình dự phòng khi không có clip đúng nghĩa (t=S, thường là một id V hoặc G)
   p     prompt tiếng Anh, chỉ tả cảnh (t=V)
   text  chữ trên màn hình; số phải có trong lời đọc, trừ khi "num_ok": true
+Trường thêm theo references/garden-doc-visual-bible.md (map có "bible": "garden-doc-v1" thì kiểm chặt):
+  lock  "REAL" = ưu tiên hình thật (bible 13.1, sửa 30/11/2026): thiếu stock thì AI (t=V) được
+  card  {"kind": ...} theo tools/garden_cards.py (bible mục 12); claim = mã C.. (bắt buộc trừ kind timeline/pages/zones)
+  look  GD-Day-Natural | GD-Golden-Hour | GD-Holiday-Interior (mặc định lấy "look" ở đầu map) — garden_cut.py áp khi render
+  amb   tiếng nền (_LIBRARY/sfx/amb_<amb>.mp3) · foley: ["pour", ...] (_LIBRARY/sfx/foley_<k>.mp3) — garden_cut.py trộn khi render
 Không network, không tốn credit.
 """
 import json
@@ -24,7 +29,7 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 WPM_DEFAULT = 165
-WORDS = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten", "11": "eleven",
+WORDS = {"12": "twelve", "13": "thirteen", "14": "fourteen", "15": "fifteen", "16": "sixteen", "17": "seventeen", "18": "eighteen", "19": "nineteen", "20": "twenty", "30": "thirty", "40": "forty", "0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten", "11": "eleven",
          "50": "fifty", "60": "sixty", "70": "seventy"}
 
 
@@ -86,6 +91,9 @@ def cmd_check(path):
     print(f"{len(ok)} cảnh · {total} từ · ~{mins:.1f} phút @{m.get('wpm', WPM_DEFAULT)} wpm")
     for k, name in (("S", "stock"), ("G", "đồ họa"), ("V", "clip AI")):
         print(f"  {name}: {n[k]} cảnh · {words[k] / max(total, 1):.0%} thời lượng")
+    warns = bible_checks(m, ok, words, total, fails)
+    for w_ in warns:
+        print("  🟡 " + w_)
     gaps = sorted(ok, key=lambda s: -s["_w"])[:3]
     print("  cảnh dài nhất: " + " · ".join(f"{mmss(s['_t'])} {s['_w']} từ" for s in gaps) + " (mỗi cảnh sẽ chia nhiều shot ≤4 giây)")
     if fails:
@@ -93,6 +101,66 @@ def cmd_check(path):
         print("\n".join("  - " + f for f in fails))
         sys.exit(1)
     print("PASS")
+
+
+CARDS = ("notice", "vs", "table", "timeline", "two", "pages", "thermo", "zones", "y")
+NO_CLAIM = ("timeline", "pages", "zones")
+LOOKS = ("GD-Day-Natural", "GD-Golden-Hour", "GD-Holiday-Interior")
+
+
+def bible_checks(m, ok, words, total, fails):
+    """Luật lock/card của garden-doc-visual-bible. Map có "bible": "garden-doc-v1" → lỗi chặn; map cũ → chỉ cảnh báo."""
+    strict = m.get("bible") == "garden-doc-v1"
+    bad = fails if strict else []
+    warns = []
+    for s in ok:
+        tag = s["a"][:40]
+        lock = s.get("lock")
+        card = (s.get("card") or {}).get("kind") if isinstance(s.get("card"), dict) else s.get("card")
+        if s.get("look") and s["look"] not in LOOKS:
+            bad.append(f"look không hợp lệ ({s['look']}): {tag}")
+        if lock not in (None, "", "REAL"):
+            bad.append(f"lock không hợp lệ ({lock}): {tag}")
+        # 30/11/2026 user chốt: REAL = ưu tiên thật, không còn cấm AI.
+        if lock == "REAL" and s["t"] == "G" and not card:
+            bad.append(f"cảnh REAL chuyển đồ họa phải có card: {tag}")
+        if card and card not in CARDS:
+            bad.append(f"card không hợp lệ ({card}): {tag}")
+        if card and s["t"] != "G":
+            bad.append(f"card chỉ dùng cho t=G: {tag}")
+        if card and card not in NO_CLAIM and not s.get("claim"):
+            bad.append(f"thẻ {card} thiếu mã claim C..: {tag}")
+        if strict and s["t"] == "G" and not card:
+            bad.append(f"cảnh đồ họa thiếu card: {tag}")
+    if not strict:
+        warns += [f"(map cũ, không chặn) {b}" for b in bad]
+        if not any(s.get("lock") or s.get("card") for s in ok):
+            return warns
+    real = [s for s in ok if s.get("lock") == "REAL"]
+    rs = sum(1 for s in real if s["t"] == "S")
+    rg = sum(1 for s in real if s["t"] == "G")
+    rv = sum(1 for s in real if s["t"] == "V")
+    print(f"  REAL (ưu tiên thật): {len(real)} · stock {rs} · AI {rv} · thẻ {rg}")
+    kind = lambda s: s["card"].get("kind") if isinstance(s.get("card"), dict) else s.get("card")
+    cards = [s for s in ok if s.get("card")]
+    if cards:
+        print("  thẻ: " + " · ".join(f"{c} {sum(1 for s in cards if kind(s) == c)}" for c in CARDS if any(kind(s) == c for s in cards)))
+    if strict and m.get("look") not in LOOKS:
+        fails.append(f"map thiếu look mặc định ({' / '.join(LOOKS)})")
+    if strict:
+        if words["V"] / max(total, 1) > 0.65:
+            warns.append(f"clip AI {words['V'] / max(total, 1):.0%} > 65% (bible 7.1)")
+        mid = [s for s in cards if 240 <= s["_t"] <= 360 and kind(s) in ("table", "vs")]
+        if total / m.get("wpm", WPM_DEFAULT) > 6 and not mid:
+            fails.append("phút 4–6 chưa có thẻ table hoặc vs (bible 12.2 mục 3)")
+        first = [s for s in cards if s["_t"] < 60]
+        if len(first) < 2:
+            warns.append(f"phút đầu có {len(first)} thẻ (bible 12.2: 2–3)")
+        times = sorted(s["_t"] for s in cards)
+        for t0, t1 in zip(times, times[1:]):
+            if t1 - t0 < 7:
+                warns.append(f"hai thẻ cách nhau {t1 - t0:.1f}s < 7s quanh {mmss(t0)}")
+    return warns
 
 
 def cmd_queries(path):
@@ -120,6 +188,7 @@ def cmd_prompts(path):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3 or sys.argv[1] not in ("check", "queries", "prompts"):
+    cmds = {"check": cmd_check, "queries": cmd_queries, "prompts": cmd_prompts}
+    if len(sys.argv) != 3 or sys.argv[1] not in cmds:
         sys.exit(__doc__)
-    {"check": cmd_check, "queries": cmd_queries, "prompts": cmd_prompts}[sys.argv[1]](sys.argv[2])
+    cmds[sys.argv[1]](*sys.argv[2:])

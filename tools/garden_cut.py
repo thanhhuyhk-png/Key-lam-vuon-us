@@ -9,6 +9,8 @@ plan: khớp câu mở với voice.srt, chia shot theo hợp đồng nhịp, gá
 Hết clip của cảnh thì mượn theo nhóm chủ đề; cột fallback: 0 đúng cảnh · 1 cùng chủ đề · 2 chủ đề gần · 3 chưa có hình.
 Hợp đồng: 0–1′ shot ≤3,0s (TB ≤2,2) · 1–3′ ≤4,0s (TB ≤3,0) · sau 3′ ≤4,0s (TB ≤3,5); một file ≤3 lần, không lặp trong 60s.
 Chữ: Impact vàng (từ khóa), thẻ nguồn nền tối ở trên giữa, mỗi chữ có woosh. Giọng chuẩn -14 LUFS. Nhạc nền trộn sau bằng tools/garden_music.py.
+Nâng cấp 30/11/2026 (references/garden-doc-visual-bible.md): có voice/voice.words.json (tools/eleven_voice.py) thì dùng mốc thật từng từ thay vì chia đều trong câu SRT;
+áp look màu theo trường "look" của cảnh (mặc định "look" ở đầu map, bộ lọc trong tools/garden_look.py); trộn tiếng nền "amb" và foley "foley" từ _LIBRARY/sfx.
 """
 import argparse
 import csv
@@ -23,6 +25,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import garden_cards
+from garden_look import LOOKS
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -38,6 +41,7 @@ TOPIC_OF = {sid: k for k, v in TOPICS.items() for sid in v.split()}
 FALLBACK_ORDER = {"rest": ["light", "pots"], "water": ["pots", "rest"], "flower": ["pepper", "light"], "door": ["pots", "rest"], "frost": ["light", "pepper"]}
 GCARD_MAX = 7.0
 WOOSH = ROOT / "_LIBRARY" / "sfx" / "woosh.mp3"
+SFX = ROOT / "_LIBRARY" / "sfx"
 
 
 def norm(s):
@@ -80,8 +84,12 @@ def limits(t):
     return (2.2, 3.0) if t < 60 else (3.0, 4.0) if t < 180 else (3.5, 4.0)
 
 
-def scene_times(m, tts, cues):
-    wt = word_times(cues)
+def scene_times(m, tts, cues, words_json=None):
+    if words_json and pathlib.Path(words_json).exists():
+        W = json.loads(pathlib.Path(words_json).read_text(encoding="utf-8"))["words"]
+        wt = [(x, w["s"]) for w in W for x in norm(w["w"])]
+    else:
+        wt = word_times(cues)
     src, dst = norm(tts), [w for w, _ in wt]
     mapping = {}
     for tag, a, b, c, d in difflib.SequenceMatcher(None, src, dst, autojunk=False).get_opcodes():
@@ -106,7 +114,7 @@ def cmd_plan(a):
     m = json.loads(p.read_text(encoding="utf-8"))
     tts = (p.parent / m["script"]).read_text(encoding="utf-8").split("## TTS SCRIPT", 1)[1].strip()
     cues = parse_srt(p.parent / "voice" / "voice.srt")
-    scene_times(m, tts, cues)
+    scene_times(m, tts, cues, p.parent / "voice" / "voice.words.json")
     res = {}
     for r in csv.DictReader(open(p.parent / "footage" / "picks-resolved.csv", encoding="utf-8-sig")):
         res.setdefault(r["scene"], []).append(r["file"])
@@ -114,10 +122,13 @@ def cmd_plan(a):
     durs, uses, last, pos = {}, {}, {}, {}
     pool = {}
     for s in m["scenes"]:
+        # Nhiều clip AI mỗi cảnh: "files" (cảnh V) và "extra_ai" (bù cho cảnh S) — chỉ nhận file đã có trên đĩa.
         if s["t"] == "S":
-            pool[s["id"]] = res.get(s["id"], [])
+            pool[s["id"]] = res.get(s["id"], []) + [str(ai / f) for f in s.get("extra_ai", []) if (ai / f).exists()]
         elif s["t"] == "V":
-            pool[s["id"]] = [str(ai / (s.get("file") or s["id"] + ".mp4"))]
+            fs = s.get("files") or [s.get("file") or s["id"] + ".mp4"]
+            # Không còn clip nào trên đĩa (loại QC / hết hạn mức) → để trống cho topic_fallback lấp, không trỏ tệp ma.
+            pool[s["id"]] = [str(ai / f) for f in fs if (ai / f).exists()]
     src_scene = {s["id"]: s for s in m["scenes"]}
     trim = {}
     for s in m["scenes"]:
@@ -127,8 +138,19 @@ def cmd_plan(a):
     for fl in {f for v in pool.values() for f in v}:
         if pathlib.Path(fl).name in m.get("clip_trim", {}):
             trim[fl] = m["clip_trim"][pathlib.Path(fl).name]
-    by_topic = {k: [f for sid in v.split() for f in pool.get("093-" + sid, [])] for k, v in TOPICS.items()}
+    # Nhóm chủ đề: map mới khai "topics": {nhóm: [id cảnh]} (bible 13.3); không có thì dùng bảng cứng của 093.
+    if m.get("topics"):
+        tps = {k: list(v) for k, v in m["topics"].items()}
+        by_topic = {k: [f for sid in v for f in pool.get(sid, [])] for k, v in tps.items()}
+        topic_of = {sid: k for k, v in tps.items() for sid in v}
+        fb_order = m.get("topic_fallback", {})
+    else:
+        by_topic = {k: [f for sid in v.split() for f in pool.get("093-" + sid, [])] for k, v in TOPICS.items()}
+        topic_of = {s_["id"]: TOPIC_OF.get(s_["id"][-2:], "pots") for s_ in m["scenes"]}
+        fb_order = FALLBACK_ORDER
+    last_resort = m.get("topic_last", ["pots", "pepper"])
     cuts = sorted({c[0] for c in cues})
+    total_end = cues[-1][1]
     shots, missing, need = [], 0, {}
 
     def take(f, t, d):
@@ -137,14 +159,26 @@ def cmd_plan(a):
         lo, hi = trim.get(f, (0.0, durs[f]))
         off = pos.get(f, lo + 0.2)
         if off + d > hi:
-            off = lo + 0.1
+            if m.get("rules", {}).get("no_repeat"):
+                # Không bao giờ bắt đầu sau đuôi clip (clip bị cắt ngắn khi QC): lùi điểm vào cho đủ độ dài shot.
+                off = max(lo, min(off, hi - d))
+            else:
+                off = lo + 0.1
         pos[f] = off + d + 0.3
         uses[f] = uses.get(f, 0) + 1
         last[f] = t
         return round(off, 2)
 
+    max_uses = int(m.get("rules", {}).get("max_uses_per_clip", 3))
+
     def ok(f, t):
-        return uses.get(f, 0) < 3 and t - last.get(f, -999) >= 60
+        if m.get("rules", {}).get("no_repeat"):
+            if f not in durs:
+                durs[f] = probe(f)
+            lo_, hi_ = trim.get(f, (0.0, durs[f]))
+            if hi_ - pos.get(f, lo_ + 0.2) < 1.2:  # clip đã dùng hết đoạn mới → không mượn nữa
+                return False
+        return uses.get(f, 0) < max_uses and t - last.get(f, -999) >= 60
 
     # Clip mượn không được dùng trước cảnh của chính nó dưới 60 giây; clip AI chỉ mượn sau cảnh của nó (tránh lộ hình trước lời đọc).
     home = {}
@@ -159,12 +193,16 @@ def cmd_plan(a):
         st, kind = home[f]
         return ok(f, t) and (t >= st or (kind != "V" and st - t >= 60)) and not any(k in f for k in no_borrow)
 
+    busy = 0.0  # thẻ có "hold" dài hơn cảnh của nó giữ màn hình sang cảnh sau; cảnh sau bắt đầu từ đây để không chồng shot (lệch tiếng).
     for s in m["scenes"]:
-        t = s["start"]
+        t = max(s["start"], busy)
+        if t >= s["end"] - 0.01:
+            continue
         if s["t"] == "G":
             ge = t + s["hold"] if s.get("hold") else s["end"] if s.get("full") or s["end"] - t <= GCARD_MAX + 2 else t + GCARD_MAX
+            ge = min(ge, total_end)
             shots.append({"scene": s["id"], "start": t, "end": ge, "type": "G", "file": "", "in": 0, "fallback": 0})
-            t = ge
+            t = busy = ge
         inner = [c for c in cuts if s["start"] + 1.2 < c < s["end"] - 1.0]
         while t < s["end"] - 0.01:
             avg, mx = limits(t)
@@ -173,17 +211,27 @@ def cmd_plan(a):
             if s["end"] - e < 1.0:
                 e = s["end"] if s["end"] - t <= mx else (t + s["end"]) / 2
             own = [f for f in pool.get(s["id"], []) if ok(f, t)]
+            if m.get("rules", {}).get("no_repeat"):
+                # Không lặp hình: phát tiếp đoạn chưa dùng của clip trong cảnh (đoạn nối nhau, không quay lại đầu clip).
+                def left(f):
+                    if f not in durs:
+                        durs[f] = probe(f)
+                    lo_, hi_ = trim.get(f, (0.0, durs[f]))
+                    return hi_ - pos.get(f, lo_ + 0.2)
+                own = [f for f in pool.get(s["id"], []) if left(f) >= min(e - t, 1.2)]
             fb = 0
             if own:
                 f = own[0]
                 if f in trim:
                     e = min(e, t + trim[f][1] - trim[f][0] - 0.2)
+                if m.get("rules", {}).get("no_repeat"):
+                    e = min(e, t + left(f))
             else:
                 f, fb = "", 3
-                tp = s.get("topic") or TOPIC_OF.get(s["id"][-2:], "pots")
-                for lvl, k in enumerate([tp] + FALLBACK_ORDER.get(tp, []) + ["pots", "pepper"]):
+                tp = s.get("topic") or topic_of.get(s["id"], last_resort[0])
+                for lvl, k in enumerate([tp] + fb_order.get(tp, []) + [x for x in last_resort if x in by_topic]):
                     # Clip đã trim chỉ nhận shot ngắn hơn đoạn dùng được, để không chạy lố sang đoạn đã bỏ.
-                    nb = sorted([x for x in by_topic[k] if borrow_ok(x, t) and (x not in trim or trim[x][1] - trim[x][0] - 0.2 >= e - t)], key=lambda x: uses.get(x, 0))
+                    nb = sorted([x for x in by_topic.get(k, []) if borrow_ok(x, t) and (x not in trim or trim[x][1] - trim[x][0] - 0.2 >= e - t)], key=lambda x: uses.get(x, 0))
                     if nb:
                         f, fb = nb[0], 1 if lvl == 0 else 2
                         break
@@ -197,7 +245,8 @@ def cmd_plan(a):
         w = csv.DictWriter(fh, fieldnames=["scene", "start", "end", "type", "file", "in", "fallback"])
         w.writeheader()
         w.writerows(shots)
-    json.dump({s["id"]: {"start": s["start"], "end": s["end"], "text": s.get("text", ""), "t": s["t"], "show": s["show"], "card": s.get("card")} for s in m["scenes"]},
+    json.dump({s["id"]: {"start": s["start"], "end": s["end"], "text": s.get("text", ""), "t": s["t"], "show": s["show"], "card": s.get("card"),
+                         "look": s.get("look") or m.get("look"), "amb": s.get("amb"), "foley": s.get("foley") or []} for s in m["scenes"]},
               open(p.parent / "footage" / "scenes-timed.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     total = cues[-1][1]
     secs = {k: sum(x["end"] - x["start"] for x in shots if x["type"] == k) for k in "SVG"}
@@ -285,8 +334,9 @@ def cmd_render(a):
             dirx = "(iw-ow)*t/%.3f" % d if i % 2 else "(iw-ow)*(1-t/%.3f)" % d
             cr = crops.get(pathlib.Path(s["file"]).name)
             pre = f"crop=iw*{cr[2]}:ih*{cr[3]}:iw*{cr[0]}:ih*{cr[1]}," if cr else ""
+            lk = LOOKS.get((scenes.get(s["scene"]) or {}).get("look") or "", "")
             vf = (f"{pre}scale={int(W * 1.06)}:{int(H * 1.06)}:force_original_aspect_ratio=increase,crop={int(W * 1.06)}:{int(H * 1.06)},"
-                  f"tpad=stop_mode=clone:stop_duration=5,crop={W}:{H}:'{dirx}':'(ih-oh)/2',fps={FPS},format=yuv420p")
+                  f"tpad=stop_mode=clone:stop_duration=5,crop={W}:{H}:'{dirx}':'(ih-oh)/2',{lk + ',' if lk else ''}fps={FPS},format=yuv420p")
             run(["ffmpeg", "-y", "-v", "error", "-ss", s["in"], "-i", s["file"], "-frames:v", str(frames), "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(out)])
         parts.append(out)
     texts = []
@@ -322,7 +372,49 @@ def cmd_render(a):
         ms = int(a_ * 1000)
         amix.append(f"[{1 + k}:a]volume=0.5,adelay={ms}|{ms}[s{k}]")
         labels += f"[s{k}]"
-    amix.append(f"{labels}amix=inputs={len(woosh_at) + 1}:duration=first:normalize=0[a]")
+    # Tiếng nền (gộp cảnh liền nhau cùng amb) + foley đầu cảnh — bible mục 11; thiếu tệp thì bỏ qua và báo.
+    beds, hits, miss, cur = [], [], set(), None
+    for k, sc in sorted(scenes.items(), key=lambda kv: kv[1]["start"]):
+        if sc["end"] <= t0 or sc["start"] >= t1:
+            continue
+        am = sc.get("amb")
+        if cur and am == cur[0] and abs(sc["start"] - cur[2]) < 0.3:
+            cur[2] = sc["end"]
+        else:
+            if cur:
+                beds.append(cur)
+            cur = [am, sc["start"], sc["end"]] if am else None
+        for j, f in enumerate(sc.get("foley") or []):
+            hits.append((f, sc["start"] + 0.15 + 0.6 * j))
+    if cur:
+        beds.append(cur)
+    n_in = len(woosh_at) + 1
+    for key, b0, b1 in beds:
+        f = SFX / f"amb_{key}.mp3"
+        if not f.exists():
+            miss.add(f.name)
+            continue
+        a0, a1 = max(b0, t0) - t0, min(b1, t1) - t0
+        cmd += ["-stream_loop", "-1", "-i", str(f)]
+        ms = int(a0 * 1000)
+        amix.append(f"[{n_in}:a]atrim=0:{a1 - a0:.3f},afade=t=in:d=0.8,afade=t=out:st={max(a1 - a0 - 0.8, 0):.3f}:d=0.8,volume=0.12,adelay={ms}|{ms}[b{n_in}]")
+        labels += f"[b{n_in}]"
+        n_in += 1
+    for key, at in hits:
+        f = SFX / f"foley_{key}.mp3"
+        if not f.exists():
+            miss.add(f.name)
+            continue
+        if not t0 <= at < t1:
+            continue
+        cmd += ["-i", str(f)]
+        ms = int((at - t0) * 1000)
+        amix.append(f"[{n_in}:a]volume=0.45,adelay={ms}|{ms}[f{n_in}]")
+        labels += f"[f{n_in}]"
+        n_in += 1
+    if miss:
+        print("THIẾU tệp tiếng nền/foley trong _LIBRARY/sfx (đã bỏ qua): " + ", ".join(sorted(miss)))
+    amix.append(f"{labels}amix=inputs={n_in}:duration=first:normalize=0[a]")
     run(cmd + ["-filter_complex", ";".join(amix), "-map", "[a]", "-c:a", "aac", "-b:a", "192k", str(aud)])
     out = build / ("preview.mp4" if a.to or a.start else "final.mp4")
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(aud), "-map", "0:v", "-map", "1:a", "-c", "copy", "-movflags", "+faststart", str(out)])

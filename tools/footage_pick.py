@@ -106,12 +106,18 @@ def cmd_search(a):
     p = pathlib.Path(a.map)
     m = json.loads(p.read_text(encoding="utf-8"))
     exclude = [x for x in (a.exclude or "").split(",") if x]
-    scenes = [s for s in m["scenes"] if s["t"] == "S"]
+    # bible 13.2: cảnh lock REAL tìm trước (ngân sách cứng), cảnh mềm sau.
+    scenes = sorted([s for s in m["scenes"] if s["t"] == "S"], key=lambda s: s.get("lock") != "REAL")
+    if not env.get("PIXABAY_API_KEY"):
+        print("không có PIXABAY_API_KEY — chỉ tìm _LIBRARY + Pexels")
     res, seen = {}, set()
     for s in scenes:
         cs = library(" ".join(s["q"]).lower().split(), exclude, 1)
         cs += pexels(s["q"][0], env["PEXELS_API_KEY"], 4)
-        for q in s["q"][:2]:
+        if not env.get("PIXABAY_API_KEY") and len(s["q"]) > 1:
+            cs += pexels(s["q"][1], env["PEXELS_API_KEY"], 2)
+            time.sleep(1.0)
+        for q in (s["q"][:2] if env.get("PIXABAY_API_KEY") else []):
             cs += pixabay(q, env["PIXABAY_API_KEY"], 2)
             time.sleep(0.3)
         uniq = []
@@ -133,7 +139,7 @@ def cmd_search(a):
         d = ImageDraw.Draw(sh)
         for r, s in enumerate(batch):
             y = r * (THUMB_H + 22)
-            d.text((4, y + 2), f"{s['id']}  {s['show']}", font=font, fill=(255, 220, 80))
+            d.text((4, y + 2), f"{s['id']}{' [REAL]' if s.get('lock') == 'REAL' else ''}  {s['show']}", font=font, fill=(255, 220, 80))
             for c_i, c in enumerate(res[s["id"]]):
                 sh.paste(thumb_of(c), (c_i * THUMB_W, y + 22))
                 d.text((c_i * THUMB_W + 4, y + 26), f"{'abcdef'[c_i]} {c['src'][:3]} {c['dur']:.0f}s", font=font, fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))

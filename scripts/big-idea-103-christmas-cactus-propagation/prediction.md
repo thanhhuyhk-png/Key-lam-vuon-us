@@ -47,7 +47,8 @@
 2. **Hook A3 thay hook đã duyệt:** giữ chân @0:30 ≥ 65 %? So với hook A (không đo được — ghi lại để làm mẫu L6).
 3. **Editorial Signature M3 (bảng ra rễ 5:00–6:10):** đường cong phút 5–6 có phẳng không?
 4. **Chữ «10» có điều kiện:** bình luận có phàn nàn «cây tôi không đủ 10» không? (L17)
-5. **Thumbnail `1 → 10 PLANTS` / `CUT IN FEBRUARY`** vs phương án «WAIT TILL FEBRUARY» (Test & Compare).
+5. **Giọng Quentin (ElevenLabs, nam trầm trung niên, 156 từ/phút) thay giọng clone ai33 «Key gardent»:** giữ chân phút 0–1 và 4–6 có hơn trung vị các video giọng cũ không? Bình luận có nhắc giọng không? Giọng chuẩn kiểu audiobook có lệch luật dân dã L26 không?
+6. **Thumbnail `1 → 10 PLANTS` / `CUT IN FEBRUARY`** vs phương án «WAIT TILL FEBRUARY» (Test & Compare).
 
 ## 6. Quy tắc dừng & xoay
 - Giờ 48: CTR < 3 % trên ≥ 1.000 impressions → xem Test & Compare trước; không đổi title và thumbnail cùng lúc. Title dự phòng: «Christmas Cactus: Turn One Plant Into 10 Free Gifts».

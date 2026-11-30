@@ -28,7 +28,7 @@ Pipeline đầy đủ: xem `PIPELINE-GARDEN-US.md`.
 | "health check" / "sức khỏe kênh" / "kênh tụt view" / "audit kênh" | **`yt-channel-health-audit`** (chỉ kiểm sức khoẻ kênh, KHÔNG dùng để tìm chủ đề) | ~~yt-weekly-health-check~~ (đã xoá, skill mới thay thế) |
 | "SEO description" | **`mkt-yt-seo-description`** | |
 | "dịch sang ES" / "Spanish" | **`mkt-yt-translate-es`** | |
-| "lập bản đồ hình" / "tìm footage cho video" / "prompt clip AI" / "chuẩn bị dựng video" | **`garden-video-map`** *(TEST từ 01/11/2026)* | |
+| "lập bản đồ hình" / "tìm footage cho video" / "prompt clip AI" / "chuẩn bị dựng video" / "phân cảnh" / "storyboard" | **`garden-video-map`** *(TEST từ 01/11/2026)* + chuẩn hình **`references/garden-doc-visual-bible.md`** *(máy quay ảo, ống kính, màu US, bối cảnh, tủ đồ, QC 8 điểm — TEST 3 video từ 103)* | |
 | "caption news" / "làm video caption news" / "video tin tức làm vườn" / "garden caption news" | **`garden-caption-news`** | |
 
 **Quy tắc vàng:** Mọi yêu cầu liên quan đến "viết kịch bản" cho kênh Garden US đều đi qua `skill-garden-us-pipeline`. Skill này là orchestrator — nó tự gọi các skill con.

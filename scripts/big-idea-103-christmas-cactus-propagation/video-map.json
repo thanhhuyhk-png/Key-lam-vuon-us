@@ -1,0 +1,1546 @@
+{
+ "topics": {
+  "cactus": [
+   "103-01",
+   "103-02",
+   "103-06",
+   "103-08",
+   "103-11",
+   "103-14",
+   "103-15",
+   "103-16",
+   "103-20",
+   "103-21",
+   "103-46",
+   "103-54",
+   "103-58"
+  ],
+  "water": [
+   "103-03",
+   "103-07",
+   "103-29",
+   "103-31",
+   "103-32",
+   "103-33",
+   "103-34",
+   "103-37",
+   "103-39",
+   "103-40"
+  ],
+  "care": [
+   "103-04",
+   "103-09",
+   "103-12",
+   "103-18",
+   "103-50",
+   "103-52",
+   "103-53",
+   "103-56",
+   "103-57"
+  ],
+  "cuttings": [
+   "103-22",
+   "103-24",
+   "103-25",
+   "103-26",
+   "103-28"
+  ],
+  "pots": [
+   "103-41",
+   "103-42",
+   "103-44",
+   "103-45",
+   "103-48",
+   "103-49",
+   "103-55"
+  ]
+ },
+ "topic_fallback": {
+  "water": [
+   "cuttings",
+   "cactus"
+  ],
+  "pots": [
+   "cactus",
+   "cuttings"
+  ],
+  "care": [
+   "cactus"
+  ],
+  "cuttings": [
+   "cactus"
+  ],
+  "cactus": [
+   "pots",
+   "care",
+   "cuttings",
+   "water"
+  ]
+ },
+ "topic_last": [
+  "cactus",
+  "care",
+  "pots",
+  "cuttings",
+  "water"
+ ],
+ "video": "big-idea-103-christmas-cactus-propagation",
+ "script": "script.md",
+ "wpm": 156,
+ "bible": "garden-doc-v1",
+ "look": "GD-Holiday-Interior",
+ "style": "Photorealistic American home-garden documentary. A Christmas cactus (Schlumbergera) with flat glossy jointed leaf-like segments linked end to end, rounded scalloped edges, tubular hot-pink flowers at the stem tips, no spines. Midwest farmhouse kitchen: butcher-block counter, white shiplap, window over the sink, winter light. When hands appear: @TAY_A: older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring. Full-frame cinema camera look, natural color science, true-to-life greens, soft lifted shadows, slow steady camera.",
+ "negative": "text, captions, letters, numbers, watermark, logo, brand labels, readable labels, faces, heads, reflections of faces, full body, spines, prickly cactus, round leaves, succulent rosette, oversaturated neon green, teal and orange grade, fisheye, shallow f/1.4 blur, European power outlets, metric labels, extra fingers, deformed hands, time-lapse growth, fast motion",
+ "rules": {
+  "max_uses_per_clip": 4,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (video AI) — user chốt 30/11/2026: stock thật chỉ phụ hoạ",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json",
+  "render": "user 30/11/2026: Muse render đủ, mỗi đoạn hình một clip riêng, không cắt dùng lại (footage/render-plan.json, 62 clip)",
+  "no_repeat": true
+ },
+ "scenes": [
+  {
+   "id": "103-01",
+   "sec": "HOOK",
+   "t": "S",
+   "a": "Got a Christmas cactus blooming on your windowsill?",
+   "show": "Christmas cactus nở hồng rực trên bậu cửa sổ bếp mùa đông, ngoài kính có tuyết/ánh lạnh",
+   "q": [
+    "christmas cactus blooming windowsill",
+    "pink christmas cactus flowers window",
+    "holiday cactus bloom close up"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "-",
+   "proof": 1,
+   "lens": "50 f/4",
+   "angle": "low",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus"
+  },
+  {
+   "id": "103-02",
+   "sec": "HOOK",
+   "t": "V",
+   "a": "If it's got about thirty branch tips,",
+   "show": "ngón tay chạm lần lượt các đầu cành, thấy rõ đốt dẹt",
+   "q": [
+    "hand touching christmas cactus stems",
+    "christmas cactus segments close up",
+    "finger counting plant tips"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "30 TIPS → 10 CUTTINGS",
+   "claim": "C38",
+   "proof": 4,
+   "lens": "85 f/5.6",
+   "angle": "eye-seated",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently touching the tip of each stem of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines, tubular hot-pink flowers at the stem tips, one tip after another, on a butcher-block counter by a farmhouse kitchen window in winter, soft window light from the left. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-02.mp4",
+    "103-02-2.mp4"
+   ]
+  },
+  {
+   "id": "103-03",
+   "sec": "HOOK",
+   "t": "S",
+   "a": "That's ten free plants by next Christmas,",
+   "show": "cốc thuỷ tinh có cành Christmas cactus ra rễ trắng, nước chỉ chạm đáy",
+   "q": [
+    "plant cutting rooting in glass of water",
+    "propagation jar white roots",
+    "christmas cactus cutting water roots"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "C13",
+   "proof": 4,
+   "lens": "100M f/8",
+   "angle": "eye-seated",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water"
+  },
+  {
+   "id": "103-04",
+   "sec": "HOOK",
+   "t": "S",
+   "a": "But don't reach for the scissors yet.",
+   "show": "tay đặt cây kéo xuống bàn gỗ cạnh cây đang nở (không cắt)",
+   "q": [
+    "hand putting down scissors table plant",
+    "pruning shears on wooden table"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "C01",
+   "proof": 3,
+   "lens": "50 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "scissors_table"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "care"
+  },
+  {
+   "id": "103-05",
+   "sec": "HOOK",
+   "t": "G",
+   "a": "You'll cut once the flowers fade,",
+   "show": "lịch: tháng 12 ngắm hoa · tháng 2 cắt · tháng 3 cây mọc mạnh",
+   "card": {
+    "kind": "timeline",
+    "title": "WHEN TO CUT",
+    "items": [
+     "DEC|ENJOY BLOOMS",
+     "FEB|TAKE CUTTINGS",
+     "MAR|NEW GROWTH"
+    ],
+    "at": [
+     0,
+     0.25,
+     0.55,
+     0.8
+    ]
+   },
+   "claim": "C02",
+   "hold": 10,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-06",
+   "sec": "HOOK",
+   "t": "V",
+   "a": "So here's step one you can do tonight: count the branch tips.",
+   "show": "nhìn từ trên xuống: cây trong chậu, ngón tay chấm từng đầu cành",
+   "q": [
+    "top view christmas cactus pot",
+    "overhead hands plant stems counting"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "C38",
+   "proof": 3,
+   "lens": "50 f/5.6",
+   "angle": "top",
+   "move": "top",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "top-down view of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines, tubular hot-pink flowers at the stem tips in a terracotta pot on a wooden counter, an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tapping one stem tip with a fingertip. overhead top-down view, 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-06.mp4"
+   ]
+  },
+  {
+   "id": "103-07",
+   "sec": "HOOK",
+   "t": "V",
+   "a": "And there's one free step before a cutting ever touches the water.",
+   "show": "một đoạn cành dẹt treo lơ lửng ngay trên miệng cốc nước, chưa chạm nước (gieo loop)",
+   "p": "a single Christmas cactus cutting (flat glossy jointed leaf-like segments linked end to end, rounded scalloped edges, tubular hot-pink flowers at the stem tips, no spines) held just above the rim of a small clear drinking glass of shallow water on a wooden kitchen windowsill, the cutting not yet touching the water, soft winter window light from the left, 100mm macro, f/8, very slow push-in, still and calm",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "-",
+   "lens": "100M f/8",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "files": [
+    "103-07.mp4",
+    "103-07-2.mp4"
+   ]
+  },
+  {
+   "id": "103-08",
+   "sec": "M1",
+   "t": "V",
+   "a": "Start at the soil and follow each stem out to its very end.",
+   "show": "ngón tay lần theo một nhánh từ gốc đến đầu cành",
+   "q": [
+    "finger tracing plant stem",
+    "hand following christmas cactus branch"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "proof": 3,
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly tracing one stem of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines from the soil out to its tip with an index finger, on a butcher-block counter by a farmhouse kitchen window in winter, soft window light from the left. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-08.mp4",
+    "103-08-2.mp4"
+   ]
+  },
+  {
+   "id": "103-09",
+   "sec": "M1",
+   "t": "S",
+   "a": "When you're done, jot that number on a sticky note by the pot.",
+   "show": "tay ghi lên tờ giấy nhỏ cạnh chậu (giấy trống, không chữ đọc được)",
+   "q": [
+    "hand writing note on kitchen counter",
+    "pencil small note paper table"
+   ],
+   "alt": "V",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "lens": "50 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pencil"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "care"
+  },
+  {
+   "id": "103-10",
+   "sec": "M1",
+   "t": "G",
+   "a": "Now here's the rule that keeps your plant safe.",
+   "show": "thẻ quy tắc 1/3",
+   "card": {
+    "kind": "notice",
+    "title": "THE RULE",
+    "big": "1/3",
+    "small": "of the plant, once a year"
+   },
+   "claim": "C38",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-11",
+   "sec": "M1",
+   "t": "V",
+   "a": "If yours only has fifteen tips, take five this year.",
+   "show": "một cây Christmas cactus nhỏ hơn, ít nhánh",
+   "q": [
+    "small christmas cactus pot",
+    "young holiday cactus plant"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "15 TIPS → TAKE 5",
+   "claim": "C38",
+   "proof": 4,
+   "lens": "50 f/4",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "a small young a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines with only a few short branches in a little terracotta pot, on a butcher-block counter by a farmhouse kitchen window in winter, soft window light from the left. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-11.mp4",
+    "103-11-2.mp4"
+   ]
+  },
+  {
+   "id": "103-12",
+   "sec": "M1",
+   "t": "V",
+   "a": "Here's a free trick for tonight.",
+   "show": "tay buộc một vòng len đỏ lỏng quanh đầu cành khoẻ",
+   "q": [
+    "tying red yarn on plant stem",
+    "red string tied around plant branch",
+    "hand tying yarn houseplant"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "TIE YOUR 10 BEST TIPS",
+   "claim": "C38",
+   "proof": 3,
+   "lens": "85 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "care",
+   "p": "an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tying a loose loop of red yarn around the tip of one stem of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines, tubular hot-pink flowers at the stem tips, on a butcher-block counter by a farmhouse kitchen window in winter, soft window light from the left. 85mm lens, f/5.6, locked camera, slow gentle motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-12.mp4",
+    "103-12-2.mp4",
+    "103-12-3.mp4",
+    "103-12-4.mp4"
+   ]
+  },
+  {
+   "id": "103-13",
+   "sec": "M1",
+   "t": "G",
+   "a": "Here's the year in a nutshell.",
+   "show": "dòng thời gian cả năm",
+   "card": {
+    "kind": "timeline",
+    "title": "THE YEAR",
+    "items": [
+     "NOW|ENJOY BLOOMS",
+     "AFTER BLOOMS|CUT",
+     "SPRING|POT UP",
+     "FALL|STOP FEEDING AT BUDS"
+    ],
+    "at": [
+     0,
+     0.15,
+     0.4,
+     0.65,
+     0.85
+    ]
+   },
+   "claim": "C02",
+   "hold": 10,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-14",
+   "sec": "M1",
+   "t": "V",
+   "a": "While you're counting, look closely at the edges of those flat segments.",
+   "show": "macro mép một đốt lá dẹt",
+   "q": [
+    "christmas cactus leaf segment macro",
+    "holiday cactus stem edge close up"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "extreme close-up of the edge of one flat glossy green segment of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines, soft window light, plain blurred background. 100mm macro lens, f/8, everything on the subject sharp, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-14.mp4"
+   ]
+  },
+  {
+   "id": "103-15",
+   "sec": "M1",
+   "t": "V",
+   "a": "If they've got sharp, pointed teeth, you've got a Thanksgiving cactus.",
+   "show": "macro mép đốt có răng nhọn (Thanksgiving cactus) — ĐÚNG loài",
+   "q": [
+    "thanksgiving cactus leaf teeth close up",
+    "schlumbergera truncata segments macro"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "POINTED TEETH = THANKSGIVING",
+   "claim": "C36",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "extreme close-up of a Thanksgiving cactus (Schlumbergera truncata) stem: flat green jointed segments with two to four sharp pointed tooth-like projections along each edge, no spines, soft window light. 100mm macro lens, f/8, everything on the subject sharp, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-15.mp4"
+   ]
+  },
+  {
+   "id": "103-16",
+   "sec": "M1",
+   "t": "G",
+   "a": "If they're rounded and scalloped, that's a true Christmas cactus.",
+   "show": "macro mép đốt tròn, khía nhẹ (Christmas cactus thật)",
+   "q": [
+    "christmas cactus rounded segments close up",
+    "schlumbergera bridgesii leaves macro"
+   ],
+   "alt": "30/11: Muse 2 lần vẽ mép có răng (sai loài) → thẻ so sánh",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "ROUNDED = CHRISTMAS",
+   "claim": "C36",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "extreme close-up of a true Christmas cactus (Schlumbergera bridgesii) stem: flat green jointed segments with smooth rounded scalloped edges, no teeth, no spines. 100mm macro lens, f/8, everything on the subject sharp, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": null,
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "POINTED TEETH",
+      "THANKSGIVING"
+     ],
+     [
+      "ROUNDED EDGES",
+      "CHRISTMAS"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "103-17",
+   "sec": "M1",
+   "t": "G",
+   "a": "Here's the funny part.",
+   "show": "thẻ: phần lớn cây bán ra là Thanksgiving cactus",
+   "card": {
+    "kind": "notice",
+    "title": "MOST SOLD AS 'CHRISTMAS'",
+    "big": "THANKSGIVING",
+    "small": "both root the same way"
+   },
+   "claim": "C37",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-18",
+   "sec": "M1",
+   "t": "S",
+   "a": "If you've got a dog or cat, here's good news.",
+   "show": "mèo hoặc chó nằm yên gần chậu cây trong nhà (không gặm cây)",
+   "q": [
+    "cat sitting near houseplant windowsill",
+    "dog lying near plant indoors"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "ASPCA: NON-TOXIC TO DOGS & CATS",
+   "claim": "C32",
+   "proof": 4,
+   "lens": "35 f/5.6",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "care"
+  },
+  {
+   "id": "103-19",
+   "sec": "M1",
+   "t": "G",
+   "a": "Since yours might be the Thanksgiving kind,",
+   "show": "thẻ an toàn: kiểm danh sách ASPCA cho đúng cây · ăn nhiều thì gọi bác sĩ thú y",
+   "card": {
+    "kind": "notice",
+    "title": "ASPCA PLANT LIST",
+    "big": "CHECK YOUR PLANT",
+    "small": "chewed a lot? call your vet"
+   },
+   "claim": "C32",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-20",
+   "sec": "M1",
+   "t": "S",
+   "a": "So here's a question for you.",
+   "show": "hai cây (mép nhọn và mép tròn) đặt cạnh nhau trên bậu cửa",
+   "q": [
+    "two holiday cactus plants side by side",
+    "christmas and thanksgiving cactus comparison"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "TEETH OR SCALLOPS?",
+   "claim": "C36",
+   "proof": 2,
+   "lens": "35 f/5.6",
+   "move": "slide",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "extra_ai": [
+    "103-20-ai1.mp4"
+   ]
+  },
+  {
+   "id": "103-21",
+   "sec": "M2",
+   "t": "V",
+   "a": "Come February, it's time to cut.",
+   "show": "cây đã tàn hoa, cửa sổ ánh ngày cuối đông",
+   "q": [
+    "christmas cactus without flowers",
+    "holiday cactus green plant window"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C02",
+   "proof": 1,
+   "lens": "35 f/5.6",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "p": "a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines with no flowers, healthy green, in a terracotta pot on a kitchen windowsill in late winter daylight, frosty window. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-21.mp4"
+   ]
+  },
+  {
+   "id": "103-22",
+   "sec": "M2",
+   "t": "V",
+   "a": "Here's that step.",
+   "show": "các đoạn cành nằm trên khăn giấy ở chỗ râm, đầu cắt khô se lại (macro)",
+   "q": [
+    "plant cuttings drying on paper towel",
+    "succulent cutting callus close up"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "text": "DRY OVERNIGHT",
+   "claim": "C09",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "foley": [
+    "paper"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "cuttings",
+   "p": "several short cuttings of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines, each two or three segments long, lying on a white paper towel on a shaded wooden counter, the cut ends dry and sealed. 100mm macro lens, f/8, everything on the subject sharp, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-22.mp4",
+    "103-22-2.mp4"
+   ]
+  },
+  {
+   "id": "103-23",
+   "sec": "M2",
+   "t": "G",
+   "a": "If your house runs humid, give it two or three days instead.",
+   "show": "hai ô: nhà thường — qua đêm · nhà ẩm — 2–3 ngày",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "NORMAL HOUSE",
+      "OVERNIGHT"
+     ],
+     [
+      "HUMID HOUSE",
+      "2–3 DAYS"
+     ]
+    ]
+   },
+   "claim": "C11",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-24",
+   "sec": "M2",
+   "t": "V",
+   "a": "That dry end works like a little cap.",
+   "show": "cận đầu cành đã khô se mặt",
+   "q": [
+    "cutting callused end macro",
+    "dried cut stem end close up"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cuttings",
+   "p": "extreme close-up of the dry, sealed, slightly lighter cut end of a single cutting of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines lying on a paper towel. 100mm macro lens, f/8, everything on the subject sharp, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-24.mp4",
+    "103-24-2.mp4",
+    "103-24-3.mp4"
+   ]
+  },
+  {
+   "id": "103-25",
+   "sec": "M2",
+   "t": "V",
+   "a": "Now let's take those cuttings.",
+   "show": "tay vặn nhẹ một đoạn cành tại khớp đốt, cành rời ra (không dao)",
+   "q": [
+    "twisting christmas cactus segment off",
+    "hand breaking christmas cactus cutting",
+    "christmas cactus propagation cutting"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C06",
+   "proof": 3,
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "snap"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "cuttings",
+   "p": "an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring pinching one stem of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines and gently twisting so a three-segment piece comes free at the narrow joint, on a butcher-block counter by a farmhouse kitchen window in winter, soft window light from the left. 85mm lens, f/5.6, locked camera, slow motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-25.mp4"
+   ]
+  },
+  {
+   "id": "103-26",
+   "sec": "M2",
+   "t": "V",
+   "a": "You're looking for the joint,",
+   "show": "macro khớp đốt — chỗ hẹp nối hai đốt",
+   "q": [
+    "christmas cactus joint close up",
+    "holiday cactus segment joint macro"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "text": "CUT AT THE JOINT",
+   "claim": "C06",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cuttings",
+   "p": "extreme close-up of the narrow joint where two flat segments of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines meet. 100mm macro lens, f/8, everything on the subject sharp, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-26.mp4",
+    "103-26-2.mp4",
+    "103-26-3.mp4"
+   ]
+  },
+  {
+   "id": "103-27",
+   "sec": "M2",
+   "t": "G",
+   "a": "How long should each piece be?",
+   "show": "thẻ: 2–5 đốt mỗi cành, 3 là mức giữa an toàn",
+   "card": {
+    "kind": "notice",
+    "title": "EACH CUTTING",
+    "big": "2–5 SEGMENTS",
+    "small": "three is a safe middle"
+   },
+   "claim": "C08",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-28",
+   "sec": "M2",
+   "t": "V",
+   "a": "Keep going till you've got your ten,",
+   "show": "hàng ~10 cành giâm xếp thẳng trên khăn giấy",
+   "q": [
+    "plant cuttings laid out in a row",
+    "christmas cactus cuttings on paper towel"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C38",
+   "proof": 4,
+   "lens": "50 f/5.6",
+   "angle": "top",
+   "move": "top",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cuttings",
+   "p": "top-down view of about ten short cuttings of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines laid in a neat row on a white paper towel on a wooden counter. overhead top-down view, 50mm lens, f/5.6, slow slider move. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-28.mp4",
+    "103-28-2.mp4"
+   ]
+  },
+  {
+   "id": "103-29",
+   "sec": "M2",
+   "t": "V",
+   "a": "Now, if you've never rooted a single thing in your life,",
+   "show": "một cốc thuỷ tinh trơn rỗng trên bậu cửa sổ bếp ngập nắng (re-hook phút 4)",
+   "p": "an empty small clear drinking glass standing on a sunlit wooden kitchen windowsill in late winter, soft bokeh of a snowy yard outside, warm natural light, 50mm lens f/4, slow gentle push-in, quiet and inviting",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "files": [
+    "103-29.mp4",
+    "103-29-2.mp4"
+   ]
+  },
+  {
+   "id": "103-30",
+   "sec": "M2",
+   "t": "G",
+   "a": "Two university guides are five weeks apart",
+   "show": "hai ô: một nguồn 2–3 tuần · nguồn khác 6–8 tuần (gieo loop B)",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "ONE GUIDE",
+      "2–3 WEEKS"
+     ],
+     [
+      "ANOTHER",
+      "6–8 WEEKS"
+     ]
+    ]
+   },
+   "claim": "C17",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-31",
+   "sec": "M3",
+   "t": "S",
+   "a": "Here's the setup, and it's nothing fancy.",
+   "show": "tay đặt một cốc thuỷ tinh lên bậu cửa",
+   "q": [
+    "hand placing glass on windowsill",
+    "clear glass jar kitchen window"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "-",
+   "proof": 2,
+   "lens": "50 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "glass"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "extra_ai": [
+    "103-31-ai1.mp4"
+   ]
+  },
+  {
+   "id": "103-32",
+   "sec": "M3",
+   "t": "S",
+   "a": "Pour in just enough water to wet the bottom of each one.",
+   "show": "rót nước nông vào cốc, chỉ đủ ngập đáy cành",
+   "q": [
+    "pouring water into glass slow motion",
+    "pouring small amount of water jar"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "text": "JUST THE BOTTOM",
+   "claim": "C14",
+   "proof": 3,
+   "lens": "85 f/5.6",
+   "angle": "eye-seated",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "water"
+  },
+  {
+   "id": "103-33",
+   "sec": "M3",
+   "t": "V",
+   "a": "You can stand several cuttings in one jar.",
+   "show": "nhiều cành giâm đứng trong một lọ nước nông",
+   "q": [
+    "several plant cuttings in water jar",
+    "propagation station jar cuttings"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C35",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "p": "several cuttings of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines standing upright in one small clear glass jar with shallow water touching only the bottom of each cutting, on a bright windowsill. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-33.mp4"
+   ]
+  },
+  {
+   "id": "103-34",
+   "sec": "M3",
+   "t": "S",
+   "a": "Set the jar in bright light,",
+   "show": "lọ cành giâm trên bậu cửa sáng",
+   "q": [
+    "propagation jar on bright windowsill",
+    "cuttings in water sunlight window"
+   ],
+   "alt": "V",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C15",
+   "lens": "35 f/5.6",
+   "move": "slide",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "extra_ai": [
+    "103-34-ai1.mp4"
+   ]
+  },
+  {
+   "id": "103-35",
+   "sec": "M3",
+   "t": "G",
+   "a": "Here's an easy mistake to make.",
+   "show": "so sánh: ngập quá sâu ❌ vs chỉ ngập đáy ✅",
+   "card": {
+    "kind": "vs",
+    "left": "TOO DEEP",
+    "right": "JUST THE BOTTOM",
+    "mid": "VS"
+   },
+   "claim": "C14",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-36",
+   "sec": "M3",
+   "t": "G",
+   "a": "Here's where the university advice splits on timing.",
+   "show": "bảng 4 mốc thời gian ra rễ (Editorial Signature, CITE_ZONE)",
+   "card": {
+    "kind": "table",
+    "title": "ROOTS SHOW UP IN…",
+    "rows": [
+     [
+      "2–3 WEEKS",
+      "damp perlite · Wisconsin"
+     ],
+     [
+      "3–8 WEEKS",
+      "bagged pot · Penn State, Arizona"
+     ],
+     [
+      "6–8 WEEKS",
+      "perlite or sand · Iowa State"
+     ],
+     [
+      "UP TO 8",
+      "jar of water · UC ANR"
+     ]
+    ]
+   },
+   "claim": "C16",
+   "hold": 16,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-37",
+   "sec": "M3",
+   "t": "S",
+   "a": "So what's going on?",
+   "show": "chậu giâm trùm túi nhựa / khay perlite ẩm (cách các nguồn giâm)",
+   "q": [
+    "plastic bag over cutting pot humidity",
+    "cuttings in perlite tray"
+   ],
+   "alt": "V",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C18",
+   "lens": "50 f/4",
+   "move": "slide",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "extra_ai": [
+    "103-37-ai1.mp4"
+   ]
+  },
+  {
+   "id": "103-38",
+   "sec": "M3",
+   "t": "G",
+   "a": "So here's the answer for your glass.",
+   "show": "hai ô: kiểm tuần 3 · chờ tới tuần 8",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "CHECK",
+      "WEEK 3"
+     ],
+     [
+      "WAIT UNTIL",
+      "WEEK 8"
+     ]
+    ]
+   },
+   "claim": "C16",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-39",
+   "sec": "M3",
+   "t": "V",
+   "a": "Slow and steady wins this part.",
+   "show": "macro rễ trắng mảnh mới nhú ở đáy cành trong nước",
+   "q": [
+    "new white roots cutting in water macro",
+    "first roots propagation close up"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C16",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "p": "extreme close-up of the bottom of a cutting of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines in a clear glass of shallow water, a few thin new white roots just starting to show. 100mm macro lens, f/8, everything on the subject sharp, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-39.mp4",
+    "103-39-2.mp4"
+   ]
+  },
+  {
+   "id": "103-40",
+   "sec": "M3",
+   "t": "V",
+   "a": "When do you move them to soil?",
+   "show": "rễ dài khoảng 1 inch cạnh thước kẻ",
+   "q": [
+    "roots one inch long cutting ruler",
+    "rooted cutting roots measuring"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "text": "ROOTS ≈ 1 INCH",
+   "claim": "C21",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "water",
+   "p": "a rooted cutting of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines with white roots about one inch long, lying next to a wooden ruler on a paper towel. 100mm macro lens, f/8, everything on the subject sharp, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-40.mp4",
+    "103-40-2.mp4"
+   ]
+  },
+  {
+   "id": "103-41",
+   "sec": "M3",
+   "t": "V",
+   "a": "Once you've got those one-inch roots,",
+   "show": "hàng chậu đất nung nhỏ trống chờ trồng trên bàn gỗ",
+   "p": "a neat row of small empty 4-inch terracotta pots and a bag of potting mix with no label on a weathered wooden potting bench, soft daylight from a side window, 35mm lens f/5.6, slow slider move left to right",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "claim": "-",
+   "lens": "35 f/5.6",
+   "move": "slide",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "pots",
+   "files": [
+    "103-41.mp4",
+    "103-41-2.mp4"
+   ]
+  },
+  {
+   "id": "103-42",
+   "sec": "M4",
+   "t": "S",
+   "a": "Here's the trick for a full, gift-ready pot.",
+   "show": "tay cắm 3 cành có rễ vào một chậu đất nung 4 inch",
+   "q": [
+    "planting rooted cuttings in small pot",
+    "hands planting succulent cuttings terracotta"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "text": "3 PER 4-INCH POT",
+   "claim": "C33",
+   "proof": 3,
+   "lens": "50 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "pots",
+   "extra_ai": [
+    "103-42-ai1.mp4",
+    "103-42-ai2.mp4"
+   ]
+  },
+  {
+   "id": "103-43",
+   "sec": "M4",
+   "t": "G",
+   "a": "So your ten new plants make three full gift pots,",
+   "show": "hai ô: 10 cành → 3 chậu quà · +1 cho bạn",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "10 CUTTINGS",
+      "3 GIFT POTS"
+     ],
+     [
+      "+1",
+      "FOR YOU"
+     ]
+    ]
+   },
+   "claim": "C33",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-44",
+   "sec": "M4",
+   "t": "S",
+   "a": "Use a potting mix that drains well.",
+   "show": "ngón tay chọc lỗ và nén đất quanh cành",
+   "q": [
+    "pressing soil around cutting fingers",
+    "hand potting mix small pot"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "claim": "C13",
+   "proof": 3,
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "topic": "pots",
+   "extra_ai": [
+    "103-44-ai1.mp4"
+   ]
+  },
+  {
+   "id": "103-45",
+   "sec": "M4",
+   "t": "V",
+   "a": "Pop a small tag in each pot",
+   "show": "thẻ chậu trơn (không chữ) cắm vào chậu nhỏ",
+   "p": "a blank wooden plant tag being pushed gently into the soil of a small terracotta pot with a young Christmas cactus (flat glossy jointed leaf-like segments linked end to end, rounded scalloped edges, no spines), the hand stays still holding the tag, soft window light, 85mm lens f/5.6, locked camera",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "claim": "-",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "pots",
+   "files": [
+    "103-45.mp4",
+    "103-45-2.mp4"
+   ]
+  },
+  {
+   "id": "103-46",
+   "sec": "M4",
+   "t": "S",
+   "a": "Now let's talk about the mother plant,",
+   "show": "cây mẹ trong chậu hơi chật, rễ sát thành chậu",
+   "q": [
+    "root bound houseplant pot",
+    "christmas cactus in small pot"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C26",
+   "proof": 4,
+   "lens": "35 f/5.6",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "extra_ai": [
+    "103-46-ai1.mp4"
+   ]
+  },
+  {
+   "id": "103-47",
+   "sec": "M4",
+   "t": "G",
+   "a": "Repotting about once every three years is plenty.",
+   "show": "thẻ: thay chậu cây mẹ ~3 năm, sau khi tàn hoa",
+   "card": {
+    "kind": "notice",
+    "title": "REPOT THE MOTHER",
+    "big": "~3 YEARS",
+    "small": "right after blooming"
+   },
+   "claim": "C22",
+   "hold": 6,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-48",
+   "sec": "M4",
+   "t": "V",
+   "a": "When roots start poking out of the drainage hole, it's time.",
+   "show": "rễ lòi ra lỗ thoát nước đáy chậu (góc thấp)",
+   "q": [
+    "roots coming out of drainage hole",
+    "pot bound roots bottom of pot"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C25",
+   "proof": 4,
+   "lens": "100M f/8",
+   "angle": "low",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "pots",
+   "p": "low-angle close-up of the underside of a terracotta pot with white roots poking out of the drainage hole, on a wooden potting bench. 100mm macro lens, f/8, everything on the subject sharp, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-48.mp4",
+    "103-48-2.mp4"
+   ]
+  },
+  {
+   "id": "103-49",
+   "sec": "M4",
+   "t": "V",
+   "a": "From here, your new plants mostly look after themselves.",
+   "show": "hàng chậu cây con xanh trên bậu cửa sáng mùa xuân",
+   "p": "a row of small terracotta pots with young green Christmas cactus plants (flat glossy jointed leaf-like segments linked end to end, rounded scalloped edges, no spines) on a bright spring windowsill, sheer curtain, soft daylight, 35mm lens f/5.6, slow slider move",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "-",
+   "lens": "35 f/5.6",
+   "move": "slide",
+   "who": "none",
+   "amb": "kitchen_spring",
+   "topic": "pots",
+   "files": [
+    "103-49.mp4",
+    "103-49-2.mp4"
+   ]
+  },
+  {
+   "id": "103-50",
+   "sec": "M5",
+   "t": "S",
+   "a": "Through spring and summer, feed your plants once a month",
+   "show": "tay rót phân lỏng pha loãng vào bình tưới (chai không nhãn)",
+   "q": [
+    "diluting liquid fertilizer watering can",
+    "mixing plant food water"
+   ],
+   "alt": "G",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "claim": "C29",
+   "proof": 3,
+   "lens": "50 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_spring",
+   "foley": [
+    "pour"
+   ],
+   "topic": "care"
+  },
+  {
+   "id": "103-51",
+   "sec": "M5",
+   "t": "G",
+   "a": "You'll start in April and keep going through October.",
+   "show": "dòng thời gian bón phân: tháng 4 bắt đầu · mỗi tháng · tháng 10 / thấy nụ thì ngừng",
+   "card": {
+    "kind": "timeline",
+    "title": "FEEDING",
+    "items": [
+     "APR|START",
+     "MONTHLY|LIGHT DOSE",
+     "OCT|STOP AT BUDS"
+    ],
+    "at": [
+     0,
+     0.2,
+     0.5,
+     0.8
+    ]
+   },
+   "claim": "C30",
+   "hold": 10,
+   "topic": "cactus",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "103-52",
+   "sec": "M5",
+   "t": "V",
+   "a": "Keep that fertilizer up high,",
+   "show": "tay đặt chai phân (không nhãn) lên kệ cao",
+   "q": [
+    "placing bottle on high shelf",
+    "storing garden supplies shelf"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "lens": "35 f/5.6",
+   "move": "lock",
+   "who": "T2 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "care",
+   "p": "an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a plain bottle with no label on a high wooden kitchen shelf, only the hands and arm visible. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-52.mp4",
+    "103-52-2.mp4"
+   ]
+  },
+  {
+   "id": "103-53",
+   "sec": "M5",
+   "t": "V",
+   "a": "Once you notice buds starting to form, stop feeding right away.",
+   "show": "macro nụ hồng nhỏ ở đầu đốt",
+   "q": [
+    "christmas cactus buds close up",
+    "holiday cactus flower buds macro"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "text": "BUDS? STOP FEEDING",
+   "claim": "C28",
+   "proof": 4,
+   "lens": "100M f/8",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "care",
+   "p": "extreme close-up of small pink flower buds forming at the tips of the flat segments of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines. 100mm macro lens, f/8, everything on the subject sharp, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-53.mp4",
+    "103-53-2.mp4"
+   ]
+  },
+  {
+   "id": "103-54",
+   "sec": "M5",
+   "t": "V",
+   "a": "Getting it to bloom's a whole other story,",
+   "show": "cửa sổ chiều thu, ánh vàng, cây trong bóng mát",
+   "p": "a Christmas cactus (flat glossy jointed leaf-like segments linked end to end, rounded scalloped edges, tiny pink buds at the tips, no spines) on an autumn windowsill at golden hour, long soft shadows, maple leaves outside, 50mm lens f/4, very slow push-in",
+   "set": "SET_KITCHEN",
+   "look": "GD-Golden-Hour",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_fall",
+   "topic": "cactus",
+   "files": [
+    "103-54.mp4"
+   ]
+  },
+  {
+   "id": "103-55",
+   "sec": "M5",
+   "t": "V",
+   "a": "Will your new plants bloom their very first Christmas?",
+   "show": "chậu cây con xanh chưa có nụ",
+   "q": [
+    "young christmas cactus no flowers",
+    "small holiday cactus plant pot"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "C40",
+   "proof": 4,
+   "lens": "50 f/4",
+   "move": "lock",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "pots",
+   "p": "a small terracotta pot with a young green a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines, no buds yet, on a bright windowsill. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-55.mp4",
+    "103-55-2.mp4"
+   ]
+  },
+  {
+   "id": "103-56",
+   "sec": "M5",
+   "t": "V",
+   "a": "Picture next December.",
+   "show": "đôi tay (tay áo len kem) đưa ra một chậu nhỏ thắt nơ đỏ, tay giữ yên",
+   "p": "@TAY_A: older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring holding out a small terracotta pot with a blooming Christmas cactus (flat glossy jointed leaf-like segments linked end to end, rounded scalloped edges, tubular hot-pink flowers at the stem tips, no spines) tied with a red ribbon bow and a blank kraft gift tag, warm holiday kitchen background softly blurred, string lights bokeh, 85mm lens f/4, the hands stay still, only gentle light flicker",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "-",
+   "lens": "85 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "care",
+   "files": [
+    "103-56.mp4",
+    "103-56-2.mp4"
+   ]
+  },
+  {
+   "id": "103-57",
+   "sec": "M5",
+   "t": "V",
+   "a": "So tonight, before you forget,",
+   "show": "tay buộc len đỏ quanh đầu cành (gọi lại mẹo)",
+   "q": [
+    "tying red yarn on plant stem",
+    "red string tied around plant branch"
+   ],
+   "alt": "Ken Burns ảnh AI nếu clip lỗi",
+   "lock": "REAL",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "-",
+   "proof": 3,
+   "lens": "85 f/4",
+   "move": "lock",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "topic": "care",
+   "p": "an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tying a loose loop of red yarn around a stem tip of a Christmas cactus (Schlumbergera) with flat glossy green jointed leaf-like segments linked end to end, rounded scalloped segment edges, no spines, tubular hot-pink flowers at the stem tips, warm evening kitchen light. 85mm lens, f/5.6, locked camera, slow gentle motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, slow steady camera, one simple motion.",
+   "files": [
+    "103-57.mp4"
+   ]
+  },
+  {
+   "id": "103-58",
+   "sec": "KET",
+   "t": "S",
+   "a": "Gardeners like you don't buy new plants every December.",
+   "show": "cây mẹ nở rực cạnh hàng chậu con trên bậu cửa",
+   "q": [
+    "christmas cactus blooming with small pots",
+    "holiday plants windowsill christmas"
+   ],
+   "alt": "V",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "claim": "-",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "topic": "cactus",
+   "extra_ai": [
+    "103-58-ai1.mp4"
+   ]
+  }
+ ]
+}

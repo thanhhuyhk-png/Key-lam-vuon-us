@@ -91,7 +91,14 @@
       "analytics_sync": "none",
       "script_review": "opus",
       "script_review_external": "agy",
-      "script_review_editor": "sonnet"
+      "script_review_editor": "sonnet",
+      "video_map": "sonnet",
+      "stock_search": "haiku",
+      "stock_pick_vision": "sonnet",
+      "ai_prompts": "haiku",
+      "visual_qc": "sonnet",
+      "visual_qc_escalate": "opus",
+      "voice_and_assembly": "none"
     },
     "escalate_note": "Video high-stakes (launch/seasonal tentpole) → bump hook+script+script_audit lên opus thủ công.",
     "lane_remake": {
@@ -100,7 +107,8 @@
       "deep_research": "sonnet",
       "archetype_classify": "sonnet"
     },
-    "review_note": "2026-11-08: Bước 3R phản biện kép bắt buộc ≥2 vòng — R1 Agy (--sandbox, khác hãng) + R2 sub-agent Opus ngữ cảnh mới (chấm luôn Risk Score compliance). Người phản biện phải khác model người viết (script = sonnet). script_audit giữ cho audit sâu tùy chọn."
+    "review_note": "2026-11-08: Bước 3R phản biện kép bắt buộc ≥2 vòng — R1 Agy (--sandbox, khác hãng) + R2 sub-agent Opus ngữ cảnh mới (chấm luôn Risk Score compliance). Người phản biện phải khác model người viết (script = sonnet). script_audit giữ cho audit sâu tùy chọn.",
+    "visual_note": "2026-11-30: khâu hình theo references/garden-doc-visual-bible.md mục 15 — agent nhận đường dẫn + số mục, trả JSON + tóm tắt ≤10 dòng."
   },
   "lanes": {
     "big_idea": {
@@ -290,5 +298,18 @@
         "C": "user dan mau kich ban/transcript, khong co so — BAT BUOC truy nguoc video nguon; khong tim ra thi ha xuong LANE A muon bo xuong, khong goi la remake"
       }
     }
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "elevenlabs_voice_id": "Aa6nEBJJMKJwJkCx8VU2",
+    "model_id": "eleven_multilingual_v2",
+    "_note": "30/11/2026: Quentin (Narrator and Educator) dùng TEST ở big-idea-103 theo user. Đã thử clone aZWWZStqhUfAg0n5MSUC (Voice thảm họa - US): 204 từ/phút, nghỉ câu 0,1s — quá nhanh, chưa dùng. Khoá ELEVENLABS_API_KEY nằm trong .env."
+  },
+  "music": {
+    "provider": "suno-key4u",
+    "tool": "tools/garden_bgm.py",
+    "library": "_LIBRARY/music",
+    "default_preset": "warm-acoustic",
+    "_note": "user chốt 30/11/2026; khoá KEY4U_API_KEY chỉ đọc từ .env (workspace hoặc kit Edo), không ghi ở đây"
   }
 }
