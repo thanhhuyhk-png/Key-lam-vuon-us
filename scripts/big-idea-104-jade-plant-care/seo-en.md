@@ -34,18 +34,18 @@ Guidance in this video comes from university extension services (UW–Madison, C
 ---
 
 ## CHAPTERS
-(Tính từ kịch bản @165 wpm — tính lại từ voice/voice.words.json sau khi thu giọng)
+(Tính từ giọng thật voice/voice.words.json — Quentin 154,5 từ/phút, 10:45)
 
 0:00 Jade plant dropping leaves this winter?
 0:45 Mistake 1: watering like it's summer
-1:41 Reading the leaves: squishy vs. wrinkled
-2:16 How often to water: the soil makes the call
-3:36 Mistake 2: a spot that's too dim
-4:22 Pet safety: jade and the ASPCA
-6:06 Mistake 3: cold glass and drafts
-7:33 USDA zones 11–12 and repotting
-8:08 Helping a jade bloom in winter
-9:19 The winter symptom card
+1:43 Reading the leaves: squishy vs. wrinkled
+2:20 How often to water: the soil makes the call
+3:45 Mistake 2: a spot that's too dim
+4:34 Pet safety: jade and the ASPCA
+6:23 Mistake 3: cold glass and drafts
+7:58 USDA zones 11–12 and repotting
+8:39 Helping a jade bloom in winter
+9:56 The winter symptom card
 
 ---
 

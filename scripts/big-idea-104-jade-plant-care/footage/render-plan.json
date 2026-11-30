@@ -1,0 +1,508 @@
+{
+ "engine": "muse_video",
+ "giay": 10,
+ "khung": "16:9",
+ "khong_chu": true,
+ "chong_tinh": true,
+ "out_dir": "D:/0002-Team A Nam/_LIBRARY/_inbox/104/ai",
+ "jobs": [
+  {
+   "scene": "104-01",
+   "file": "104-01.mp4",
+   "sec": 3.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a few plump fallen jade leaves lying on a windowsill in front of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-02",
+   "file": "104-02.mp4",
+   "sec": 4.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of three plump, fleshy, oval fallen jade (Crassula ovata) leaves lying on a white-painted windowsill, frost patterns on the window glass behind. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-03",
+   "file": "104-03.mp4",
+   "sec": 7.3,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tilting a small copper watering can and pouring water into the soil of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, water pooling on the soil surface, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-05",
+   "file": "104-05.mp4",
+   "sec": 7.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a leggy jade plant (Crassula ovata) with long thin bare stems and widely spaced pale leaves, leaning toward a window in a dim corner of a farmhouse room in winter, gray light. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-06",
+   "file": "104-06.mp4",
+   "sec": 12.5,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding two fallen jade (Crassula ovata) leaves side by side in an open palm — one plump, swollen and glossy, the other thin and wrinkled — on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 100mm macro lens, f/8, locked camera, the hand stays still. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-06",
+   "file": "104-06-2.mp4",
+   "sec": 12.5,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding two fallen jade (Crassula ovata) leaves side by side in an open palm — one plump, swollen and glossy, the other thin and wrinkled — on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 100mm macro lens, f/8, locked camera, the hand stays still. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-07",
+   "file": "104-07.mp4",
+   "sec": 2.2,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring setting a small copper watering can down on a butcher-block counter beside a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, winter window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-08",
+   "file": "104-08.mp4",
+   "sec": 4.7,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing one index finger straight down into the dry potting soil of a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, up to the second knuckle. 100mm macro lens, f/8, locked camera, slow motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-09",
+   "file": "104-09.mp4",
+   "sec": 4.7,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a small copper watering can back on a wooden kitchen shelf, a jade plant softly blurred below. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-10",
+   "file": "104-10.mp4",
+   "sec": 9.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly watering the soil at the base of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, then lifting the watering can away. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-10",
+   "file": "104-10-2.mp4",
+   "sec": 9.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly watering the soil at the base of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, then lifting the watering can away. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-11",
+   "file": "104-11.mp4",
+   "sec": 11.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass, low winter sun, long soft shadows. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-11",
+   "file": "104-11-2.mp4",
+   "sec": 11.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass, low winter sun, long soft shadows. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-12",
+   "file": "104-12.mp4",
+   "sec": 5.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. pale weak winter afternoon light sliding slowly across the thick leaves of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, long shadows on the sill, snow outside. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-13",
+   "file": "104-13.mp4",
+   "sec": 9.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close-up of dark, soggy, waterlogged potting soil in a terracotta pot with water standing in the saucer underneath, the thick base stem of a jade plant (Crassula ovata) rising from it, dim winter light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-13",
+   "file": "104-13-2.mp4",
+   "sec": 9.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close-up of dark, soggy, waterlogged potting soil in a terracotta pot with water standing in the saucer underneath, the thick base stem of a jade plant (Crassula ovata) rising from it, dim winter light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-15",
+   "file": "104-15.mp4",
+   "sec": 9.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close-up of bone-dry cracked potting soil pulling away from the inner edge of a terracotta pot, a jade plant (Crassula ovata) above it with thin, wrinkled, shriveled leaves. 50mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-15",
+   "file": "104-15-2.mp4",
+   "sec": 9.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close-up of bone-dry cracked potting soil pulling away from the inner edge of a terracotta pot, a jade plant (Crassula ovata) above it with thin, wrinkled, shriveled leaves. 50mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-16",
+   "file": "104-16.mp4",
+   "sec": 5.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring picking up one fallen fleshy jade leaf from a white-painted windowsill, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-17",
+   "file": "104-17.mp4",
+   "sec": 7.2,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older woman's fingers with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently squeezing a swollen, soft, slightly translucent, waterlogged fallen jade (Crassula ovata) leaf. 100mm macro lens, f/8, locked camera, slow gentle motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-18",
+   "file": "104-18.mp4",
+   "sec": 5.2,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older woman's fingers with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a thin, wrinkled, shriveled jade (Crassula ovata) leaf, deep wrinkles like a raisin. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-20",
+   "file": "104-20.mp4",
+   "sec": 11.2,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring reaching toward a small copper watering can on a kitchen counter, pausing, then pulling back and resting on the counter, a jade plant beside it. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-20",
+   "file": "104-20-2.mp4",
+   "sec": 11.2,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring reaching toward a small copper watering can on a kitchen counter, pausing, then pulling back and resting on the counter, a jade plant beside it. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-21",
+   "file": "104-21.mp4",
+   "sec": 5.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot with dry soil on the surface, healthy and upright, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-24",
+   "file": "104-24.mp4",
+   "sec": 6.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. overhead top-down view of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring with one finger pushed into the soil of a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge. 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-25",
+   "file": "104-25.mp4",
+   "sec": 6.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in an unglazed terracotta clay pot standing next to an empty plain plastic pot on a butcher-block counter, soft window light. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-26",
+   "file": "104-26.mp4",
+   "sec": 8.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a plain unlabeled bottle of liquid plant food up on a high wooden kitchen shelf. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-26",
+   "file": "104-26-2.mp4",
+   "sec": 8.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a plain unlabeled bottle of liquid plant food up on a high wooden kitchen shelf. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-27",
+   "file": "104-27.mp4",
+   "sec": 11.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge on a sunny windowsill, sunlight patches slowly moving across the sill, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-27",
+   "file": "104-27-2.mp4",
+   "sec": 11.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge on a sunny windowsill, sunlight patches slowly moving across the sill, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-28",
+   "file": "104-28.mp4",
+   "sec": 15.1,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge sitting close to a bright sunny south-facing window in a farmhouse kitchen, winter sunshine, snow outside. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-28",
+   "file": "104-28-2.mp4",
+   "sec": 15.1,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge sitting close to a bright sunny south-facing window in a farmhouse kitchen, winter sunshine, snow outside. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-29",
+   "file": "104-29.mp4",
+   "sec": 15.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a leggy jade plant (Crassula ovata) with long skinny stems, lots of bare stem between widely spaced leaves, the whole plant leaning toward a window across a dim room. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-29",
+   "file": "104-29-2.mp4",
+   "sec": 15.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a leggy jade plant (Crassula ovata) with long skinny stems, lots of bare stem between widely spaced leaves, the whole plant leaning toward a window across a dim room. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-30",
+   "file": "104-30.mp4",
+   "sec": 6.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close-up of pale, washed-out light-green jade (Crassula ovata) leaves spaced far apart on a thin stem, dim indoor light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-32",
+   "file": "104-32.mp4",
+   "sec": 9.2,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring carrying a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot and setting it down near a bright sunny south-facing window, winter sun pouring in. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-32",
+   "file": "104-32-2.mp4",
+   "sec": 9.2,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring carrying a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot and setting it down near a bright sunny south-facing window, winter sun pouring in. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-33",
+   "file": "104-33.mp4",
+   "sec": 3.4,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) on a dim north-facing windowsill under flat gray winter light, dull colors, overcast sky outside. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-34",
+   "file": "104-34.mp4",
+   "sec": 5.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a tabby cat lying in a patch of winter sunshine on a wide farmhouse windowsill, no plants on the sill, relaxed and still. 50mm lens, f/4, locked camera, only the cat's tail moves slowly. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-36",
+   "file": "104-36.mp4",
+   "sec": 11.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring lifting a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot onto a high sunny wooden plant shelf above a kitchen counter. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-36",
+   "file": "104-36-2.mp4",
+   "sec": 11.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring lifting a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot onto a high sunny wooden plant shelf above a kitchen counter. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-37",
+   "file": "104-37.mp4",
+   "sec": 12.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of thick jade (Crassula ovata) leaves with healthy green centers and thin bright red edges, glowing in sunlight. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-37",
+   "file": "104-37-2.mp4",
+   "sec": 12.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of thick jade (Crassula ovata) leaves with healthy green centers and thin bright red edges, glowing in sunlight. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-38",
+   "file": "104-38.mp4",
+   "sec": 4.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge with a soft red blush on the leaf edges, standing in bright window sun, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-39",
+   "file": "104-39.mp4",
+   "sec": 16.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. an old, large jade plant (Crassula ovata) with a thick gnarled woody trunk and many branches in a weathered old clay pot on a farmhouse kitchen floor beside a window. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-39",
+   "file": "104-39-2.mp4",
+   "sec": 16.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. an old, large jade plant (Crassula ovata) with a thick gnarled woody trunk and many branches in a weathered old clay pot on a farmhouse kitchen floor beside a window. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-39",
+   "file": "104-39-3.mp4",
+   "sec": 16.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. an old, large jade plant (Crassula ovata) with a thick gnarled woody trunk and many branches in a weathered old clay pot on a farmhouse kitchen floor beside a window. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a low side angle, background window softly blurred."
+  },
+  {
+   "scene": "104-40",
+   "file": "104-40.mp4",
+   "sec": 14.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a closed pair of pruning shears aside on a butcher-block counter next to a leggy jade plant. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-40",
+   "file": "104-40-2.mp4",
+   "sec": 14.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a closed pair of pruning shears aside on a butcher-block counter next to a leggy jade plant. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-41",
+   "file": "104-41.mp4",
+   "sec": 8.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in warm winter window light, a few tiny buds at the branch tips, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 85mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-41",
+   "file": "104-41-2.mp4",
+   "sec": 8.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in warm winter window light, a few tiny buds at the branch tips, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 85mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-42",
+   "file": "104-42.mp4",
+   "sec": 10.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of small clusters of tiny white-and-pink star-shaped flowers at the branch tips of a mature jade plant (Crassula ovata), thick fleshy leaves around them, soft winter light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-42",
+   "file": "104-42-2.mp4",
+   "sec": 10.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of small clusters of tiny white-and-pink star-shaped flowers at the branch tips of a mature jade plant (Crassula ovata), thick fleshy leaves around them, soft winter light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-43",
+   "file": "104-43.mp4",
+   "sec": 7.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) silhouetted against a farmhouse window as winter dusk fades to night, the room slowly darkening. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-44",
+   "file": "104-44.mp4",
+   "sec": 15.2,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. night: frost crystals slowly forming on the outside of a dark window pane, a jade plant (Crassula ovata) sitting close to the cold glass inside, dim moonlight. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-44",
+   "file": "104-44-2.mp4",
+   "sec": 15.2,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. night: frost crystals slowly forming on the outside of a dark window pane, a jade plant (Crassula ovata) sitting close to the cold glass inside, dim moonlight. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-45",
+   "file": "104-45.mp4",
+   "sec": 19.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a clear moonlit January night seen from inside a quiet dark farmhouse kitchen, frost creeping across the outside of the window, a jade plant with a couple of its leaves resting flat against the cold glass. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-45",
+   "file": "104-45-2.mp4",
+   "sec": 19.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a clear moonlit January night seen from inside a quiet dark farmhouse kitchen, frost creeping across the outside of the window, a jade plant with a couple of its leaves resting flat against the cold glass. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-45",
+   "file": "104-45-3.mp4",
+   "sec": 19.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a clear moonlit January night seen from inside a quiet dark farmhouse kitchen, frost creeping across the outside of the window, a jade plant with a couple of its leaves resting flat against the cold glass. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a low side angle, background window softly blurred."
+  },
+  {
+   "scene": "104-47",
+   "file": "104-47.mp4",
+   "sec": 13.0,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge back a short way from a frosty window at night, warm lamp glow in the room. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-47",
+   "file": "104-47-2.mp4",
+   "sec": 13.0,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge back a short way from a frosty window at night, warm lamp glow in the room. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-48",
+   "file": "104-48.mp4",
+   "sec": 10.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a sheer curtain fluttering from a cold draft coming through a gap in an old wooden window frame, a jade plant on a nearby table, winter evening. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-48",
+   "file": "104-48-2.mp4",
+   "sec": 10.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a sheer curtain fluttering from a cold draft coming through a gap in an old wooden window frame, a jade plant on a nearby table, winter evening. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-51",
+   "file": "104-51.mp4",
+   "sec": 4.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge on a windowsill while snow falls gently outside the glass, quiet winter afternoon. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-52",
+   "file": "104-52.mp4",
+   "sec": 10.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a big top-heavy jade plant (Crassula ovata) with a thick trunk in a heavy wide terracotta pot standing on a wooden floor by a window. 35mm lens, f/5.6, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-52",
+   "file": "104-52-2.mp4",
+   "sec": 10.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a big top-heavy jade plant (Crassula ovata) with a thick trunk in a heavy wide terracotta pot standing on a wooden floor by a window. 35mm lens, f/5.6, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-53",
+   "file": "104-53.mp4",
+   "sec": 12.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing an empty larger terracotta pot and a closed plain unlabeled bag of potting mix aside on a potting bench. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-53",
+   "file": "104-53-2.mp4",
+   "sec": 12.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing an empty larger terracotta pot and a closed plain unlabeled bag of potting mix aside on a potting bench. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-54",
+   "file": "104-54.mp4",
+   "sec": 2.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) in a cool, quiet room at dusk, a watering can set aside on the shelf, soft fading light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-56",
+   "file": "104-56.mp4",
+   "sec": 9.5,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring switching off a small table lamp beside a jade plant at night, the room going dark. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-56",
+   "file": "104-56-2.mp4",
+   "sec": 9.5,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring switching off a small table lamp beside a jade plant at night, the room going dark. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "104-57",
+   "file": "104-57.mp4",
+   "sec": 17.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. night: a porch light outside shining through the window glass and lighting up a jade plant (Crassula ovata) on the sill inside the dark room. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-57",
+   "file": "104-57-2.mp4",
+   "sec": 17.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. night: a porch light outside shining through the window glass and lighting up a jade plant (Crassula ovata) on the sill inside the dark room. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-57",
+   "file": "104-57-3.mp4",
+   "sec": 17.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. night: a porch light outside shining through the window glass and lighting up a jade plant (Crassula ovata) on the sill inside the dark room. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a low side angle, background window softly blurred."
+  },
+  {
+   "scene": "104-58",
+   "file": "104-58.mp4",
+   "sec": 17.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a mature jade plant (Crassula ovata) with a few small clusters of white star-shaped flowers among thick fleshy leaves, on a windowsill in soft winter light. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-58",
+   "file": "104-58-2.mp4",
+   "sec": 17.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a mature jade plant (Crassula ovata) with a few small clusters of white star-shaped flowers among thick fleshy leaves, on a windowsill in soft winter light. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-58",
+   "file": "104-58-3.mp4",
+   "sec": 17.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a mature jade plant (Crassula ovata) with a few small clusters of white star-shaped flowers among thick fleshy leaves, on a windowsill in soft winter light. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a low side angle, background window softly blurred."
+  },
+  {
+   "scene": "104-59",
+   "file": "104-59.mp4",
+   "sec": 5.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, healthy and full with no flowers, on a bright windowsill, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-61",
+   "file": "104-61.mp4",
+   "sec": 10.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot by a frosty window, calm winter afternoon, snow outside. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-61",
+   "file": "104-61-2.mp4",
+   "sec": 10.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot by a frosty window, calm winter afternoon, snow outside. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "104-62",
+   "file": "104-62.mp4",
+   "sec": 5.8,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing one finger into the soil of a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, a copper watering can waiting beside it. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-63",
+   "file": "104-63.mp4",
+   "sec": 12.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge glowing in early morning winter sunlight on a windowsill, frost melting on the glass. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "104-63",
+   "file": "104-63-2.mp4",
+   "sec": 12.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge glowing in early morning winter sunlight on a windowsill, frost melting on the glass. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  }
+ ]
+}

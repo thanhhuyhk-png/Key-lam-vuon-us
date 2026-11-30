@@ -65,3 +65,14 @@
 - `prediction.md` (P50 views_5d ~550 · CTR 3–4,5 % · AVD 27–33 %; 4 TEST).
 - `seo-en.md` (garden-seo) — orchestrator sửa: chapters sai (vượt độ dài video) → tính lại từ kịch bản @165 wpm; bỏ «usually», «most reliable», «deadly», «recipe that works»; thêm câu hedge ASPCA nguyên văn. Chapters phải tính lại từ voice.words.json sau khi thu giọng.
 - `thumbnail-prompts.md`: A `SQUISHY OR WRINKLED?` / `CHECK 2 INCHES DOWN` · B `DECEMBER RULE #1` / `LET THE SOIL DRY` — chưa render.
+
+## Thu giọng — 30/11/2026
+- ElevenLabs Quentin (`Aa6nEBJJMKJwJkCx8VU2`, TEST lần 2) · `voice/voice.mp3` 644,9 s (10:45) · **154,5 từ/phút** · 8.745 ký tự · khớp lời 100 % · không khoảng lặng > 1,6 s · −23,4 LUFS thô.
+- `seo-en.md` CHAPTERS tính lại từ `voice.words.json`. Ghi `wpm: 154.5` vào video-map khi lập.
+- Loop đo trên giọng thật: A 74,8 s · **B 174,7 s (dư 5 s dưới trần L27 — khi dựng không chèn thêm đoạn câm/hiệu ứng giữa 3:33 và 6:28)** · C 85,7 s / 87,8 s. Lint @155 wpm PASS (bước đầu 0:41 · mẹo 0:45 · COMMENT_Q 3:29 · kết 12 s).
+
+## Video-map — 30/11/2026
+- `video-map.json` (bible garden-doc-v1, look GD-Day-Natural, wpm 154,5): **63 cảnh · 51 AI · 12 thẻ** (notice 6 · vs 1 · table 2 · timeline 1 · two 2) · `garden_map.py check` **PASS** · 🟡 AI 75 % > 65 % (luật 30/11: AI là nguồn chính) · 🟡 phút đầu 1 thẻ (+ chữ «2 INCHES» trên cảnh).
+- Chống lộ mặt: 29 clip «chỉ tay» (máy không ngẩng, không lùi; biến thể không có «wider») · 54 clip không người. Khoá loài Crassula ovata + negative Portulacaria/peperomia/echeveria.
+- `footage/render-plan.json`: **83 clip × 10 s** (Muse) → `_LIBRARY/_inbox/104/ai` · `ai-clip-prompts.md` xuất từ map.
+- Chưa render. Bộ dựng: `footage/build_map104.py`, `footage/render_plan104.py` (thư mục footage/ bị .gitignore).

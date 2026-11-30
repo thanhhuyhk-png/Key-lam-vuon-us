@@ -1,0 +1,1328 @@
+{
+ "topics": {
+  "jade": [
+   "104-01",
+   "104-02",
+   "104-11",
+   "104-12",
+   "104-21",
+   "104-37",
+   "104-38",
+   "104-39",
+   "104-40",
+   "104-51",
+   "104-59",
+   "104-61",
+   "104-63"
+  ],
+  "water": [
+   "104-03",
+   "104-07",
+   "104-08",
+   "104-09",
+   "104-10",
+   "104-13",
+   "104-20",
+   "104-24",
+   "104-62"
+  ],
+  "light": [
+   "104-05",
+   "104-27",
+   "104-28",
+   "104-29",
+   "104-30",
+   "104-32",
+   "104-33"
+  ],
+  "leaves": [
+   "104-06",
+   "104-15",
+   "104-16",
+   "104-17",
+   "104-18"
+  ],
+  "pots": [
+   "104-25",
+   "104-26",
+   "104-52",
+   "104-53"
+  ],
+  "pets": [
+   "104-34",
+   "104-36"
+  ],
+  "bloom": [
+   "104-41",
+   "104-42",
+   "104-54",
+   "104-58"
+  ],
+  "night": [
+   "104-43",
+   "104-44",
+   "104-45",
+   "104-47",
+   "104-48",
+   "104-56",
+   "104-57"
+  ]
+ },
+ "topic_fallback": {
+  "water": [
+   "leaves",
+   "jade"
+  ],
+  "leaves": [
+   "water",
+   "jade"
+  ],
+  "light": [
+   "jade"
+  ],
+  "pets": [
+   "jade",
+   "light"
+  ],
+  "bloom": [
+   "jade",
+   "night"
+  ],
+  "night": [
+   "jade",
+   "light"
+  ],
+  "pots": [
+   "jade",
+   "water"
+  ],
+  "jade": [
+   "light",
+   "pots",
+   "water"
+  ]
+ },
+ "topic_last": [
+  "jade",
+  "light",
+  "pots",
+  "water"
+ ],
+ "video": "big-idea-104-jade-plant-care",
+ "script": "script.md",
+ "wpm": 154.5,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "style": "Photorealistic American home-garden documentary. A jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge. Midwest farmhouse kitchen in winter: butcher-block counter, white-painted windowsill, terracotta pots. When hands appear: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring. Full-frame cinema camera look, natural color science, true-to-life greens, soft lifted shadows, slow steady camera.",
+ "negative": "text, captions, letters, numbers, watermark, logo, brand labels, readable labels, faces, heads, reflections of faces, full body, Portulacaria afra, dwarf jade, peperomia, cactus spines, succulent rosette, echeveria, oversaturated neon green, teal and orange grade, fisheye, shallow f/1.4 blur, extra fingers, deformed hands, time-lapse growth, fast motion",
+ "rules": {
+  "max_uses_per_clip": 4,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (video AI) — user chốt 30/11/2026: stock thật chỉ phụ hoạ",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (154,5 wpm)",
+  "loop_b_note": "loop B 174,7 s (3:33 → 6:28): không chèn khoảng câm / hiệu ứng kéo dài trong đoạn này"
+ },
+ "scenes": [
+  {
+   "id": "104-01",
+   "t": "V",
+   "a": "Leaves dropping off your jade plant this winter?",
+   "show": "lá jade mọng rụng trên bậu cửa sổ mùa đông, cây jade chậu đất nung phía sau",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a few plump fallen jade leaves lying on a windowsill in front of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C01",
+   "lens": "50 f/4",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-01.mp4"
+   ]
+  },
+  {
+   "id": "104-02",
+   "t": "V",
+   "a": "Those fat little leaves on the sill",
+   "show": "cận cảnh 3 lá jade mọng nằm trên bậu sơn trắng, sương giá ngoài kính",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of three plump, fleshy, oval fallen jade (Crassula ovata) leaves lying on a white-painted windowsill, frost patterns on the window glass behind. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "-",
+   "lens": "100M f/8",
+   "move": "slide",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-02.mp4"
+   ]
+  },
+  {
+   "id": "104-03",
+   "t": "V",
+   "a": "A resting jade barely drinks in winter,",
+   "show": "bình tưới đồng rót vào chậu jade, nước đọng trên mặt đất",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tilting a small copper watering can and pouring water into the soil of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, water pooling on the soil surface, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C01 C03",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "104-03.mp4"
+   ]
+  },
+  {
+   "id": "104-04",
+   "t": "G",
+   "a": "That's mistake number one of three.",
+   "show": "thẻ 3 sai lầm: #1 nước · ánh sáng · kính lạnh",
+   "card": {
+    "kind": "notice",
+    "title": "3 WINTER CARE MISTAKES",
+    "big": "#1 WATER",
+    "small": "then light · then cold glass"
+   },
+   "claim": "C01",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-05",
+   "t": "V",
+   "a": "The other two wear a jade down in other ways:",
+   "show": "jade vươn dài, thân trơ, ngả về cửa sổ trong góc tối",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a leggy jade plant (Crassula ovata) with long thin bare stems and widely spaced pale leaves, leaning toward a window in a dim corner of a farmhouse room in winter, gray light. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "light",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C15 C16",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-05.mp4"
+   ]
+  },
+  {
+   "id": "104-06",
+   "t": "V",
+   "a": "Your jade's already telling you how you're watering it,",
+   "show": "bàn tay cầm 2 lá jade rụng cạnh nhau (một mọng, một nhăn)",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding two fallen jade (Crassula ovata) leaves side by side in an open palm — one plump, swollen and glossy, the other thin and wrinkled — on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 100mm macro lens, f/8, locked camera, the hand stays still. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "leaves",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C08 C09",
+   "lens": "100M f/8",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-06.mp4",
+    "104-06-2.mp4"
+   ]
+  },
+  {
+   "id": "104-07",
+   "t": "V",
+   "a": "So let's start with the watering can.",
+   "show": "tay đặt bình tưới xuống bàn gỗ cạnh chậu jade",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring setting a small copper watering can down on a butcher-block counter beside a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, winter window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-07.mp4"
+   ]
+  },
+  {
+   "id": "104-08",
+   "t": "V",
+   "a": "Before you pour another drop, push a finger two inches into the soil.",
+   "show": "ngón tay cắm sâu vào đất chậu jade (2 inch)",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing one index finger straight down into the dry potting soil of a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, up to the second knuckle. 100mm macro lens, f/8, locked camera, slow motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C12",
+   "text": "2 INCHES",
+   "lens": "100M f/8",
+   "move": "lock",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "104-08.mp4"
+   ]
+  },
+  {
+   "id": "104-09",
+   "t": "V",
+   "a": "If it's still damp down there,",
+   "show": "tay đặt bình tưới trở lại kệ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a small copper watering can back on a wooden kitchen shelf, a jade plant softly blurred below. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C12",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-09.mp4"
+   ]
+  },
+  {
+   "id": "104-10",
+   "t": "V",
+   "a": "If it's dry, go ahead and water it,",
+   "show": "tưới chậm quanh gốc rồi nhấc bình đi",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly watering the soil at the base of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot, then lifting the watering can away. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C04 C06",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "104-10.mp4",
+    "104-10-2.mp4"
+   ]
+  },
+  {
+   "id": "104-11",
+   "t": "V",
+   "a": "Why's this such a big deal in winter?",
+   "show": "jade trên bậu cửa sổ, nắng đông thấp, tuyết ngoài kính",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass, low winter sun, long soft shadows. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C03",
+   "lens": "50 f/4",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-11.mp4",
+    "104-11-2.mp4"
+   ]
+  },
+  {
+   "id": "104-12",
+   "t": "V",
+   "a": "The days are short, the light's weak,",
+   "show": "ánh đông nhạt quét qua lá jade, bóng dài",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. pale weak winter afternoon light sliding slowly across the thick leaves of a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, long shadows on the sill, snow outside. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C03",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-12.mp4"
+   ]
+  },
+  {
+   "id": "104-13",
+   "t": "V",
+   "a": "Pour in the same water you gave it back in July,",
+   "show": "đất sẫm ướt sũng, nước đọng ở đĩa lót chậu",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. close-up of dark, soggy, waterlogged potting soil in a terracotta pot with water standing in the saucer underneath, the thick base stem of a jade plant (Crassula ovata) rising from it, dim winter light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C01 C38",
+   "lens": "100M f/8",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-13.mp4",
+    "104-13-2.mp4"
+   ]
+  },
+  {
+   "id": "104-14",
+   "t": "G",
+   "a": "The roots start to rot,",
+   "show": "thẻ: đất ướt + rễ đang nghỉ → thối → rụng lá",
+   "card": {
+    "kind": "notice",
+    "title": "WET SOIL + RESTING ROOTS",
+    "big": "ROT",
+    "small": "and the leaves let go"
+   },
+   "claim": "C01 C38",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-15",
+   "t": "V",
+   "a": "Don't swing too far the other way, though.",
+   "show": "đất khô nứt co khỏi thành chậu, lá jade gầy nhăn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. close-up of bone-dry cracked potting soil pulling away from the inner edge of a terracotta pot, a jade plant (Crassula ovata) above it with thin, wrinkled, shriveled leaves. 50mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "leaves",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C02 C07",
+   "lens": "50 f/5.6",
+   "move": "slide",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-15.mp4",
+    "104-15-2.mp4"
+   ]
+  },
+  {
+   "id": "104-16",
+   "t": "V",
+   "a": "Now, about those leaves I promised you could read.",
+   "show": "tay nhặt một lá jade rụng trên bậu",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring picking up one fallen fleshy jade leaf from a white-painted windowsill, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "leaves",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "-",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-16.mp4"
+   ]
+  },
+  {
+   "id": "104-17",
+   "t": "V",
+   "a": "If it's soft and squishy,",
+   "show": "ngón tay bóp nhẹ lá jade mọng, nhũn, trong như ngấm nước",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older woman's fingers with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently squeezing a swollen, soft, slightly translucent, waterlogged fallen jade (Crassula ovata) leaf. 100mm macro lens, f/8, locked camera, slow gentle motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "leaves",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C08",
+   "lens": "100M f/8",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-17.mp4"
+   ]
+  },
+  {
+   "id": "104-18",
+   "t": "V",
+   "a": "If it's wrinkled and shriveled,",
+   "show": "ngón tay cầm lá jade nhăn teo như nho khô",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older woman's fingers with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a thin, wrinkled, shriveled jade (Crassula ovata) leaf, deep wrinkles like a raisin. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "leaves",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C09",
+   "lens": "100M f/8",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-18.mp4"
+   ]
+  },
+  {
+   "id": "104-19",
+   "t": "G",
+   "a": "Both kinds can drop.",
+   "show": "thẻ 2 cột: nhũn = thừa nước · nhăn = thiếu nước",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "SQUISHY",
+      "TOO WET"
+     ],
+     [
+      "WRINKLED",
+      "TOO DRY"
+     ]
+    ]
+   },
+   "claim": "C08 C09 C10",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-20",
+   "t": "V",
+   "a": "So don't just see a fallen leaf and reach for the can.",
+   "show": "tay ngừng trên bình tưới rồi rụt lại",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring reaching toward a small copper watering can on a kitchen counter, pausing, then pulling back and resting on the counter, a jade plant beside it. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C11",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-20.mp4",
+    "104-20-2.mp4"
+   ]
+  },
+  {
+   "id": "104-21",
+   "t": "V",
+   "a": "A jade forgives a little thirst",
+   "show": "jade khoẻ, đất mặt khô, bình yên",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot with dry soil on the surface, healthy and upright, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C11",
+   "lens": "50 f/4",
+   "move": "orbit",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-21.mp4"
+   ]
+  },
+  {
+   "id": "104-22",
+   "t": "G",
+   "a": "So how often should you water?",
+   "show": "bảng bất đồng: khoảng 1 lần/tháng (UC ANR) · để đất khô (UW · Clemson · Penn State) · không khô kiệt (UConn)",
+   "card": {
+    "kind": "table",
+    "title": "HOW OFTEN IN WINTER?",
+    "rows": [
+     [
+      "ABOUT 1×/MONTH",
+      "UC ANR blog · California"
+     ],
+     [
+      "LET SOIL DRY",
+      "UW · Clemson · Penn State"
+     ],
+     [
+      "NOT BONE-DRY",
+      "UConn"
+     ]
+    ]
+   },
+   "claim": "C04 C05 C06 C07",
+   "hold": 22,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-23",
+   "t": "G",
+   "a": "Put that together, and it's plain as day.",
+   "show": "thẻ: đất là đồng hồ · lịch chỉ là lời nhắc",
+   "card": {
+    "kind": "notice",
+    "title": "THE RULE",
+    "big": "SOIL = CLOCK",
+    "small": "the calendar is just a reminder"
+   },
+   "claim": "C04 C05",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-24",
+   "t": "V",
+   "a": "But that finger two inches down makes the call.",
+   "show": "nhìn từ trên: ngón tay trong đất chậu jade",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. overhead top-down view of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring with one finger pushed into the soil of a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge. 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C12",
+   "lens": "top 50 f/5.6",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-24.mp4"
+   ]
+  },
+  {
+   "id": "104-25",
+   "t": "V",
+   "a": "A clay pot dries out faster than plastic,",
+   "show": "chậu đất nung đặt cạnh chậu nhựa, jade trong chậu đất nung",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in an unglazed terracotta clay pot standing next to an empty plain plastic pot on a butcher-block counter, soft window light. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pots",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C36",
+   "lens": "50 f/4",
+   "move": "slide",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-25.mp4"
+   ]
+  },
+  {
+   "id": "104-26",
+   "t": "V",
+   "a": "And put the plant food away.",
+   "show": "tay đặt chai phân bón (không nhãn) lên kệ cao",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a plain unlabeled bottle of liquid plant food up on a high wooden kitchen shelf. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pots",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C33",
+   "lens": "35 f/5.6",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-26.mp4",
+    "104-26-2.mp4"
+   ]
+  },
+  {
+   "id": "104-27",
+   "t": "V",
+   "a": "Now, a quick question for you before we go on.",
+   "show": "jade trên bậu cửa sổ, nắng dịch chuyển (câu hỏi: cửa sổ hướng nào?)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge on a sunny windowsill, sunlight patches slowly moving across the sill, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "light",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "-",
+   "text": "WHICH WINDOW?",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-27.mp4",
+    "104-27-2.mp4"
+   ]
+  },
+  {
+   "id": "104-28",
+   "t": "V",
+   "a": "Because here's the thing.",
+   "show": "cửa sổ nắng nhất nhà, jade sát kính ban ngày",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge sitting close to a bright sunny south-facing window in a farmhouse kitchen, winter sunshine, snow outside. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "light",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-28.mp4",
+    "104-28-2.mp4"
+   ]
+  },
+  {
+   "id": "104-29",
+   "t": "V",
+   "a": "Mistake two is the spot itself.",
+   "show": "jade vươn dài, lóng thưa, ngả về cửa sổ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a leggy jade plant (Crassula ovata) with long skinny stems, lots of bare stem between widely spaced leaves, the whole plant leaning toward a window across a dim room. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "light",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C15",
+   "lens": "35 f/5.6",
+   "move": "slide",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-29.mp4",
+    "104-29-2.mp4"
+   ]
+  },
+  {
+   "id": "104-30",
+   "t": "V",
+   "a": "The leaves can turn a paler green, too.",
+   "show": "cận lá jade xanh nhạt, thưa",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. close-up of pale, washed-out light-green jade (Crassula ovata) leaves spaced far apart on a thin stem, dim indoor light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "light",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C16",
+   "lens": "100M f/8",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-30.mp4"
+   ]
+  },
+  {
+   "id": "104-31",
+   "t": "G",
+   "a": "How much does it want?",
+   "show": "thẻ 2 cột: 4+ giờ nắng trực tiếp · 6+ giờ sáng mạnh",
+   "card": {
+    "kind": "vs",
+    "left": "4+ HRS DIRECT SUN",
+    "right": "6+ HRS BRIGHT LIGHT",
+    "mid": "OR"
+   },
+   "claim": "C13 C17",
+   "hold": 10,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-32",
+   "t": "V",
+   "a": "Either way, the answer in a December house comes out the same.",
+   "show": "tay bê chậu jade tới cửa sổ hướng Nam đầy nắng",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring carrying a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot and setting it down near a bright sunny south-facing window, winter sun pouring in. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "light",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C14",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-32.mp4",
+    "104-32-2.mp4"
+   ]
+  },
+  {
+   "id": "104-33",
+   "t": "V",
+   "a": "A north window usually won't give it enough.",
+   "show": "cửa sổ hướng Bắc ánh xám, jade xỉn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) on a dim north-facing windowsill under flat gray winter light, dull colors, overcast sky outside. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "light",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C13 C14",
+   "lens": "35 f/5.6",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-33.mp4"
+   ]
+  },
+  {
+   "id": "104-34",
+   "t": "V",
+   "a": "Now, a word if you've got pets.",
+   "show": "mèo mướp nằm phơi nắng trên bậu cửa (không có cây trên bậu)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a tabby cat lying in a patch of winter sunshine on a wide farmhouse windowsill, no plants on the sill, relaxed and still. 50mm lens, f/4, locked camera, only the cat's tail moves slowly. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pets",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C35",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-34.mp4"
+   ]
+  },
+  {
+   "id": "104-35",
+   "t": "G",
+   "a": "The ASPCA lists jade as toxic",
+   "show": "thẻ ASPCA: độc với chó, mèo, ngựa · nghi ăn phải → gọi bác sĩ thú y",
+   "card": {
+    "kind": "notice",
+    "title": "ASPCA",
+    "big": "TOXIC TO DOGS, CATS & HORSES",
+    "small": "ate some? call your vet or ASPCA Poison Control"
+   },
+   "claim": "C34 C35",
+   "hold": 12,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-36",
+   "t": "V",
+   "a": "So pick a sunny spot your pets can't get to.",
+   "show": "tay đặt chậu jade lên kệ cao đầy nắng",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring lifting a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot onto a high sunny wooden plant shelf above a kitchen counter. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pets",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C35",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-36.mp4",
+    "104-36-2.mp4"
+   ]
+  },
+  {
+   "id": "104-37",
+   "t": "V",
+   "a": "Here's something that can give you a scare.",
+   "show": "cận mép lá jade đỏ ửng trong nắng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of thick jade (Crassula ovata) leaves with healthy green centers and thin bright red edges, glowing in sunlight. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C18",
+   "lens": "100M f/8",
+   "move": "slide",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-37.mp4",
+    "104-37-2.mp4"
+   ]
+  },
+  {
+   "id": "104-38",
+   "t": "V",
+   "a": "A little blush on the edges",
+   "show": "jade khoẻ, viền đỏ nhẹ, trong nắng cửa sổ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge with a soft red blush on the leaf edges, standing in bright window sun, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C18",
+   "lens": "50 f/4",
+   "move": "orbit",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-38.mp4"
+   ]
+  },
+  {
+   "id": "104-39",
+   "t": "V",
+   "a": "And if that jade came from your mother's kitchen,",
+   "show": "cây jade già thân gỗ to trong chậu đất cũ ở bếp",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. an old, large jade plant (Crassula ovata) with a thick gnarled woody trunk and many branches in a weathered old clay pot on a farmhouse kitchen floor beside a window. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C43",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-39.mp4",
+    "104-39-2.mp4",
+    "104-39-3.mp4"
+   ]
+  },
+  {
+   "id": "104-40",
+   "t": "V",
+   "a": "One thing not to do right now, though.",
+   "show": "tay đẩy cây kéo tỉa (đang đóng) sang bên cạnh chậu jade",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a closed pair of pruning shears aside on a butcher-block counter next to a leggy jade plant. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C41",
+   "lens": "50 f/4",
+   "move": "lock",
+   "foley": [
+    "scissors_table"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "104-40.mp4",
+    "104-40-2.mp4"
+   ]
+  },
+  {
+   "id": "104-41",
+   "t": "V",
+   "a": "And here's something to keep in mind about that same sunny window.",
+   "show": "jade bên cửa sổ nắng (gợi ý ra hoa)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in warm winter window light, a few tiny buds at the branch tips, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 85mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "bloom",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C29",
+   "lens": "85 f/5.6",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-41.mp4",
+    "104-41-2.mp4"
+   ]
+  },
+  {
+   "id": "104-42",
+   "t": "V",
+   "a": "It can even help a grown jade bloom now and then.",
+   "show": "chùm hoa sao trắng-hồng nhỏ trên jade (minh hoạ)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of small clusters of tiny white-and-pink star-shaped flowers at the branch tips of a mature jade plant (Crassula ovata), thick fleshy leaves around them, soft winter light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "bloom",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C28 C29",
+   "lens": "100M f/8",
+   "move": "push",
+   "note": "hoa = minh hoạ (C28 hiếm nở trong nhà)",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-42.mp4",
+    "104-42-2.mp4"
+   ]
+  },
+  {
+   "id": "104-43",
+   "t": "V",
+   "a": "But only if you get one thing right at night.",
+   "show": "cửa sổ lúc chạng vạng tối dần, jade thành bóng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) silhouetted against a farmhouse window as winter dusk fades to night, the room slowly darkening. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "night",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C25",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-43.mp4"
+   ]
+  },
+  {
+   "id": "104-44",
+   "t": "V",
+   "a": "Mistake three.",
+   "show": "cửa sổ ban đêm, sương giá bám ngoài kính, jade sát kính",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. night: frost crystals slowly forming on the outside of a dark window pane, a jade plant (Crassula ovata) sitting close to the cold glass inside, dim moonlight. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "night",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C21",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-44.mp4",
+    "104-44-2.mp4"
+   ]
+  },
+  {
+   "id": "104-45",
+   "t": "V",
+   "a": "Picture a clear January night.",
+   "show": "đêm tháng 1 trăng sáng, nhà yên, vài lá jade áp vào kính",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a clear moonlit January night seen from inside a quiet dark farmhouse kitchen, frost creeping across the outside of the window, a jade plant with a couple of its leaves resting flat against the cold glass. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "night",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C21",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-45.mp4",
+    "104-45-2.mp4",
+    "104-45-3.mp4"
+   ]
+  },
+  {
+   "id": "104-46",
+   "t": "G",
+   "a": "Here's what a jade likes.",
+   "show": "thẻ 2 cột: ngày 65–75°F · đêm 50–55°F",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "DAY",
+      "65–75°F"
+     ],
+     [
+      "NIGHT",
+      "50–55°F"
+     ]
+    ]
+   },
+   "claim": "C19 C20",
+   "hold": 10,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-47",
+   "t": "V",
+   "a": "So don't let the leaves touch the windowpane in winter.",
+   "show": "tay kéo chậu jade lùi vài inch khỏi kính ban đêm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge back a short way from a frosty window at night, warm lamp glow in the room. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "night",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C21 C23",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-47.mp4",
+    "104-47-2.mp4"
+   ]
+  },
+  {
+   "id": "104-48",
+   "t": "V",
+   "a": "Watch out for drafts, too.",
+   "show": "rèm lay động vì gió lùa qua khe cửa sổ cũ, jade gần đó",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a sheer curtain fluttering from a cold draft coming through a gap in an old wooden window frame, a jade plant on a nearby table, winter evening. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "night",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C22",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-48.mp4",
+    "104-48-2.mp4"
+   ]
+  },
+  {
+   "id": "104-49",
+   "t": "G",
+   "a": "Now, remember that bloom I mentioned?",
+   "show": "thẻ: nụ thích đêm mát ~55°F, không phải kính lạnh",
+   "card": {
+    "kind": "notice",
+    "title": "BUDS LIKE",
+    "big": "COOL NIGHTS ~55°F",
+    "small": "a cool room — not cold glass"
+   },
+   "claim": "C24 C30",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-50",
+   "t": "G",
+   "a": "And here's why all this matters so much.",
+   "show": "thẻ zone: ngoài trời quanh năm chỉ zone 11–12",
+   "card": {
+    "kind": "notice",
+    "title": "OUTDOORS YEAR-ROUND",
+    "big": "ZONES 11–12",
+    "small": "everywhere else: indoors for winter"
+   },
+   "claim": "C31 C42",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-51",
+   "t": "V",
+   "a": "So that windowsill is its whole world till spring.",
+   "show": "jade trên bậu cửa sổ, tuyết rơi ngoài kính",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge on a windowsill while snow falls gently outside the glass, quiet winter afternoon. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C42",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-51.mp4"
+   ]
+  },
+  {
+   "id": "104-52",
+   "t": "V",
+   "a": "Two quick pot notes while it's sitting there.",
+   "show": "jade to nặng ngọn trong chậu đất nung nặng trên sàn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a big top-heavy jade plant (Crassula ovata) with a thick trunk in a heavy wide terracotta pot standing on a wooden floor by a window. 35mm lens, f/5.6, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pots",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C37",
+   "lens": "35 f/5.6",
+   "move": "orbit",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-52.mp4",
+    "104-52-2.mp4"
+   ]
+  },
+  {
+   "id": "104-53",
+   "t": "V",
+   "a": "But don't do it now.",
+   "show": "tay đẩy chậu to rỗng và bao đất (đóng) sang một bên",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing an empty larger terracotta pot and a closed plain unlabeled bag of potting mix aside on a potting bench. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pots",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C32",
+   "lens": "50 f/4",
+   "move": "lock",
+   "text": "SPRING",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-53.mp4",
+    "104-53-2.mp4"
+   ]
+  },
+  {
+   "id": "104-54",
+   "t": "V",
+   "a": "So let's get back to those flowers.",
+   "show": "phòng mát lúc chạng vạng, jade, bình tưới để sang bên",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) in a cool, quiet room at dusk, a watering can set aside on the shelf, soft fading light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "bloom",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "C24",
+   "lens": "50 f/4",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-54.mp4"
+   ]
+  },
+  {
+   "id": "104-55",
+   "t": "G",
+   "a": "Here's the recipe.",
+   "show": "thẻ công thức: thu ít nước · đêm ~55°F · tối không đèn · rồi tưới khi đất khô",
+   "card": {
+    "kind": "timeline",
+    "title": "BLOOM RECIPE",
+    "items": [
+     "FALL|LESS WATER",
+     "NIGHTS|~55°F",
+     "AFTER DARK|NO LAMPS",
+     "THEN|WATER WHEN DRY"
+    ],
+    "at": [
+     0,
+     0.2,
+     0.45,
+     0.7
+    ]
+   },
+   "claim": "C24 C26",
+   "hold": 14,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-56",
+   "t": "V",
+   "a": "And here's the one thing you've got to get right at night.",
+   "show": "tay tắt đèn bàn, jade chìm vào bóng tối",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring switching off a small table lamp beside a jade plant at night, the room going dark. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "night",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C25 C27",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-56.mp4",
+    "104-56-2.mp4"
+   ]
+  },
+  {
+   "id": "104-57",
+   "t": "V",
+   "a": "Break it up with even a little light,",
+   "show": "đèn hiên hắt qua kính lên cây jade ban đêm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. night: a porch light outside shining through the window glass and lighting up a jade plant (Crassula ovata) on the sill inside the dark room. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "night",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C25 C27",
+   "lens": "50 f/4",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-57.mp4",
+    "104-57-2.mp4",
+    "104-57-3.mp4"
+   ]
+  },
+  {
+   "id": "104-58",
+   "t": "V",
+   "a": "Now, fair warning.",
+   "show": "jade trưởng thành có vài chùm hoa sao (minh hoạ)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a mature jade plant (Crassula ovata) with a few small clusters of white star-shaped flowers among thick fleshy leaves, on a windowsill in soft winter light. 50mm lens, f/4, slow orbit. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "bloom",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C28 C29",
+   "lens": "50 f/4",
+   "move": "orbit",
+   "note": "hoa = minh hoạ (C28)",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-58.mp4",
+    "104-58-2.mp4",
+    "104-58-3.mp4"
+   ]
+  },
+  {
+   "id": "104-59",
+   "t": "V",
+   "a": "If it doesn't, you've still got a healthy jade,",
+   "show": "jade khoẻ, không hoa, bậu cửa sáng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, healthy and full with no flowers, on a bright windowsill, on a white-painted farmhouse kitchen windowsill in winter, soft daylight, snow softly blurred outside the glass. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-59.mp4"
+   ]
+  },
+  {
+   "id": "104-60",
+   "t": "G",
+   "a": "So let's put the whole winter on one card.",
+   "show": "bảng 4 triệu chứng (Editorial Signature)",
+   "card": {
+    "kind": "table",
+    "title": "WINTER SYMPTOM CARD",
+    "rows": [
+     [
+      "SQUISHY",
+      "TOO WET"
+     ],
+     [
+      "WRINKLED",
+      "TOO DRY"
+     ],
+     [
+      "STRETCHED & PALE",
+      "TOO DARK"
+     ],
+     [
+      "LEAVES ON GLASS",
+      "MOVE IT BACK"
+     ]
+    ]
+   },
+   "claim": "C08 C09 C15 C16 C21 C23",
+   "hold": 17,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "104-61",
+   "t": "V",
+   "a": "Going easy is the tried and true way",
+   "show": "jade bên cửa sổ tuyết, yên bình",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge in a terracotta pot by a frosty window, calm winter afternoon, snow outside. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "-",
+   "lens": "35 f/5.6",
+   "move": "slide",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-61.mp4",
+    "104-61-2.mp4"
+   ]
+  },
+  {
+   "id": "104-62",
+   "t": "V",
+   "a": "So tonight, before that watering can comes out,",
+   "show": "ngón tay cắm vào đất (gọi lại mẹo)",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing one finger into the soil of a terracotta pot holding a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge, a copper watering can waiting beside it. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "water",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C12",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-62.mp4"
+   ]
+  },
+  {
+   "id": "104-63",
+   "t": "V",
+   "a": "You're the kind of gardener",
+   "show": "jade khoẻ trong nắng sớm, đẩy máy chậm (kết)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a jade plant (Crassula ovata) with thick, fleshy, glossy oval leaves in opposite pairs on sturdy woody stems, true jade-green leaves with a faint red edge glowing in early morning winter sunlight on a windowsill, frost melting on the glass. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "jade",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "amb": "kitchen_winter",
+   "files": [
+    "104-63.mp4",
+    "104-63-2.mp4"
+   ]
+  }
+ ]
+}
