@@ -1,0 +1,34 @@
+{
+  "allowed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12,
+    50,
+    55,
+    65,
+    70,
+    75
+  ],
+  "_ghi_chu": {
+    "1": "about once a month in winter (C05 · UC ANR blog) — phải có 'about' khi dùng trong script",
+    "2": "2 inches deep for soil moisture check (C12 · Illinois Ext) · 2–3 years repot interval (C32 · WI/Penn State/UConn) · 2 months fertilizer during active growth (C33 · WI/UConn)",
+    "3": "3 Mistakes in title · 3–4 months fertilizer schedule (C33 · Clemson) · 2–3 years repot (C32)",
+    "4": "4+ hours direct sun per day (C13 · WI/Clemson/Penn State) · 4–5 years mature repot (C40 · SD State) · 4 months before feeding after repot (Clemson, không central claim)",
+    "5": "5 feet tall max (CO State — optional) · 50–55°F night temp (C20) · 4–5 years mature (C40)",
+    "6": "at least 6 hours bright indirect light (C17 · UC ANR/SD State — disagreement D3)",
+    "10": "USDA zone 10 (search results only — OKState/IFAS, pages không mở được; dùng C31 zones 11–12 cho confirmed)",
+    "11": "USDA zone 11 (C31 · Penn State 'zones 11 to 12'; NC State '11a, 11b')",
+    "12": "USDA zone 12 (C31 · Penn State 'zones 11 to 12'; NC State '12a, 12b')",
+    "50": "50–55°F night temperature (C20 · Clemson 'nighttime temperatures between 50 and 55°F'; CO State)",
+    "55": "55°F night temp for bloom induction (C24 · WI 'around 55°F, especially at night') · 50–55°F night range (C20)",
+    "65": "65–75°F daytime temperature (C19 · Clemson 'daytime temperatures between 65 and 75°F'; CO State)",
+    "70": "70+ year lifespan (C43 · UC ANR 'live upwards of 70 years') · 60–70°F day temp UConn variant (C39 — bất đồng D5) · 65–75°F day (C19)",
+    "75": "65–75°F daytime temperature (C19 · Clemson; CO State) · 60–75°F SD State variant"
+  }
+}

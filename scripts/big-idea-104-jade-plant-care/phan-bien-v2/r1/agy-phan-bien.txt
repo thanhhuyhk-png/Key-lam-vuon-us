@@ -1,0 +1,42 @@
+## Phản biện Vòng 2 — `big-idea-104` (tập trung [vung-da-sua.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-104-jade-plant-care/phan-bien-v2/r1/vung-da-sua.md))
+
+### 1. Dữ kiện theo Claim Ledger
+- **[NÊN SỬA] 1 · @1:34 · Vùng 1** — `"quit growing"` không khớp C02 (`"dwarfing, foliage spotting, leaf drop and death"`) và dễ gây mâu thuẫn với câu liền trước về cây đang nghỉ đông (`"resting"`, C03).
+   Before: `"Let one sit bone-dry way too long, and it can drop leaves too, and even quit growing."`
+   After:  `"Let one sit bone-dry way too long, and it'll get stunted, spot, and drop leaves too. [C02][C07]"`
+- **[NÊN SỬA] 1 · dòng 24 ([script.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-104-jade-plant-care/phan-bien-v2/r1/script.md#L24)) · Vùng 6 vs GFX M4** — Vùng 6 đã sửa TTS thành `"Leaves on the glass means move it back"` (đúng C21/C23), nhưng ghi chú `GFX M4` ở đầu file vẫn giữ `"TOUCHING GLASS → TOO COLD"` (chưa có nguồn cho triệu chứng lạnh kính), gây lệch hình–tiếng.
+   Before: `"SQUISHY → TOO WET · WRINKLED → TOO DRY · STRETCHED & PALE → TOO DARK · TOUCHING GLASS → TOO COLD"`
+   After:  `"SQUISHY → TOO WET · WRINKLED → TOO DRY · STRETCHED & PALE → TOO DARK · LEAVES ON GLASS → MOVE IT BACK [C08][C09][C15][C16][C21][C23]"`
+- *(Các số trong Vùng 1–6 đều nằm trong [allowed-numbers.json](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-104-jade-plant-care/phan-bien-v2/r1/allowed-numbers.json); D3 ở Vùng 2, C24/C26/C28/C29 ở Vùng 3–6 và trình tự kiểm đất trước khi tưới đều khớp [research-brief.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-104-jade-plant-care/phan-bien-v2/r1/research-brief.md).)*
+
+### 2. An toàn
+Đã soi: khối thú cưng dời từ M4 lên M2 (@4:23–4:53, ngay sau câu đặt gần cửa sổ Nam/Tây — đúng ngữ cảnh phát sinh rủi ro `"A sunny sill's easy for a cat to reach"` và đủ hedge YMYL C34/C35: chó/mèo/ngựa, đủ triệu chứng kèm `"though symptoms can vary from pet to pet"`, đặt ngoài tầm với, câu gọi bác sĩ thú y/ASPCA Poison Control hotline), cùng lời khuyên tránh kính lạnh/gió lùa Vùng 3–4 — không thấy lỗi.
+
+### 3. Chính sách YouTube + nội dung "inauthentic"
+Đã soi: toàn bộ 6 vùng sửa trong [vung-da-sua.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-104-jade-plant-care/phan-bien-v2/r1/vung-da-sua.md) (Vùng 6 đã bỏ `"Now, I'll be straight with you"` sang `"Now, fair warning"` đúng L11/L26; kiểm X1–X5, L9) — không thấy lỗi.
+
+### 4. Giữ chân
+- **Bản đồ loop:** A gieo `"right there in the leaves"` @0:29 → đóng `"Now, about those leaves I promised you could read"` @1:43 (74 s) · B gieo `"the sunniest window in the house can be the wrong spot"` @3:27 → đóng `"At night, that window can turn into one of the coldest spots"` @6:11 (164 s ≤ 180 s dù đã chèn khối thú cưng 30 s vào M2) · C gieo `"But only if you get one thing right at night"` @5:58 → trả một phần `"Here's the first half of it"` @7:20 (82 s) → đóng `"The dark has to stay dark"` @8:36 (76 s).
+- **[CHẶN] 4 · @0:00–0:26 · Vùng 1 (L6 + yêu cầu mở đầu)** — 55 từ đầu (0–20 s) chưa có bằng chứng cơ chế hay con số chứng minh claim counter-intuitive `"loved a little too much"`, đồng thời câu mở rộng thêm khiến sai lầm #3 (`"a cold window at night"`) rơi xuống @0:26 thay vì trước 0:20.
+   Before: `"Leaves dropping off your jade plant this winter? Those fat little leaves on the sill don't always mean it's cold, folks. Sometimes it's being loved a little too much. Too much water, and the leaves let go and the stem can rot. That's mistake number one of three. The other two won't always drop leaves, but they'll wear a jade down: a spot that's too dim, and a cold window at night."`
+   After:  `"Leaves dropping off your jade plant this winter? Don't blame the chill first, folks. In winter, a jade's resting and barely drinks, so extra water rots roots and stems and drops leaves. That's mistake one of three. Two more—a dim spot and cold night glass—won't always drop leaves, just wear it down. [C01][C03][C10][C15][C16][C21][C38]"`
+- **[GỢI Ý] 4 · @5:58 / @7:20 · Vùng 3–4** — Loop C hứa `"one thing right at night"` (@5:58) và đóng `"the one thing"` (@8:31), nhưng Vùng 4 lại gọi đêm mát ~55°F là `"Here's the first half of it"` (@7:20) khiến người nghe thấy có 2 điều kiện ban đêm; có thể sửa Vùng 4 sang `"First, those cool nights around fifty-five degrees help a jade set buds too"` để giữ `"the one thing"` trọn cho bóng tối.
+
+### 5. Chấm phần mở (0–60 s) — 29/35
+- **① Câu hỏi/loop trong 10 s (5/5):** Mở trực diện bằng `"Leaves dropping off your jade plant this winter?"` (@0:00–0:03) và đảo giả định lạnh `"don't always mean it's cold, folks. Sometimes it's being loved a little too much"` (@0:03–0:11).
+- **② Bằng chứng/con số trước 20 s (1/5):** 55 từ đầu (`"Leaves dropping... won't always drop leaves,"`) chỉ nhắc lại claim rụng lá/thối thân, thiếu cơ chế nghỉ đông (C03) hay con số đo trước 0:20 (`"two inches"` mãi @0:43–0:45 mới tới).
+- **③ Trả lời hứa title trong 60 s (4/5):** Gọi đủ 3 sai lầm (`"Too much water... a spot that's too dim, and a cold window at night"`, xong @0:26 — trễ mốc 0:20) và giao bước #1 trước 45 s (`"So let's start with the watering can. Before you pour another drop, push a finger two inches into the soil"` @0:39–0:45).
+- **④ Dựng được bằng footage/đồ hoạ (5/5):** `"fat little leaves on the sill"`, `"watering can"`, `"push a finger two inches into the soil"` đều quay trực tiếp được.
+- **⑤ Đúng Claim Ledger (5/5):** `"stem can rot"` (C01), `"won't always drop leaves"` (C15/C16/C21), `"One kind of leaf says you're drowning it. Another says it's thirsty"` (C08/C09), `"leave it be till the soil dries out again"` (C04/C06) đều bám nguồn.
+- **⑥ Đúng giọng kênh (5/5):** Có dấu dân dã `"folks"`, rút gọn tự nhiên (`"don't"`, `"it's"`, `"That's"`, `"won't"`, `"they'll"`, `"jade's"`, `"you're"`, `"You'll"`, `"let's"`), không X5, không nhãn tuổi (L9).
+- **⑦ Khác góc đối thủ (4/5):** Đi theo cặp triệu chứng lá đối lập để chẩn đoán thay vì list mẹo quanh năm hay uốn bonsai, dù mô-típ tưới quá tay vẫn quen thuộc.
+
+### 6. Cảnh báo cho người dựng
+- **Sửa thẻ `GFX M4` (@9:20):** Đổi dòng 4 thành `LEAVES ON GLASS → MOVE IT BACK` cho khớp TTS Vùng 6 (tránh đưa `"TOO COLD"` lên hình).
+- **Khối thú cưng ở M2 (@4:23–4:53):** Không ghép cảnh chó/mèo ngửi hoặc cắn lá làm cảnh minh hoạ dễ thương; đặt chậu lên kệ cao ngoài tầm với và hiện thẻ `ASPCA Poison Control (aspca.org)` + `TOXIC TO CATS, DOGS & HORSES`.
+- **Hook & M3 (@0:00, @6:07):** Không dùng cảnh lá thâm/cháy lạnh do chạm kính (`NEED DATA`); dùng lá nhũn/nhăn rụng trên bậu cửa và cảnh ngón tay đo 2 inch.
+- **Hoa đông (Vùng 3, 5, 6):** Mọi footage hoa jade phải gắn nhãn `ILLUSTRATIVE — RARE INDOORS (NC State)` (C28); hiện thẻ nguồn ở D3 M2 (`@3:58`) cho cặp `4+ hrs direct` vs `6+ hrs bright`.
+
+**Hook: 29/35**
+**3 điểm mạnh nhất:** (1) Đưa khối YMYL thú cưng lên đúng ngữ cảnh bậu cửa sổ nắng ở M2 với đầy đủ triệu chứng và hotline ASPCA; (2) Khắc phục chính xác các chỗ dễ nói quá ở vòng 1 (`stem can rot`, `won't always drop leaves`, `grown jade bloom now and then`, `Leaves on the glass means move it back`, `Now, fair warning`); (3) Cả 3 open loop A/B/C đều đóng thật dưới ngưỡng 180 s (74 s · 164 s · 82 s/76 s).
+**ĐẠT CÓ SỬA** *(xử lý `[CHẶN]` L6 ở 0–20 s và 2 `[NÊN SỬA]` ở C02 / `GFX M4` trước khi xuất TTS & dựng).*

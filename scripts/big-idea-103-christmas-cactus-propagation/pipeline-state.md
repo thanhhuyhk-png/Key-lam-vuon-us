@@ -61,3 +61,8 @@
 - Render lại được 5/7 cảnh (11 · 25 · 41 · 45 · 55). 103-21 hết hạn mức Muse → cảnh mượn clip cùng chủ đề. 103-16 lần 2 vẫn vẽ răng → đổi thành thẻ `two` (POINTED TEETH / ROUNDED EDGES).
 - Sửa `tools/garden_cut.py`: (1) cảnh V không còn clip thì để trống cho fallback, không trỏ tệp ma; (2) không mượn clip đã hết đoạn mới, không bắt đầu shot sau đuôi clip; (3) thẻ có `hold` dài hơn cảnh làm chồng shot → hình chậm hơn tiếng ~10 s ở cuối video — nay cảnh sau bắt đầu từ chỗ thẻ kết thúc.
 - Còn thiếu: tiếng nền/foley trong `_LIBRARY/sfx` (10 tệp), thumbnail A/B chưa chọn, chapters SEO chưa tính lại theo giọng thật.
+
+### 30/11/2026 — Chapters + thumbnail
+- `seo-en.md` CHAPTERS căn lại theo giọng Quentin thật (scenes-timed): 13 mốc, 0:00 → 9:35.
+- Thumbnail A/B (MODE 1): nền sạch Muse (`footage/thumbnail-*-clean.png`) + chữ Pillow `footage/thumb103.py` → `thumbnail-a.jpg` (BLOOMING NOW? / 1 → 10 IN FEBRUARY, mũi tên + khoanh rễ) · `thumbnail-b.jpg` (DON'T CUT YET! / FEB = 10 PLANTS, ❌/✅). Bản 200 px kèm theo.
+- ⚠️ C14: nền B — cành trong hũ ngập sâu (kịch bản: nước chỉ chạm đáy); nền A ngập nhẹ. Đọc ổn ở cỡ thumbnail, user giữ nguyên B (30/11/2026).

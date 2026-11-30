@@ -1,0 +1,49 @@
+**1. Dữ kiện theo Claim Ledger**
+- **[CHẶN]** 1. Dữ kiện · @0:50 · Gán `[C06]` cho thao tác tưới đẫm chảy đáy chậu không có trong `C01–C44`.
+   Before: `"If it's dry, give it a good soak till water runs out the bottom, then let it drain."`
+   After:  `"If it's dry, go ahead and water it, then leave it alone till the soil dries out again." [C04][C06]`
+- **[NÊN SỬA]** 1. Dữ kiện · @0:12 & @1:19 · `"the stem goes soft"` / `"at the base"` không có trong `C01` (`"stem to rot"`) hay `C38` (`"Root rot"`).
+   Before: `"Too much water, and the leaves let go and the stem goes soft."` / `"The roots start to rot, the stem goes soft at the base, and the plant starts letting go of its leaves."`
+   After:  `"Too much water, and the leaves let go and the stem can rot." [C01]` / `"The roots start to rot, the stem can rot too, and the plant starts letting go of its leaves." [C01][C38]`
+- **[NÊN SỬA]** 1. Dữ kiện · @4:18 · `C14` nói `"near a south or west-facing window"`, không nói `"as close to the light as you can get it"` (dễ đẩy lá sát kính lạnh trước M3); `"north window won't cut it"` cũng không có mã `C..` riêng.
+   Before: `"Put it in a south or west window, as close to the light as you can get it. A north window won't cut it this time of year."`
+   After:  `"Put it near a south or west window for the best winter light. A north window usually doesn't give it enough." [C13][C14]`
+- **[NÊN SỬA]** 1. Dữ kiện (mâu thuẫn M1) · @7:53 · `"go back to watering like normal"` theo `C26` (`"regular watering"`) nhưng dễ hiểu nhầm thành tưới lại như mùa hè giữa mùa đông, trái `C03/C04/C06`.
+   Before: `"Give it several weeks of that cool, dry, dark treatment, then go back to watering like normal."`
+   After:  `"Give it several weeks of that cool, dry, dark treatment, then go back to watering only when the soil's dry." [C04][C06][C26]`
+- **[GỢI Ý]** 1. Trình tự · @7:20 · Nên đảo `"give it a heavy pot... But don't do it now"` thành dặn đợi mùa xuân trước rồi mới chọn chậu đất nung nặng (`C32/C37`).
+
+**2. An toàn**
+- **[CHẶN]** 2. An toàn (YMYL — ASPCA) · @9:07–9:33 · Thiếu 3 triệu chứng quan trọng của `C34/C35` (`depression`, `loss of coordination`, `loss of appetite`) dù mục YMYL yêu cầu bộ đầy đủ; đồng thời đặt sau thẻ tổng kết M4 (`8:50–9:07`), dễ bị bỏ lỡ nếu người xem rời sau khi tổng kết.
+   Before: `"One more thing, and it matters if you've got pets. The ASPCA lists jade as toxic to dogs, cats, and horses. It can cause vomiting, diarrhea, and lethargy, and the symptoms can vary from pet to pet. So keep it up high, somewhere your pets can't reach. And if you think your pet ate any part of a jade plant, call your vet or the ASPCA Poison Control hotline right away."`
+   After:  `(đặt trước thẻ tổng kết M4 ở ~8:50 hoặc ngay sau @6:30 khi dời chậu) "One more thing, and it matters if you've got pets. The ASPCA lists jade as toxic to dogs, cats, and horses. It can cause vomiting, diarrhea, lethargy, loss of appetite, depression, and loss of coordination, though symptoms can vary from pet to pet. So keep it up high, somewhere your pets can't reach. And if you think your pet ate any part of a jade plant, call your vet or the ASPCA Poison Control hotline right away." [C34][C35]`
+
+**3. Chính sách YouTube + nội dung "inauthentic"**
+- Đã soi: toàn bộ [script.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-104-jade-plant-care/phan-bien-v1/agy/script.md) và title đối chiếu L9, L11, X1–X5 (`"mother's kitchen"` là câu điều kiện POV người xem, `"I promised"`/`"I mentioned"`/`"I'll be straight with you"` không nhận tự trồng hay bịa nhân chứng, không nhãn tuổi, không claim tuyệt đối) — không thấy lỗi.
+
+**4. Giữ chân**
+- **Bản đồ loop (L27):** Loop A (`"right there in the leaves"` @0:29 → `"Now, about those leaves I promised you could read"` @1:46, cách 77s) · Loop B (`"the sunniest window in the house can be the wrong spot"` @3:29 → `"At night, it's the coldest spot in the room"` @5:42, cách 133s) · Loop C (`"But only if you get one thing right at night"` @5:31 → trả 1 phần thật `"Here's the first half of it. Those cool nights..."` @6:50, cách 79s → đóng `"The dark has to stay dark"` @8:05, cách 75s). Không loop nào > 180s hay bỏ ngỏ.
+- **Nhịp giữ chân:** Bước #1 giao ở @0:38–0:44 (`"push a finger two inches into the soil"`, ≤ 45s L24); vùng 38–60s không có lộ trình/danh sách nguồn (L4/L15); phút 4–6 có tension mỗi ~40s (red edges @4:27, đừng tỉa @5:01, tease hoa @5:25, kính lạnh @5:42); `COMMENT_Q` đặt @3:17 (L22); kết bài `ENDING_FROM` 32 từ ≈ 11,6s ≤ 20s (L23).
+- **[NÊN SỬA]** 4. Giữ chân (L6) · @0:15–0:22 · 0–20s (55 từ đầu) chưa có con số/bằng chứng cụ thể cho claim đảo niềm tin (`"loved a little too much"`), và gọi tên đủ 3 sai lầm kết thúc ở từ 61 (~0:22), trễ hơn mốc `< 0:20`.
+   Before: `"Those fat little leaves on the sill don't always mean it's cold, folks. Sometimes it's being loved a little too much. Too much water, and the leaves let go and the stem goes soft. That's mistake number one of three. The other two are not enough light and a cold window at night."`
+   After:  `"Those fat little leaves on the sill don't always mean it's cold, folks. Sometimes it's too much water, and the stem can rot. That's mistake one of three, alongside poor light and a cold windowpane at night." [C01][C13][C21]`
+- **[NÊN SỬA]** 4. Giữ chân (L19/L26) · @4:02 · Cụm `"Here's another place the sources split"` nằm ngoài `CITE_ZONE` khai ở header và dùng từ giọng tài liệu `"sources"`.
+   Before: `"How much does it want? Here's another place the sources split. Some say four or more hours of direct sun a day. Others say at least six hours of bright light, even if it's not direct."`
+   After:  `(khai thêm vào CITE_ZONE ở header) "How much sun does it want? Advice splits here too. One group says four or more hours of direct sun a day. Others say at least six hours of bright light, even if it's not direct." [C13][C17]`
+
+**5. Chấm phần mở (0–60 s)**
+- ① Câu hỏi/loop trong 10s: **5/5** — `"Leaves dropping off your jade plant this winter? Those fat little leaves on the sill don't always mean it's cold, folks."` (mở bằng câu hỏi + nghịch lý trong 8–21 từ).
+- ② Bằng chứng/con số trước giây 20: **2/5** — `"Too much water, and the leaves let go and the stem goes soft. That's mistake number one of three."` (chỉ có triệu chứng C01, chưa có số/bằng chứng đo được trước 0:20; sai lầm #3 xong ở 0:22).
+- ③ Trả lời hứa title trong 60s: **4/5** — `"The other two are not enough light and a cold window at night... push a finger two inches into the soil."` (đủ 3 sai lầm ở 0:22, giao #1 ở 0:44 ≤ 45s).
+- ④ Dựng được bằng footage thật/đồ hoạ: **5/5** — `"fat little leaves on the sill"`, `"set the can back on the shelf"`, `"push a finger two inches into the soil"` (quay trong nhà dễ dàng).
+- ⑤ Đúng Claim Ledger: **3/5** — `"give it a good soak till water runs out the bottom, then let it drain"` (@0:50) không có trong `C06`, và `"stem goes soft"` không khớp chữ `"rot"` của `C01`.
+- ⑥ Đúng giọng kênh: **5/5** — `"don't always mean it's cold, folks."`, `"That's it. Nothing fancy."` (ấm, rút gọn tự nhiên, không gắn tuổi).
+- ⑦ Khác góc đối thủ: **4/5** — `"Your jade's already telling you which mistake it is, right there in the leaves."` (đổi góc từ mẹo chung/bonsai sang đọc triệu chứng lá mùa đông).
+
+**6. Cảnh báo cho người dựng**
+- **[CHẶN]** Dễ nhận nhầm loài: Không lấy footage *Portulacaria afra* (dwarf jade) hay *Peperomia* thay cho *Crassula ovata*; cảnh M2 (`"edges of the leaves turning red"`) phải là viền đỏ nhẹ ở lá xanh khoẻ (`C18`), không lấy lá cháy nắng/nâu thâm.
+- **[CHẶN]** Cảnh thú cưng (YMYL @9:07): Tuyệt đối không chèn footage chó/mèo ngửi hoặc gặm cây jade mà không có dấu ❌ cảnh báo; khi nói `"keep it up high"` phải quay chậu trên kệ/bệ cao ngoài tầm với.
+- **[NÊN SỬA]** Footage trái lời đọc: @1:46–2:20 tách rõ lá nhũn ướt (`C08`) vs lá nhăn teo (`C09`); @2:59–3:17 quay chậu đất nung không tráng men khi nói thoát ẩm nhanh (`C36`) và cảnh cất chai phân bón (`C33`); @6:08–6:47 không quay cảnh lá áp kính làm minh hoạ đúng; @7:17–7:39 gắn nhãn `"SPRING ONLY"` nếu minh hoạ thay chậu (`C32`); không dùng cảnh phun sương (không có nguồn).
+- **[NÊN SỬA]** Thẻ nguồn trên màn hình (L14/L19): Bắt buộc hiện thẻ tại @0:13 (UW–Madison), @0:41 (Illinois Ext), @1:50 (SD State), @2:20 `CITE_ZONE` (UC ANR · UW · Clemson · Penn State · UConn), @4:02 (WI/Clemson/PSU vs UC ANR/SD State), @6:08–7:17 (Clemson · CO State · PSU · NC State), @7:39–8:40 (UW · Oregon State · NC State `C28`), @9:07 (ASPCA `C34/C35`).
+
+**Hook: 28/35** · **3 điểm mạnh nhất:** ① Cấu trúc 3 open loop (A/B/C) đều dưới 135s và đóng bằng đáp án thật; ② Giữ trung thực xuất sắc ở các vùng bất đồng D1/D2/D3 và hoa đông hiếm nở (`C28`); ③ Giọng dân dã, nhịp cắt gãy gọn, không đoạn chết > 60s và kết bài 11,6s đúng chuẩn L23. · **ĐẠT CÓ SỬA**

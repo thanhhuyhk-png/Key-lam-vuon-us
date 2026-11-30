@@ -20,17 +20,17 @@ In this video:
 ## CHAPTERS
 0:00 One plant, ten free plants
 0:43 Count the tips: the one-third rule
-1:15 A free trick for tonight
-1:53 Christmas or Thanksgiving cactus?
-2:19 Pets and holiday cacti
-2:55 The free step before water
-3:33 Taking cuttings at the joint
-4:45 Rooting in a glass of water
-5:25 Why the guides disagree on rooting time
-6:52 Potting up for gift-ready pots
-7:44 Repotting the mother plant
-8:32 Fertilizer: when to start and stop
-9:05 Will they bloom the first year?
+1:18 A free trick for tonight
+1:57 Christmas or Thanksgiving cactus?
+2:27 Pets and holiday cacti
+2:58 The free step before water
+3:46 Taking cuttings at the joint
+4:39 Rooting in a glass of water
+5:47 Why the guides disagree on rooting time
+6:53 Potting up for gift-ready pots
+8:09 Repotting the mother plant
+8:59 Fertilizer: when to start and stop
+9:35 Will they bloom the first year?
 
 ## SOURCES
 - Penn State Extension, Holiday Cacti Care: https://extension.psu.edu/holiday-cacti-care
