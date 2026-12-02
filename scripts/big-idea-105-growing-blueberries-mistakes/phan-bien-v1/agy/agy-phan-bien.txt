@@ -1,0 +1,62 @@
+### 1. Dữ kiện theo Claim Ledger
+- **[CHẶN] 1 · @8:22 · Gộp sai nguồn phủ gốc (C52 nói 4–6 inch *ngay sau khi trồng*, không phải "as the plants get bigger" như C51) và vướng L18/L19 (xem mục 4).**
+   Before: "Then tuck the ground in with mulch, like a blanket. Bark, sawdust, or pine needles, about three to four inches deep. The sources don't all agree on the depth. Some say two to four, some say four to six as the plants get bigger. So three to four inches is a safe place to start, and you can build up from there."
+   After:  "Then tuck the ground in with mulch, like a blanket. Bark, sawdust, or pine needles, about three to four inches deep, is a solid start, and you can add a bit more once the plant's mature. [C50, C51]"
+- **[NÊN SỬA] 1 · @0:37 · Kịch bản neo tháng 12 ("December matters", "fully asleep") nhưng bảo người xem kiểm tra lá non ngay ("Go ahead and check your own bush. Newest leaves") — việt quất rụng lá vào mùa đông.**
+   Before: "Go ahead and check your own bush. Newest leaves, right at the tips. Yellow with green veins is the classic sign."
+   After:  "Think back to this past summer, or watch the newest leaves when they come out. If they're yellow with green veins, that's the classic sign. [C02]"
+- **[NÊN SỬA] 1 · @2:12 · Bỏ sót C16 cho bụi đã trồng sẵn; câu "Sprinkled on top after the plants are in, it just sits there" khiến chủ bụi đang có vấn đề tưởng không cứu được.**
+   Before: "Sulfur is the one that does the job, but it's slow. It has to be worked into the soil before planting, and the change can take a year or more. Sprinkled on top after the plants are in, it just sits there. So sulfur's a plan, not a Saturday job. Follow your lab report for how much."
+   After:  "Sulfur's the one that lowers pH, and it's slow. Before you plant, you'll want it worked into the soil a year ahead, since the change can take a year or more. [C11, C13] If your bush is already in the ground, just tossing sulfur on top won't do much, so check your lab report or extension office for small fall adjustments on established plants. [C10, C16] Sulfur's a plan, not a Saturday job."
+- **[NÊN SỬA] 1 · @4:43 · Đá trình tự với M1: M1 dặn test + bón lưu huỳnh 1 năm trước trồng (C11, C14), M2 lại bảo đặt bụi thứ 2 tháng 12 để trồng ngay khi đất làm được.**
+   Before: "December's for choosing and ordering. The planting waits till the ground's workable."
+   After:  "December's for choosing your pair—and once your soil's ready, the planting waits till the ground's workable. [C14]"
+- **[NÊN SỬA] 1 · @6:04 · Thiếu rào chắn CR4 bắt buộc của C37: cắt ≥1/3 bụi bỏ bê sẽ mất/giảm quả năm đầu, và câu "One cane at a time is fine" gây hiểu nhầm với "at least a third".**
+   Before: "A bush that's been left alone for years can take a harder cut, at least a third. That's the heavy job, so go easy on yourself. One cane at a time is fine."
+   After:  "A neglected bush that's been left alone for years can take a harder cut, at least a third, though you'll trade away some of that first summer's berries while it rebuilds. [C37]"
+- **[GỢI Ý] 1 · @0:32 · Câu "Then there are three more, and one's got nothing to do with the soil" thiếu chính xác vì cả lỗi #2 (1 bụi) lẫn #3 (tỉa cành) đều không liên quan đến đất (2 trong 3).**
+
+### 2. An toàn
+- **[NÊN SỬA] 2 · @9:22 · Thiếu khuyến cáo đọc liều trên bao / hỏi extension cho phân bón (mục YMYL C44, đặc biệt trên cây non).**
+   Before: "And go easy. Scatter it in a ring twelve to eighteen inches out from the plant, not against the stem. Too much, and you can burn the roots."
+   After:  "And go easy, especially on young plants. Scatter it in a ring twelve to eighteen inches out from the plant, not piled against the stem. [C43] Follow your bag's rate or ask your extension office, because too much can burn the roots. [C44]"
+*(Lưu huỳnh C53–C55 @2:32 có đủ cảnh báo người/thú cưng/trẻ nhỏ + Poison Control; thời điểm tỉa @6:19 và trồng @4:43 an toàn vùng lạnh.)*
+
+### 3. Chính sách YouTube + nội dung "inauthentic"
+- **[GỢI Ý] 3 · @4:27 · Cụm "Here's what that looks like in real life" nghe hơi giống narrator tự quan sát; có thể đổi thành "Picture two yards side by side."**
+*(Đã soi L11, X1–X5, L9, L13 trên toàn bài: không nhân chứng/người thân bịa, không tự nhận trồng thử, không nhãn tuổi ở title/thumbnail; câu ergonomic ở @6:50 và @8:03 chỉ nằm trong thân bài nên hợp lệ L8/L9.)*
+
+### 4. Giữ chân
+- **[CHẶN] 4 · @8:03–8:42 · Vi phạm L18 (6 cụm "số + đơn vị" trong 123 từ: "one inch", "seven to ten days", "three to four inches", "two to four", "four to six", "three to four inches") và L19/L26 ("The sources don't all agree..." dùng từ "sources" và cite ngoài `CITE_ZONE`).**
+   Before: *(dùng chung sửa ở mục 1 @8:22)* "Then tuck the ground in with mulch, like a blanket. Bark, sawdust, or pine needles, about three to four inches deep. The sources don't all agree on the depth. Some say two to four, some say four to six as the plants get bigger. So three to four inches is a safe place to start, and you can build up from there."
+   After:  "Then tuck the ground in with mulch, like a blanket. Bark, sawdust, or pine needles, about three to four inches deep, is a solid start, and you can add a bit more once the plant's mature. [C50, C51]"
+- **[CHẶN] 4 · @9:32–10:16 · Vi phạm L23: sau payoff cuối (@9:32 "burn the roots") kéo dài 122 từ (≈44s > giới hạn 20s/55 từ), tóm tắt lại cả 4 bước ("So let's put it together...") rồi lặp lại tóm tắt lần 2 ("Test the soil. Plant a partner. Prune the old.") và bảo soi lá non tối nay giữa tháng 12.**
+   Before: "So let's put it together. Yellow leaves with green veins? Look at the soil. Lots of blossoms and small berries? Add a second bush. Old gray canes? Prune them out. Wilting in July? Check your roots, your mulch, and your fertilizer. The bush tells you which one, and it's plain as day once you know where to look. None of this is hard. It's four small checks, and you've got all winter to start on the first. Tonight, look at the newest leaves and book that soil test. You're the kind of gardener who looks before you pour. So which of the four is your bush? Tell me in the comments. Test the soil. Plant a partner. Prune the old. Happy gardening."
+   After:  "So when those buds open, look at the newest leaves—and book that soil test this winter. [C02, C14] You're the kind of gardener who looks before you pour. So which of the four is your bush? Tell me in the comments. Happy gardening."
+- **[NÊN SỬA] 4 · @1:18 & @6:22 · Vi phạm L19: cite chung chung ngoài `CITE_ZONE` ở lời khuyên thẳng ("One of the big state guides says...") và lặp khuôn "One says… Another says…" chỉ sau 37 giây từ @5:45.**
+   Before: "One of the big state guides says to test a full year before planting, and that's the whole reason December matters."
+   After:  "It pays to test a full year before planting, and that's the whole reason December matters. [C14]"
+   Before: "One says usually March. Another says January to early March. So it depends where you live."
+   After:  "Depending on where you live, that window runs from January into March, so it's best to check your local timing. [C26, C27]"
+- **[GỢI Ý] 4 · @0:19 · Số pH đầu tiên ("four and a half and five and a half") rơi đúng giây 19,3–22,2 — rất sát trần 20s của L6.**
+*(Bản đồ loop L27: A @0:29→@1:45 [75s] · B @3:24→@3:47 [23s] · C @5:22→@5:37→@6:04 [15s+27s] · D @7:37→@8:50 [73s] — đều ≤180s và đóng đủ; L24 giao FIRST_STEP @0:10 và M1 @0:37 đều ≤45s; L22 hỏi hoàn cảnh @3:25; L5 có tension đều 4:00–6:00.)*
+
+### 5. Chấm phần mở (0–60 s) — 31/35
+- ① Câu hỏi/loop trong 10s (**5/5**): `"Is your blueberry bush giving you just a handful of small berries?"` (0:00) + `"Look at the newest leaves"` (0:10).
+- ② Bằng chứng/con số <20s (**4/5**): dấu hiệu `"Yellow, with the veins still green?"` (0:12) và `"between four and a half and five and a half"` (bắt đầu @0:19,3, hơi sát mép 20s và chỉ là pH mục tiêu).
+- ③ Trả lời lời hứa title <60s (**4/5**): giao lỗi #1 (pH cao, lá vàng gân xanh, compost/manure >7) từ 0:10–1:00; chưa lưu ý cây ngủ đông tháng 12.
+- ④ Dựng được bằng footage thật/đồ hoạ (**5/5**): chùm quả nhỏ, lá vàng gân xanh, thang pH 4.5–5.5 vs >7, đống compost đều quay/vẽ dễ.
+- ⑤ Đúng Claim Ledger (**4/5**): khớp C01–C04, không gán pH trực tiếp làm quả nhỏ; trừ nhẹ vụ `"one's got nothing to do with the soil"` (thực ra 2/3 lỗi).
+- ⑥ Đúng giọng kênh (**5/5**): `"folks"`, rút gọn tự nhiên (`one's`, `That's`, `I'll`, `don't`), không nhãn tuổi, không tự nhận trồng.
+- ⑦ Khác góc video cùng chủ đề (**4/5**): brief chưa dán danh sách góc outlier đối thủ (`COMPETITOR_CLAIMS chưa được cấp`); xét nội tại, góc chẩn đoán bằng mắt + bóc myth compost/cà phê rõ nét.
+
+### 6. Cảnh báo cho người dựng
+- **Lệch mùa tháng 12 (@0:10, @0:37, @10:00):** Việt quất rụng lá mùa đông; B-roll lá vàng gân xanh phải là cảnh mùa sinh trưởng (không ghép cảnh lá xanh tốt sát chữ tháng 12).
+- **Nhầm triệu chứng (@0:12, @0:37):** Chỉ chọn ảnh cận lá **non** ở đầu ngọn thịt vàng gân vẫn xanh (C02), tránh ảnh lá già chuyển đỏ mùa thu.
+- **An toàn lưu huỳnh (@2:32):** Không ghép cảnh thú cưng/trẻ nhỏ gần bao hóa chất; bắt buộc hiện thẻ **Poison Control `1-800-222-1222`** khớp câu `"The number's on your screen"`.
+- **Thẻ nguồn L14/L19:** Toàn bài không đọc tên trường nên phải hiện đủ thẻ OSU, Penn State, UMaine, UVM, UConn, Rutgers, UMD, UF/IFAS, Iowa State, UNH, NPIC, JSTOR Daily đúng đoạn.
+- **Minh hoạ tỉa & bón (@5:32, @6:19, @9:22):** Cảnh tỉa tháng 12 phải gắn nhãn **`PLAN NOW — DON'T CUT YET`**, phân biệt rõ cành già vỏ xám bong sát gốc với cành tơ; cảnh rải phân minh hoạ vòng tròn **12–18 inch** cách gốc và đặt dấu ❌ lên bao 16-16-16 ở @9:02.
+
+---
+**Hook: 31/35** · **3 điểm mạnh nhất:** (1) Tín hiệu thị giác chẩn đoán cực gọn ngay 15s đầu (`Yellow, with the veins still green?`) nối tự nhiên vào bảng đối chiếu M1; (2) Toàn bộ 4 open loop đóng nhanh (23–75s), giữ nhịp tension đều phút 4–6; (3) Sàng lọc claim trung thực, tách rạch ròi lỗi nối trực tiếp (#2, #3) và gián tiếp (#1, #4) kèm dẫn chuyện Elizabeth White sinh động.
+**ĐẠT CÓ SỬA**

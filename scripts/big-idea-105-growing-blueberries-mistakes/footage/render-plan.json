@@ -1,0 +1,556 @@
+{
+ "engine": "muse_video",
+ "giay": 10,
+ "khung": "16:9",
+ "khong_chu": true,
+ "chong_tinh": true,
+ "out_dir": "D:/0002-Team A Nam/_LIBRARY/_inbox/105/ai",
+ "jobs": [
+  {
+   "scene": "105-01",
+   "file": "105-01.mp4",
+   "sec": 4.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, a sparse thin-branched bush with only about six small green-blue berries on the whole bush and mostly bare green leaves, no heavy berry clusters anywhere, warm natural summer light. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-03",
+   "file": "105-03.mp4",
+   "sec": 3.1,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of the newest leaves of a highbush blueberry (Vaccinium corymbosum): smooth-edged oval leaves, bright yellow with clearly visible dark green veins, at the tip of a branch, soft green leaves out of focus behind, warm natural summer light. 100mm macro lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-04",
+   "file": "105-04.mp4",
+   "sec": 3.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a single leaf of the newest leaves of a highbush blueberry (Vaccinium corymbosum): smooth-edged oval leaves, bright yellow with clearly visible dark green veins, a vivid lemon-yellow leaf blade with a strongly contrasting network of dark emerald-green veins clearly visible across it, backlit by soft sun. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-05",
+   "file": "105-05.mp4",
+   "sec": 3.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding a handful of dark garden soil in an open palm beside the base of a blueberry bush, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/5.6, locked camera, the hand stays still. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-07",
+   "file": "105-07.mp4",
+   "sec": 9.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a wheelbarrow of dark crumbly compost and aged manure beside a garden bed, a pitchfork leaning on it, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold overcast daylight, light frost on the mulch, a wooden fence softly blurred behind. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-07",
+   "file": "105-07-2.mp4",
+   "sec": 9.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a wheelbarrow of dark crumbly compost and aged manure beside a garden bed, a pitchfork leaning on it, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold overcast daylight, light frost on the mulch, a wooden fence softly blurred behind. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-08",
+   "file": "105-08.mp4",
+   "sec": 5.1,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, locked camera, a faint breath of mist drifting. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-09",
+   "file": "105-09.mp4",
+   "sec": 7.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 85mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-10",
+   "file": "105-10.mp4",
+   "sec": 7.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a cluster of ripe dusty-blue blueberries with dew on a branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, soft morning light. 100mm macro lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-12",
+   "file": "105-12.mp4",
+   "sec": 11.3,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips using a small garden trowel to scoop a sample of dark soil into a plain clear zip bag held open, beside a blueberry bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-12",
+   "file": "105-12-2.mp4",
+   "sec": 11.3,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips using a small garden trowel to scoop a sample of dark soil into a plain clear zip bag held open, beside a blueberry bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-13",
+   "file": "105-13.mp4",
+   "sec": 8.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips setting a small sealed plain sample bag of soil on an old wooden potting bench beside a trowel, in a garden shed, window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-13",
+   "file": "105-13-2.mp4",
+   "sec": 8.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips setting a small sealed plain sample bag of soil on an old wooden potting bench beside a trowel, in a garden shed, window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-15",
+   "file": "105-15.mp4",
+   "sec": 6.2,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a shovel of dark compost resting on top of garden soil in a bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-16",
+   "file": "105-16.mp4",
+   "sec": 5.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips working dark compost into the soil of a garden bed with a hand trowel, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-17",
+   "file": "105-17.mp4",
+   "sec": 7.5,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a paper coffee filter of damp used coffee grounds over a ceramic bowl on a butcher-block kitchen counter, soft pale kitchen window daylight. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-19",
+   "file": "105-19.mp4",
+   "sec": 8.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips sprinkling used coffee grounds on the mulch around the base of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-19",
+   "file": "105-19-2.mp4",
+   "sec": 8.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips sprinkling used coffee grounds on the mulch around the base of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-20",
+   "file": "105-20.mp4",
+   "sec": 3.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a small plain kraft paper sack with no printing, folded closed, on an old wooden shed workbench beside a trowel and gloves, window light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-21",
+   "file": "105-21.mp4",
+   "sec": 6.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips mixing pale powder into the soil of an empty garden bed with a hand cultivator before any planting, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-22",
+   "file": "105-22.mp4",
+   "sec": 6.2,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of a thin layer of pale powder sitting on top of dark mulched soil beside a blueberry plant, not mixed in. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-23",
+   "file": "105-23.mp4",
+   "sec": 9.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, mulched with dark bark, warm natural summer light. 50mm lens, f/4, locked camera, leaves moving slightly in a light breeze. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-23",
+   "file": "105-23-2.mp4",
+   "sec": 9.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, mulched with dark bark, warm natural summer light. 50mm lens, f/4, locked camera, leaves moving slightly in a light breeze. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-25",
+   "file": "105-25.mp4",
+   "sec": 11.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a high shelf in a garden shed with a closed plain paper sack beside a latched wooden cabinet, tidy tools below, soft window light, no animals anywhere. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-25",
+   "file": "105-25-2.mp4",
+   "sec": 11.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a high shelf in a garden shed with a closed plain paper sack beside a latched wooden cabinet, tidy tools below, soft window light, no animals anywhere. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-27",
+   "file": "105-27.mp4",
+   "sec": 2.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a sandy acidic pine barrens landscape in morning mist, scattered pitch pines and low wild blueberry shrubs among sandy soil, wide natural light. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-28",
+   "file": "105-28.mp4",
+   "sec": 6.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. rows of low wild blueberry shrubs on pale sandy acidic soil in soft morning light, no people. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-29",
+   "file": "105-29.mp4",
+   "sec": 6.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. rich dark soil heavily mixed with manure and a white chalky lime dusting on the surface, a single wild blueberry seedling struggling in it. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-30",
+   "file": "105-30.mp4",
+   "sec": 3.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a single healthy wild blueberry bush thriving in pale sandy acidic soil, soft morning light. 85mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-32",
+   "file": "105-32.mp4",
+   "sec": 9.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip with glossy healthy leaves but only a few small berries on it, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-32",
+   "file": "105-32-2.mp4",
+   "sec": 9.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip with glossy healthy leaves but only a few small berries on it, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-33",
+   "file": "105-33.mp4",
+   "sec": 7.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a backyard garden bed with a single blueberry bush, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, soft overcast light. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-34",
+   "file": "105-34.mp4",
+   "sec": 6.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a blueberry bush covered in white urn-shaped blossoms in May, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, soft spring light. 85mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-35",
+   "file": "105-35.mp4",
+   "sec": 8.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close view of a July branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip with only a handful of small green-blue berries, warm natural summer light. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-35",
+   "file": "105-35-2.mp4",
+   "sec": 8.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close view of a July branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip with only a handful of small green-blue berries, warm natural summer light. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-36",
+   "file": "105-36.mp4",
+   "sec": 10.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a honeybee on a white urn-shaped blueberry blossom, macro, pollen visible, soft spring light, shallow depth of field. 100mm macro lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-36",
+   "file": "105-36-2.mp4",
+   "sec": 10.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a honeybee on a white urn-shaped blueberry blossom, macro, pollen visible, soft spring light, shallow depth of field. 100mm macro lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-37",
+   "file": "105-37.mp4",
+   "sec": 9.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. two different highbush blueberry bushes planted close together, branches heavy with large plump ripe blue berries, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm golden-hour light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-37",
+   "file": "105-37-2.mp4",
+   "sec": 9.7,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. two different highbush blueberry bushes planted close together, branches heavy with large plump ripe blue berries, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm golden-hour light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-38",
+   "file": "105-38.mp4",
+   "sec": 3.0,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding a small wooden basket of large plump blueberries, a plain wooden table, soft window light. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-39",
+   "file": "105-39.mp4",
+   "sec": 12.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a rustic wooden crate of very large blueberries on a farmhouse table with one US one-cent coin beside a berry for scale, soft window light. 85mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-39",
+   "file": "105-39-2.mp4",
+   "sec": 12.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a rustic wooden crate of very large blueberries on a farmhouse table with one US one-cent coin beside a berry for scale, soft window light. 85mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-40",
+   "file": "105-40.mp4",
+   "sec": 6.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of large plump blueberries in a white ceramic bowl, soft window light. 100mm macro lens, f/5.6, slow slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-41",
+   "file": "105-41.mp4",
+   "sec": 6.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. two young blueberry plants planted close together in a mulched bed, a bee drifting between them, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-43",
+   "file": "105-43.mp4",
+   "sec": 4.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a macro of a large ripe dusty-blue berry cluster on a branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, golden light. 100mm macro lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-44",
+   "file": "105-44.mp4",
+   "sec": 12.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips pulling a measuring tape between two young blueberry plants in a bed, about three to four feet apart, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-44",
+   "file": "105-44-2.mp4",
+   "sec": 12.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips pulling a measuring tape between two young blueberry plants in a bed, about three to four feet apart, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-47",
+   "file": "105-47.mp4",
+   "sec": 7.9,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding two small potted blueberry plants side by side on a wooden bench at a garden nursery, blank plain plant tags, no text. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-48",
+   "file": "105-48.mp4",
+   "sec": 4.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. two healthy highbush blueberry bushes side by side in a mulched bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-49",
+   "file": "105-49.mp4",
+   "sec": 8.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close-up of a thick gray cane with peeling bark at the base of a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 100mm macro lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-49",
+   "file": "105-49-2.mp4",
+   "sec": 8.0,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. close-up of a thick gray cane with peeling bark at the base of a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 100mm macro lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-50",
+   "file": "105-50.mp4",
+   "sec": 8.4,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a dense overgrown a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark with many thick gray canes crowded together, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-50",
+   "file": "105-50-2.mp4",
+   "sec": 8.4,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a dense overgrown a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark with many thick gray canes crowded together, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-51",
+   "file": "105-51.mp4",
+   "sec": 5.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips gently parting the twigs low on a dormant blueberry bush to show the thick canes near the ground, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-52",
+   "file": "105-52.mp4",
+   "sec": 4.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of gray thick blueberry cane bark peeling off in strips, shallow depth of field, cold daylight. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-53",
+   "file": "105-53.mp4",
+   "sec": 6.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. on a weathered wooden workbench, one thick gray peeling blueberry cane lying beside one slender reddish-brown young twig, cold window light. 85mm lens, f/5.6, slow slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-55",
+   "file": "105-55.mp4",
+   "sec": 5.6,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips wearing no gloves, using long-handled loppers to cut a thick gray cane flush at the ground of a dormant blueberry bush, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, locked camera, slow motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-57",
+   "file": "105-57.mp4",
+   "sec": 12.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a long-neglected tangled a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-57",
+   "file": "105-57-2.mp4",
+   "sec": 12.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a long-neglected tangled a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-58",
+   "file": "105-58.mp4",
+   "sec": 9.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, frost on every twig at dawn, soft cold light. 85mm lens, f/4, locked camera, a faint breath of mist. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-58",
+   "file": "105-58-2.mp4",
+   "sec": 9.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, frost on every twig at dawn, soft cold light. 85mm lens, f/4, locked camera, a faint breath of mist. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-60",
+   "file": "105-60.mp4",
+   "sec": 8.8,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips sharpening the blade of hand pruners on a whetstone at a wooden shed workbench, window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-60",
+   "file": "105-60-2.mp4",
+   "sec": 8.8,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips sharpening the blade of hand pruners on a whetstone at a wooden shed workbench, window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-61",
+   "file": "105-61.mp4",
+   "sec": 8.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a freshly pruned a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark with an open center and the thick gray canes removed, clean cuts, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-61",
+   "file": "105-61-2.mp4",
+   "sec": 8.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a freshly pruned a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark with an open center and the thick gray canes removed, clean cuts, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-62",
+   "file": "105-62.mp4",
+   "sec": 5.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a macro of a large plump cluster of ripe blueberries on a branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, golden light. 100mm macro lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-63",
+   "file": "105-63.mp4",
+   "sec": 11.9,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding long-handled loppers while working around a dormant blueberry bush on a mild late-winter morning, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-63",
+   "file": "105-63-2.mp4",
+   "sec": 11.9,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding long-handled loppers while working around a dormant blueberry bush on a mild late-winter morning, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-64",
+   "file": "105-64.mp4",
+   "sec": 7.1,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a steaming enamel mug resting on a wooden fence post in front of a neatly pruned blueberry bush, early morning soft light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-65",
+   "file": "105-65.mp4",
+   "sec": 8.4,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a small young blueberry plant about a foot tall with thin spindly twigs in a mulched bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-65",
+   "file": "105-65-2.mp4",
+   "sec": 8.4,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a small young blueberry plant about a foot tall with thin spindly twigs in a mulched bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-66",
+   "file": "105-66.mp4",
+   "sec": 7.9,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips pinching off a small flower bud from a young blueberry plant, macro. 100mm macro lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-67",
+   "file": "105-67.mp4",
+   "sec": 7.6,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a young blueberry plant pushing fresh new shoots in spring, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, soft morning light. 85mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-68",
+   "file": "105-68.mp4",
+   "sec": 10.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, a mulched bed with a blueberry bush on a hot July afternoon, harsh high sun, short shadows, slight heat shimmer. 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-68",
+   "file": "105-68-2.mp4",
+   "sec": 10.3,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, a mulched bed with a blueberry bush on a hot July afternoon, harsh high sun, short shadows, slight heat shimmer. 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-69",
+   "file": "105-69.mp4",
+   "sec": 11.3,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding a blueberry root ball lifted from a pot, showing fine shallow hair-thin roots in dark soil, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-69",
+   "file": "105-69-2.mp4",
+   "sec": 11.3,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding a blueberry root ball lifted from a pot, showing fine shallow hair-thin roots in dark soil, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-70",
+   "file": "105-70.mp4",
+   "sec": 13.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. the drooping leaves of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in harsh afternoon sun, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-70",
+   "file": "105-70-2.mp4",
+   "sec": 13.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. the drooping leaves of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in harsh afternoon sun, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: a closer 100mm macro detail of the same subject."
+  },
+  {
+   "scene": "105-71",
+   "file": "105-71.mp4",
+   "sec": 10.8,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips slowly watering the soil at the base of a blueberry bush with a galvanized watering can, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-71",
+   "file": "105-71-2.mp4",
+   "sec": 10.8,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips slowly watering the soil at the base of a blueberry bush with a galvanized watering can, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-73",
+   "file": "105-73.mp4",
+   "sec": 14.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips spreading dark bark mulch in an even layer around the base of a blueberry bush, about three to four inches deep, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-73",
+   "file": "105-73-2.mp4",
+   "sec": 14.4,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips spreading dark bark mulch in an even layer around the base of a blueberry bush, about three to four inches deep, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-74",
+   "file": "105-74.mp4",
+   "sec": 3.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a plain unprinted white fertilizer sack on an old wooden shed bench, window light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-76",
+   "file": "105-76.mp4",
+   "sec": 9.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips tipping a few small white fertilizer granules from a plain unprinted sack into an open palm, a shed bench behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-76",
+   "file": "105-76-2.mp4",
+   "sec": 9.1,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips tipping a few small white fertilizer granules from a plain unprinted sack into an open palm, a shed bench behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-77",
+   "file": "105-77.mp4",
+   "sec": 12.0,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips lifting a plain unprinted fertilizer sack from a shed floor onto a high wooden shelf, label side facing away, no animals in the shot. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-77",
+   "file": "105-77-2.mp4",
+   "sec": 12.0,
+   "prompt": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips lifting a plain unprinted fertilizer sack from a shed floor onto a high wooden shelf, label side facing away, no animals in the shot. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo. Variation: an even closer 100mm macro view of the hands and the plant only."
+  },
+  {
+   "scene": "105-78",
+   "file": "105-78.mp4",
+   "sec": 3.8,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a young blueberry plant in a mulched bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-80",
+   "file": "105-80.mp4",
+   "sec": 4.5,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a few white fertilizer granules scattered on dark bark mulch a good distance from the stem of a blueberry plant, macro. 100mm macro lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  },
+  {
+   "scene": "105-82",
+   "file": "105-82.mp4",
+   "sec": 7.9,
+   "prompt": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm golden-hour evening light, peaceful, one slow push-in. 50mm lens, f/4. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo."
+  }
+ ]
+}

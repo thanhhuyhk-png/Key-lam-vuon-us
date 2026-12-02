@@ -1,0 +1,40 @@
+### Phản biện Vòng 2 — *Growing Blueberries: 4 Mistakes Behind Few, Small Berries*
+*(Phạm vi soi: 16 đoạn trong [vung-da-sua.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-105-growing-blueberries-mistakes/phan-bien-v2/agy/vung-da-sua.md) + 1 câu trước và 1 câu sau mỗi đoạn trong [script.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-105-growing-blueberries-mistakes/phan-bien-v2/agy/script.md); đối chiếu [research-brief.md](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-105-growing-blueberries-mistakes/phan-bien-v2/agy/research-brief.md) và [allowed-numbers.json](file:///D:/0002-Team%20A%20Nam/scripts/big-idea-105-growing-blueberries-mistakes/phan-bien-v2/agy/allowed-numbers.json).)*
+
+**1. Dữ kiện theo Claim Ledger**
+[NÊN SỬA] 1 · @2:13 · Đoạn 4 làm nhẹ sai C10 (*"ineffective in lowering the pH"*): nói *"no quick fix"* dễ khiến người xem hiểu rắc lưu huỳnh lên mặt đất vẫn hạ được pH nhưng chậm, làm mờ ranh giới với hướng dẫn C16 ngay câu sau.
+   Before: `"Sprinkled on top after the plants are in, it's no quick fix."`
+   After:  `"Sprinkled on top after the plants are in, it doesn't work to lower the pH. [C10]"`
+[NÊN SỬA] 1 · @4:33 · Đoạn 7 chỉ nói *"a pair"* mà bỏ sót điều kiện **2 giống khác nhau** (C21 *"two or more cultivars"*, C22 *"another variety"*); câu *"That's all there is to it."* cũng đơn giản hoá quá mức (X4) và tự mâu thuẫn với *"a catch worth knowing"* ở Đoạn 9.
+   Before: `"One has a lone bush, and the other has a pair. The pair makes the bigger berries, and makes them earlier. [C17, C18, C21, C22] That's all there is to it."`
+   After:  `"One's got a lone bush, and the other has two different kinds. That pair makes the bigger berries, and makes them earlier. [C17, C18, C21, C22]"`
+[NÊN SỬA] 1 · @6:19 · Đoạn 11 cho phép *"at least a third"* (C37: cắt từ 1/3 đến hết cành) nhưng câu sau chỉ nói *"trade some berries"*, làm nhẹ cảnh báo mất trắng mùa quả năm đầu của C37 nếu người xem cắt sâu hơn 1/3.
+   Before: `"You'll trade some berries that first summer while it rebuilds."`
+   After:  `"You'll give up some of that first summer's berries while it rebuilds — or the whole crop if you cut it all the way back. [C37]"`
+[NÊN SỬA] 1 · @8:45 · Đoạn 13 đưa chi tiết *"no heavy lifting"* và *"light bags of bark"* không có trong brief; bao vỏ cây 2–3 cu ft thực tế khá nặng với tệp 60–80 tuổi.
+   Before: `"And no heavy lifting. A few light bags of bark will do the job."`
+   After:  `(xoá — kết đoạn ở "You can add a bit more as the plant's maturing." rồi nối thẳng sang "Now, what I promised. The food.")`
+*(Đã soi phần còn lại của 16 đoạn + câu trước/sau và toàn bộ số với `allowed-numbers.json` [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 18, 50, 100]: khớp C01–C60 và sổ bất đồng D1–D4.)*
+
+**2. An toàn**
+[GỢI Ý] 2 · @1:17 · Đoạn 2 khuyên *"Book a soil test at a lab. It's a form and a scoop of dirt"* trong tháng 12; ở bang lạnh đất có thể đã đóng băng, nên nhắc lấy mẫu trước khi đất đóng băng cứng hoặc ngay khi đất tan băng (đặt lịch/nhận bộ test trước).
+*(Đã soi cảnh báo lưu huỳnh YMYL C53–C55 ngay sau Đoạn 4, cất phân tránh thú cưng/trẻ nhỏ ở Đoạn 14, tránh cháy rễ C44 ở Đoạn 15, hoãn trồng nếu đất đóng băng/chờ lưu huỳnh ở Đoạn 8, và hoãn tỉa tới cuối đông C26/C27/C36 ở Đoạn 12 — không thấy lỗi chặn.)*
+
+**3. Chính sách YouTube + nội dung "inauthentic"**
+Đã soi: toàn bộ 16 đoạn sửa + câu trước/sau (kiểm X1–X5, L9, L11 — không có nhân chứng bịa, không tự nhận đã trồng/thử, không từ cấm/hứa tuyệt đối) — không thấy lỗi.
+**Monetization Risk Score (cả bài):** **15/100 (Thấp)** — giọng người kể tổng hợp nguồn extension T1, có Editorial Signature rõ (bảng 4 vật liệu pH + chuyện lịch sử White/Coville 1911–1916), cảnh báo YMYL đúng chỗ, không lặp khuôn hay nội dung "inauthentic".
+
+**4. Giữ chân**
+[GỢI Ý] 4 · @9:41 · Đoạn 16 mở bằng *"The bush tells you which one"* ngay sau đoạn liều phân và cháy rễ nên người chỉ nghe TV dễ khựng nhẹ (*which one* là loại phân nào hay lỗi nào trong 4 lỗi) trước khi tới câu hỏi ở `KẾT`. Có thể sửa nhẹ thành *"which of the four it needs"*.
+Đã soi: vùng 38–60 s không lộ trình/preview/danh sách nguồn (Đoạn 1, L4/L15) · phút 4–6 giữ nhịp tension mỗi ~60 s (Đoạn 7–9, L5) · bản đồ 4 loop đều đóng thật và ≤180 s (A `0:30 → 1:31/1:42` ~61–72 s; B `3:22 → 3:46` ~24 s; C `5:32 → 5:46 → 6:14` ~42 s; D `7:51 → 8:51` ~60 s, L27) · L17/L18/L19 (0 cite chung chung lặp khuôn) · L22 (`@3:25`) · L23 (`ENDING_FROM` 34 từ ≈12,4 s) · L26 (42,2 % câu ≥5 từ có rút gọn).
+
+**5. Chấm phần mở (0–60 s)**
+hook không đổi (bỏ qua theo quy định Vòng 2).
+
+**6. Cảnh báo cho người dựng**
+- Đoạn 1, 3, 4, 8, 9, 10–15: vì lời đọc bỏ tên trường (L14/L19), **bắt buộc** hiện đúng thẻ nguồn trên màn hình (`OSU`, `Penn State`, `UMaine`, `UVM`, `UConn`, `Rutgers`, `UMD`, `UF/IFAS`, `UNH`, `Illinois`, `Iowa State`) và thẻ Poison Control `1-800-222-1222` ở cảnh lưu huỳnh (Đoạn 4 → câu sau).
+- Đoạn 4 & 14: cảnh lấy lưu huỳnh / phân bón tuyệt đối không quay thú cưng hoặc trẻ nhỏ ở gần bao phân mở trên sàn.
+- Đoạn 10–12 (@5:42–6:48): cảnh cắt cành xám bong vỏ sát gốc phải gắn chữ lớn **`PLAN NOW — PRUNE LATE WINTER (JAN–MAR)`** để người xem tháng 12 không cắt nhầm ngay trước khi nghe *"Not today"* ở @6:31; phân biệt rõ cành già xám bong vỏ với cành non xanh/đỏ trơn.
+- Đoạn 13 & 15: B-roll phủ gốc 3–4 inch (Đoạn 13) không chất đống sát thân gốc; B-roll rải phân (Đoạn 15) thể hiện rõ vòng cách gốc 12–18 inch, không đổ sát gốc.
+
+**Hook: Không đổi (bỏ qua Vòng 2)** · **3 điểm mạnh nhất:** (1) Khóa trình tự làm đúng cho tháng 12 (*test đất trước → chờ lưu huỳnh 1 năm nếu cần → chưa tỉa hôm nay*); (2) 4 open loop đóng khít trong 24–72 s, giữ nhịp đều phút 4–6; (3) Giọng dân dã gãy gọn (42,2 % rút gọn, 0 cite sách vở) nhưng giữ đúng giới hạn nguồn cho từng lỗi. · **ĐẠT CÓ SỬA.**

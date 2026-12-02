@@ -1,0 +1,1624 @@
+{
+ "video": "big-idea-105-growing-blueberries-mistakes",
+ "script": "script.md",
+ "wpm": 154.0,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "topics": {
+  "berries": [
+   "105-01",
+   "105-10",
+   "105-23",
+   "105-32",
+   "105-35",
+   "105-38",
+   "105-40",
+   "105-43",
+   "105-62",
+   "105-65",
+   "105-66",
+   "105-67",
+   "105-82"
+  ],
+  "leaves": [
+   "105-03",
+   "105-04"
+  ],
+  "soil": [
+   "105-05",
+   "105-07",
+   "105-12",
+   "105-13",
+   "105-15",
+   "105-16",
+   "105-17",
+   "105-19",
+   "105-21",
+   "105-22"
+  ],
+  "prune": [
+   "105-08",
+   "105-09",
+   "105-49",
+   "105-50",
+   "105-51",
+   "105-52",
+   "105-53",
+   "105-55",
+   "105-57",
+   "105-58",
+   "105-61",
+   "105-63",
+   "105-64"
+  ],
+  "shed": [
+   "105-20",
+   "105-25",
+   "105-60",
+   "105-74",
+   "105-76",
+   "105-77"
+  ],
+  "history": [
+   "105-27",
+   "105-28",
+   "105-29",
+   "105-30",
+   "105-39"
+  ],
+  "pair": [
+   "105-33",
+   "105-34",
+   "105-36",
+   "105-37",
+   "105-41",
+   "105-44",
+   "105-47",
+   "105-48"
+  ],
+  "roots": [
+   "105-68",
+   "105-69",
+   "105-70",
+   "105-71",
+   "105-73",
+   "105-78",
+   "105-80"
+  ]
+ },
+ "topic_fallback": {
+  "berries": [
+   "pair",
+   "leaves"
+  ],
+  "leaves": [
+   "berries",
+   "soil"
+  ],
+  "soil": [
+   "leaves",
+   "shed"
+  ],
+  "pair": [
+   "berries"
+  ],
+  "prune": [
+   "berries",
+   "roots"
+  ],
+  "roots": [
+   "berries",
+   "prune"
+  ],
+  "history": [
+   "soil",
+   "berries"
+  ],
+  "shed": [
+   "soil",
+   "prune"
+  ]
+ },
+ "topic_last": [
+  "berries",
+  "soil",
+  "prune",
+  "pair"
+ ],
+ "style": "Photorealistic American home-garden documentary. Highbush blueberry (Vaccinium corymbosum): smooth-edged oval matte-green leaves, slender reddish-brown twigs, round dusty-blue berries with a small star-shaped crown. Midwest/Northeast suburban backyard garden bed edged with cedar boards and dark bark mulch, wooden fence. When hands appear: an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips (kitchen scenes: an older woman's hands in a cream cable-knit cuff). Full-frame cinema camera look, natural color science, true-to-life greens, soft lifted shadows, slow steady camera.",
+ "negative": "text, captions, letters, numbers, watermark, logo, brand labels, readable labels, faces, heads, reflections of faces, full body, blackberry thorns, raspberry canes, grapes, holly, huckleberry, red autumn leaves on summer scenes, oversaturated neon green, teal and orange grade, fisheye, shallow f/1.4 blur, extra fingers, deformed hands, time-lapse growth, fast motion, animals, pets",
+ "rules": {
+  "max_uses_per_clip": 4,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (video AI) — user chốt 30/11/2026: stock thật chỉ phụ hoạ",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (154,0 wpm)"
+ },
+ "scenes": [
+  {
+   "id": "105-01",
+   "t": "V",
+   "a": "Is your blueberry bush giving you just a handful of small berries?",
+   "show": "bụi việt quất mùa hè chỉ có vài quả nhỏ xanh-lam thưa thớt",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, a sparse thin-branched bush with only about six small green-blue berries on the whole bush and mostly bare green leaves, no heavy berry clusters anywhere, warm natural summer light. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-01.mp4"
+   ]
+  },
+  {
+   "id": "105-02",
+   "t": "G",
+   "a": "Four mistakes can be behind that, folks,",
+   "show": "thẻ: 4 sai lầm, #1 = đất",
+   "card": {
+    "kind": "notice",
+    "title": "BLUEBERRIES: 4 MISTAKES",
+    "big": "#1 SOIL",
+    "small": "the other three: in a minute"
+   },
+   "claim": "C01",
+   "hold": 6
+  },
+  {
+   "id": "105-03",
+   "t": "V",
+   "a": "Picture the newest leaves from last summer.",
+   "show": "cận cảnh lá non vàng gân xanh ở ngọn cành, nắng hè",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of the newest leaves of a highbush blueberry (Vaccinium corymbosum): smooth-edged oval leaves, bright yellow with clearly visible dark green veins, at the tip of a branch, soft green leaves out of focus behind, warm natural summer light. 100mm macro lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "leaves",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C02",
+   "lens": "100M f/5.6",
+   "move": "push",
+   "files": [
+    "105-03.mp4"
+   ]
+  },
+  {
+   "id": "105-04",
+   "t": "V",
+   "a": "Yellow, with the veins still green?",
+   "show": "một lá vàng, gân xanh đậm rõ nét (giữ ≥3 s)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a single leaf of the newest leaves of a highbush blueberry (Vaccinium corymbosum): smooth-edged oval leaves, bright yellow with clearly visible dark green veins, a vivid lemon-yellow leaf blade with a strongly contrasting network of dark emerald-green veins clearly visible across it, backlit by soft sun. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "leaves",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C02",
+   "lens": "100M f/8",
+   "move": "lock",
+   "files": [
+    "105-04.mp4"
+   ]
+  },
+  {
+   "id": "105-05",
+   "t": "V",
+   "a": "That can mean the soil's pH is too high.",
+   "show": "tay bốc một nắm đất vườn sẫm trong lòng bàn tay cạnh gốc bụi",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding a handful of dark garden soil in an open palm beside the base of a blueberry bush, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/5.6, locked camera, the hand stays still. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C02",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "foley": [
+    "soil"
+   ],
+   "files": [
+    "105-05.mp4"
+   ]
+  },
+  {
+   "id": "105-06",
+   "t": "G",
+   "a": "Blueberries want it between four and a half and five and a half.",
+   "show": "thẻ: pH đích 4,5–5,5; trên 5,5 = quá cao",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "GOAL",
+      "pH 4.5–5.5"
+     ],
+     [
+      "TOO HIGH",
+      "ABOVE 5.5"
+     ]
+    ]
+   },
+   "claim": "C01",
+   "hold": 6,
+   "num_ok": true
+  },
+  {
+   "id": "105-07",
+   "t": "V",
+   "a": "And garden compost and manure sit above seven,",
+   "show": "xe cút kít chất compost và phân chuồng sẫm ở góc vườn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a wheelbarrow of dark crumbly compost and aged manure beside a garden bed, a pitchfork leaning on it, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold overcast daylight, light frost on the mulch, a wooden fence softly blurred behind. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C03",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "files": [
+    "105-07.mp4",
+    "105-07-2.mp4"
+   ]
+  },
+  {
+   "id": "105-08",
+   "t": "V",
+   "a": "Then there are three more, and two of them",
+   "show": "bụi việt quất trụi lá mùa đông trong luống sân sau",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, locked camera, a faint breath of mist drifting. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-08.mp4"
+   ]
+  },
+  {
+   "id": "105-09",
+   "t": "V",
+   "a": "If your bush has dropped its leaves for winter,",
+   "show": "bụi việt quất trụi lá, cành đỏ nâu, sương giá",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 85mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C02",
+   "lens": "85 f/4",
+   "move": "slide",
+   "files": [
+    "105-09.mp4"
+   ]
+  },
+  {
+   "id": "105-10",
+   "t": "V",
+   "a": "Blueberries are picky eaters.",
+   "show": "chùm quả việt quất chín xanh-lam trên cành, sương sớm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a cluster of ripe dusty-blue blueberries with dew on a branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, soft morning light. 100mm macro lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C01",
+   "lens": "100M f/5.6",
+   "move": "push",
+   "files": [
+    "105-10.mp4"
+   ]
+  },
+  {
+   "id": "105-11",
+   "t": "G",
+   "a": "Now, the number shifts a little from state to state.",
+   "show": "bảng: pH khác nhau theo nguồn",
+   "card": {
+    "kind": "table",
+    "title": "pH TARGET BY SOURCE",
+    "rows": [
+     [
+      "4.5–5.5",
+      "OSU · UMD"
+     ],
+     [
+      "4.5–5.0",
+      "PENN STATE · UNH"
+     ]
+    ]
+   },
+   "claim": "C01 C12",
+   "hold": 10,
+   "num_ok": true
+  },
+  {
+   "id": "105-12",
+   "t": "V",
+   "a": "Your lab report will tell you which end to aim for.",
+   "show": "tay xúc đất vào túi mẫu sạch không in chữ cạnh luống",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips using a small garden trowel to scoop a sample of dark soil into a plain clear zip bag held open, beside a blueberry bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C14",
+   "lens": "50 f/4",
+   "move": "lock",
+   "foley": [
+    "soil"
+   ],
+   "files": [
+    "105-12.mp4",
+    "105-12-2.mp4"
+   ]
+  },
+  {
+   "id": "105-13",
+   "t": "V",
+   "a": "Here's what to do this month.",
+   "show": "tay đặt túi đất mẫu lên bàn gỗ ở nhà kho cạnh dụng cụ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips setting a small sealed plain sample bag of soil on an old wooden potting bench beside a trowel, in a garden shed, window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C14",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-13.mp4",
+    "105-13-2.mp4"
+   ]
+  },
+  {
+   "id": "105-14",
+   "t": "G",
+   "a": "It pays to test a full year before planting,",
+   "show": "thẻ: xét nghiệm đất trước khi trồng cả năm",
+   "card": {
+    "kind": "notice",
+    "title": "TEST FIRST",
+    "big": "A FULL YEAR",
+    "small": "before planting"
+   },
+   "claim": "C14",
+   "hold": 6,
+   "num_ok": true
+  },
+  {
+   "id": "105-15",
+   "t": "V",
+   "a": "Now for the part I promised.",
+   "show": "xẻng đất compost sẫm trên mặt luống",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a shovel of dark compost resting on top of garden soil in a bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C03",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-15.mp4"
+   ]
+  },
+  {
+   "id": "105-16",
+   "t": "V",
+   "a": "Dig them in, and you can push the pH past where a blueberry wants it.",
+   "show": "tay xới compost vào đất luống bằng bay",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips working dark compost into the soil of a garden bed with a hand trowel, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C04",
+   "lens": "50 f/4",
+   "move": "lock",
+   "foley": [
+    "soil"
+   ],
+   "files": [
+    "105-16.mp4"
+   ]
+  },
+  {
+   "id": "105-17",
+   "t": "V",
+   "a": "Used coffee grounds?",
+   "show": "bã cà phê ướt trong phễu giấy trên bàn bếp gỗ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a paper coffee filter of damp used coffee grounds over a ceramic bowl on a butcher-block kitchen counter, soft pale kitchen window daylight. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "claim": "C06 C09",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "files": [
+    "105-17.mp4"
+   ]
+  },
+  {
+   "id": "105-18",
+   "t": "G",
+   "a": "Any change they make to the soil is temporary.",
+   "show": "thẻ: bã cà phê ≈ pH 6,5–6,8, đổi tạm thời",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "COFFEE GROUNDS",
+      "pH 6.5–6.8"
+     ],
+     [
+      "EFFECT",
+      "TEMPORARY"
+     ]
+    ]
+   },
+   "claim": "C06 C07 C09",
+   "hold": 6,
+   "num_ok": true
+  },
+  {
+   "id": "105-19",
+   "t": "V",
+   "a": "Saving your coffee grounds for the bush?",
+   "show": "tay rắc bã cà phê quanh gốc bụi việt quất",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips sprinkling used coffee grounds on the mulch around the base of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C05",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-19.mp4",
+    "105-19-2.mp4"
+   ]
+  },
+  {
+   "id": "105-20",
+   "t": "V",
+   "a": "Sulfur is the one that does the job, but it's slow.",
+   "show": "bao giấy kraft trơn không in chữ trên bàn nhà kho",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a small plain kraft paper sack with no printing, folded closed, on an old wooden shed workbench beside a trowel and gloves, window light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "shed",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C11",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-20.mp4"
+   ]
+  },
+  {
+   "id": "105-21",
+   "t": "V",
+   "a": "It has to be worked into the soil before planting,",
+   "show": "tay trộn đều bột khoáng vàng nhạt vào đất luống trống",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips mixing pale powder into the soil of an empty garden bed with a hand cultivator before any planting, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C11 C13",
+   "lens": "50 f/4",
+   "move": "lock",
+   "foley": [
+    "soil"
+   ],
+   "files": [
+    "105-21.mp4"
+   ]
+  },
+  {
+   "id": "105-22",
+   "t": "V",
+   "a": "Sprinkled on top after the plants are in,",
+   "show": "cận cảnh lớp bột nhạt nằm trên mặt đất, không ngấm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of a thin layer of pale powder sitting on top of dark mulched soil beside a blueberry plant, not mixed in. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "soil",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C10",
+   "lens": "100M f/8",
+   "move": "lock",
+   "files": [
+    "105-22.mp4"
+   ]
+  },
+  {
+   "id": "105-23",
+   "t": "V",
+   "a": "If your bush is already planted,",
+   "show": "bụi việt quất trưởng thành trong luống phủ vỏ cây",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, mulched with dark bark, warm natural summer light. 50mm lens, f/4, locked camera, leaves moving slightly in a light breeze. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C16",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-23.mp4",
+    "105-23-2.mp4"
+   ]
+  },
+  {
+   "id": "105-24",
+   "t": "G",
+   "a": "So sulfur's a plan, not a Saturday job.",
+   "show": "thẻ dòng thời gian: test → trộn → chờ → trồng",
+   "card": {
+    "kind": "timeline",
+    "title": "SULFUR PLAN",
+    "items": [
+     "TEST|FIRST",
+     "WORK IN|INTO SOIL",
+     "WAIT|A YEAR OR MORE",
+     "THEN|PLANT"
+    ],
+    "at": [
+     0,
+     0.1,
+     0.3,
+     0.52,
+     0.74
+    ]
+   },
+   "claim": "C11 C13",
+   "hold": 8
+  },
+  {
+   "id": "105-25",
+   "t": "V",
+   "a": "One safety note while we're on sulfur.",
+   "show": "kệ cao nhà kho, bao giấy đóng kín, tủ có chốt; không thấy thú cưng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a high shelf in a garden shed with a closed plain paper sack beside a latched wooden cabinet, tidy tools below, soft window light, no animals anywhere. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "shed",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C53",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "files": [
+    "105-25.mp4",
+    "105-25-2.mp4"
+   ]
+  },
+  {
+   "id": "105-26",
+   "t": "G",
+   "a": "Little kids can get into it too,",
+   "show": "thẻ: lưu huỳnh — xa thú cưng, trẻ nhỏ; Poison Control 1-800-222-1222",
+   "card": {
+    "kind": "notice",
+    "title": "SULFUR: PETS + KIDS",
+    "big": "1-800-222-1222",
+    "small": "POISON CONTROL · follow the label"
+   },
+   "claim": "C53 C54 C55",
+   "hold": 12,
+   "num_ok": true
+  },
+  {
+   "id": "105-27",
+   "t": "V",
+   "a": "There's a bit of history that fits.",
+   "show": "vùng đất cát Pine Barrens, thông và bụi việt quất dại thấp, sương",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a sandy acidic pine barrens landscape in morning mist, scattered pitch pines and low wild blueberry shrubs among sandy soil, wide natural light. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "history",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C56",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "files": [
+    "105-27.mp4"
+   ]
+  },
+  {
+   "id": "105-28",
+   "t": "V",
+   "a": "More than a century ago,",
+   "show": "hàng bụi việt quất dại thấp trên đất cát",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. rows of low wild blueberry shrubs on pale sandy acidic soil in soft morning light, no people. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "history",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C56",
+   "lens": "50 f/4",
+   "move": "slide",
+   "files": [
+    "105-28.mp4"
+   ]
+  },
+  {
+   "id": "105-29",
+   "t": "V",
+   "a": "According to one history,",
+   "show": "đất sẫm giàu phân và vệt bột vôi trắng rắc trên mặt",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. rich dark soil heavily mixed with manure and a white chalky lime dusting on the surface, a single wild blueberry seedling struggling in it. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "history",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C57",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "files": [
+    "105-29.mp4"
+   ]
+  },
+  {
+   "id": "105-30",
+   "t": "V",
+   "a": "The bush wasn't the problem.",
+   "show": "một bụi việt quất dại khoẻ trên đất cát chua",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a single healthy wild blueberry bush thriving in pale sandy acidic soil, soft morning light. 85mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "history",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C57",
+   "lens": "85 f/4",
+   "move": "push",
+   "files": [
+    "105-30.mp4"
+   ]
+  },
+  {
+   "id": "105-31",
+   "t": "G",
+   "a": "So that's mistake one.",
+   "show": "thẻ: sai lầm #1 = pH đất",
+   "card": {
+    "kind": "notice",
+    "title": "MISTAKE #1",
+    "big": "SOIL pH",
+    "small": "test first · sulfur takes time"
+   },
+   "claim": "C01 C13",
+   "hold": 6
+  },
+  {
+   "id": "105-32",
+   "t": "V",
+   "a": "But a healthy bush can still give you small berries,",
+   "show": "bụi khoẻ, lá xanh bóng nhưng ít quả nhỏ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip with glossy healthy leaves but only a few small berries on it, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-32.mp4",
+    "105-32-2.mp4"
+   ]
+  },
+  {
+   "id": "105-33",
+   "t": "V",
+   "a": "Quick question before we go on.",
+   "show": "luống việt quất sân sau, ánh sáng dịu",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a backyard garden bed with a single blueberry bush, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, soft overcast light. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "-",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "files": [
+    "105-33.mp4"
+   ]
+  },
+  {
+   "id": "105-34",
+   "t": "V",
+   "a": "Here's why I ask.",
+   "show": "bụi việt quất nở rộ hoa trắng hình chuông tháng 5",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a blueberry bush covered in white urn-shaped blossoms in May, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, soft spring light. 85mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "-",
+   "lens": "85 f/4",
+   "move": "push",
+   "files": [
+    "105-34.mp4"
+   ]
+  },
+  {
+   "id": "105-35",
+   "t": "V",
+   "a": "By July, you're counting a handful of small berries.",
+   "show": "cành tháng 7 chỉ có vài quả nhỏ xanh-lam",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. close view of a July branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip with only a handful of small green-blue berries, warm natural summer light. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "-",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "files": [
+    "105-35.mp4",
+    "105-35-2.mp4"
+   ]
+  },
+  {
+   "id": "105-36",
+   "t": "V",
+   "a": "Most highbush types can make fruit on their own.",
+   "show": "ong đậu trên hoa việt quất trắng, cận cảnh",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a honeybee on a white urn-shaped blueberry blossom, macro, pollen visible, soft spring light, shallow depth of field. 100mm macro lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C19",
+   "lens": "100M f/4",
+   "move": "lock",
+   "files": [
+    "105-36.mp4",
+    "105-36-2.mp4"
+   ]
+  },
+  {
+   "id": "105-37",
+   "t": "V",
+   "a": "That's the missing piece.",
+   "show": "hai bụi việt quất khác giống cạnh nhau, quả xanh-lam to trĩu cành",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. two different highbush blueberry bushes planted close together, branches heavy with large plump ripe blue berries, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm golden-hour light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C17 C18",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-37.mp4",
+    "105-37-2.mp4"
+   ]
+  },
+  {
+   "id": "105-38",
+   "t": "V",
+   "a": "And berry size has always been the prize.",
+   "show": "tay nâng rổ gỗ nhỏ đựng quả việt quất to mọng",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding a small wooden basket of large plump blueberries, a plain wooden table, soft window light. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C58",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "files": [
+    "105-38.mp4"
+   ]
+  },
+  {
+   "id": "105-39",
+   "t": "V",
+   "a": "A little over a hundred years ago,",
+   "show": "thùng gỗ cổ điển đựng quả việt quất lớn, một đồng xu cent cạnh quả",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a rustic wooden crate of very large blueberries on a farmhouse table with one US one-cent coin beside a berry for scale, soft window light. 85mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "history",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C58",
+   "lens": "85 f/5.6",
+   "move": "push",
+   "files": [
+    "105-39.mp4",
+    "105-39-2.mp4"
+   ]
+  },
+  {
+   "id": "105-40",
+   "t": "V",
+   "a": "She wanted big berries.",
+   "show": "cận cảnh quả việt quất to trong bát sứ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of large plump blueberries in a white ceramic bowl, soft window light. 100mm macro lens, f/5.6, slow slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C58",
+   "lens": "100M f/5.6",
+   "move": "slide",
+   "files": [
+    "105-40.mp4"
+   ]
+  },
+  {
+   "id": "105-41",
+   "t": "V",
+   "a": "It starts with a second plant sitting close to the first,",
+   "show": "hai cây việt quất non trồng cạnh nhau, ong bay giữa",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. two young blueberry plants planted close together in a mulched bed, a bee drifting between them, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C20",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-41.mp4"
+   ]
+  },
+  {
+   "id": "105-42",
+   "t": "G",
+   "a": "Picture two yards side by side.",
+   "show": "thẻ so sánh: một bụi · hai giống khác nhau",
+   "card": {
+    "kind": "vs",
+    "left": "ONE BUSH",
+    "right": "TWO DIFFERENT KINDS",
+    "mid": "VS"
+   },
+   "claim": "C17 C18 C21 C22",
+   "hold": 10
+  },
+  {
+   "id": "105-43",
+   "t": "V",
+   "a": "That pair makes the bigger berries,",
+   "show": "cận cảnh chùm quả to chín sớm màu xanh-lam sẫm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a macro of a large ripe dusty-blue berry cluster on a branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, golden light. 100mm macro lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C17 C18 C21 C22",
+   "lens": "100M f/5.6",
+   "move": "push",
+   "files": [
+    "105-43.mp4"
+   ]
+  },
+  {
+   "id": "105-44",
+   "t": "V",
+   "a": "Don't keep all your eggs in one basket, folks.",
+   "show": "tay kéo thước dây giữa hai cây non cách nhau vài feet",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips pulling a measuring tape between two young blueberry plants in a bed, about three to four feet apart, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C20",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-44.mp4",
+    "105-44-2.mp4"
+   ]
+  },
+  {
+   "id": "105-45",
+   "t": "G",
+   "a": "December's for choosing your pair.",
+   "show": "dòng thời gian: tháng 12 chọn cặp · đất cần lưu huỳnh thì chờ",
+   "card": {
+    "kind": "timeline",
+    "title": "YOUR PAIR",
+    "items": [
+     "DECEMBER|PICK A PAIR",
+     "NEEDS SULFUR|WAIT A YEAR+",
+     "IN RANGE|PLANT"
+    ],
+    "at": [
+     0,
+     0.15,
+     0.4,
+     0.7
+    ]
+   },
+   "claim": "",
+   "hold": 12
+  },
+  {
+   "id": "105-46",
+   "t": "G",
+   "a": "And there's a catch worth knowing.",
+   "show": "thẻ: miền Nam — rabbiteye chỉ thụ phấn với rabbiteye",
+   "card": {
+    "kind": "notice",
+    "title": "IN THE SOUTH",
+    "big": "RABBITEYE + RABBITEYE",
+    "small": "a pair must match"
+   },
+   "claim": "C23",
+   "hold": 8
+  },
+  {
+   "id": "105-47",
+   "t": "V",
+   "a": "So pick two kinds that can pollinate each other.",
+   "show": "tay cầm hai chậu cây việt quất non cạnh nhau trên ghế gỗ, thẻ cây để trắng",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding two small potted blueberry plants side by side on a wooden bench at a garden nursery, blank plain plant tags, no text. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C23",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-47.mp4"
+   ]
+  },
+  {
+   "id": "105-48",
+   "t": "V",
+   "a": "Two bushes and healthy soil.",
+   "show": "hai bụi khoẻ cạnh nhau trong luống phủ vỏ cây",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. two healthy highbush blueberry bushes side by side in a mulched bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "pair",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C17",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-48.mp4"
+   ]
+  },
+  {
+   "id": "105-49",
+   "t": "V",
+   "a": "Now look at the oldest wood on your bush,",
+   "show": "cận cảnh cành già xám dày bong vỏ ở gốc bụi",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. close-up of a thick gray cane with peeling bark at the base of a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 100mm macro lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C31",
+   "lens": "100M f/5.6",
+   "move": "push",
+   "files": [
+    "105-49.mp4",
+    "105-49-2.mp4"
+   ]
+  },
+  {
+   "id": "105-50",
+   "t": "V",
+   "a": "Here's the thing about pruning.",
+   "show": "bụi việt quất rậm xám trụi lá mùa đông, cành dày chen chúc",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a dense overgrown a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark with many thick gray canes crowded together, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C31",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-50.mp4",
+    "105-50-2.mp4"
+   ]
+  },
+  {
+   "id": "105-51",
+   "t": "V",
+   "a": "Let's start with the old wood.",
+   "show": "tay gạt cành tìm phần thấp gần mặt đất",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips gently parting the twigs low on a dormant blueberry bush to show the thick canes near the ground, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C31",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-51.mp4"
+   ]
+  },
+  {
+   "id": "105-52",
+   "t": "V",
+   "a": "Gray, thick, bark peeling off in strips.",
+   "show": "cận cảnh vỏ xám bong từng dải trên cành già (giữ ≥3 s)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. extreme close-up of gray thick blueberry cane bark peeling off in strips, shallow depth of field, cold daylight. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C31",
+   "lens": "100M f/8",
+   "move": "lock",
+   "files": [
+    "105-52.mp4"
+   ]
+  },
+  {
+   "id": "105-53",
+   "t": "V",
+   "a": "That's old wood, and an old cane gives small fruit",
+   "show": "một cành già xám cạnh cành non đỏ nâu, đặt song song",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. on a weathered wooden workbench, one thick gray peeling blueberry cane lying beside one slender reddish-brown young twig, cold window light. 85mm lens, f/5.6, slow slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C25",
+   "lens": "85 f/5.6",
+   "move": "slide",
+   "files": [
+    "105-53.mp4"
+   ]
+  },
+  {
+   "id": "105-54",
+   "t": "G",
+   "a": "Cut any cane that's older than six years,",
+   "show": "thẻ: cắt cành già hơn 6 năm; vài nơi bắt đầu từ 5",
+   "card": {
+    "kind": "vs",
+    "left": "OLDER THAN 6 YEARS",
+    "right": "SOME START AT 5",
+    "mid": "CUT"
+   },
+   "claim": "C28 C31",
+   "hold": 8,
+   "num_ok": true
+  },
+  {
+   "id": "105-55",
+   "t": "V",
+   "a": "Cut them right down at the ground,",
+   "show": "tay cắt một cành xám sát gốc bằng kéo cắt cành lớn",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips wearing no gloves, using long-handled loppers to cut a thick gray cane flush at the ground of a dormant blueberry bush, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, locked camera, slow motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C31",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-55.mp4"
+   ]
+  },
+  {
+   "id": "105-56",
+   "t": "G",
+   "a": "Here's a safe limit.",
+   "show": "thẻ: tối đa khoảng 1/5 số cành mỗi năm",
+   "card": {
+    "kind": "notice",
+    "title": "PER YEAR",
+    "big": "ABOUT 1/5",
+    "small": "of the canes, no more"
+   },
+   "claim": "C33",
+   "hold": 5.5,
+   "num_ok": true
+  },
+  {
+   "id": "105-57",
+   "t": "V",
+   "a": "A bush that's been left alone for years",
+   "show": "bụi bỏ bê lâu năm rậm rạp trong sân mùa đông",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a long-neglected tangled a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C37",
+   "lens": "35 f/5.6",
+   "move": "push",
+   "files": [
+    "105-57.mp4",
+    "105-57-2.mp4"
+   ]
+  },
+  {
+   "id": "105-58",
+   "t": "V",
+   "a": "Now, when.",
+   "show": "bụi ngủ đông phủ sương giá lúc rạng đông",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, frost on every twig at dawn, soft cold light. 85mm lens, f/4, locked camera, a faint breath of mist. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C36",
+   "lens": "85 f/4",
+   "move": "lock",
+   "files": [
+    "105-58.mp4",
+    "105-58-2.mp4"
+   ]
+  },
+  {
+   "id": "105-59",
+   "t": "G",
+   "a": "Depending on where you live,",
+   "show": "dòng thời gian: tháng 12 lên kế hoạch · tháng 1–3 tỉa · xuân lá và hoa",
+   "card": {
+    "kind": "timeline",
+    "title": "PRUNING CALENDAR",
+    "items": [
+     "DECEMBER|PLAN",
+     "JANUARY–MARCH|PRUNE",
+     "SPRING|NEW GROWTH"
+    ],
+    "at": [
+     0,
+     0.15,
+     0.4,
+     0.7
+    ]
+   },
+   "claim": "",
+   "hold": 6.5
+  },
+  {
+   "id": "105-60",
+   "t": "V",
+   "a": "December's for planning.",
+   "show": "tay mài lưỡi kéo cắt cành trên đá mài ở bàn nhà kho",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips sharpening the blade of hand pruners on a whetstone at a wooden shed workbench, window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "shed",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-60.mp4",
+    "105-60-2.mp4"
+   ]
+  },
+  {
+   "id": "105-61",
+   "t": "V",
+   "a": "Think of it like cleaning out a closet.",
+   "show": "bụi đã tỉa gọn, thoáng giữa, cành xám dày đã bỏ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a freshly pruned a bare dormant highbush blueberry bush (Vaccinium corymbosum) in winter with no leaves, slender reddish-brown young twigs and thicker gray canes with peeling bark with an open center and the thick gray canes removed, clean cuts, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, pale cold winter daylight, light frost on the mulch, a wooden fence softly blurred behind. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C34",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-61.mp4",
+    "105-61-2.mp4"
+   ]
+  },
+  {
+   "id": "105-62",
+   "t": "V",
+   "a": "Pruning also keeps the crop load in check,",
+   "show": "chùm quả to mọng, đều trên cành",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a macro of a large plump cluster of ripe blueberries on a branch of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip, golden light. 100mm macro lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C30",
+   "lens": "100M f/5.6",
+   "move": "lock",
+   "files": [
+    "105-62.mp4"
+   ]
+  },
+  {
+   "id": "105-63",
+   "t": "V",
+   "a": "Picture yourself out there on a mild March morning,",
+   "show": "tay cầm kéo cắt cành cán dài làm việc quanh bụi buổi sáng nhẹ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding long-handled loppers while working around a dormant blueberry bush on a mild late-winter morning, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C26 C27",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-63.mp4",
+    "105-63-2.mp4"
+   ]
+  },
+  {
+   "id": "105-64",
+   "t": "V",
+   "a": "That's the whole job.",
+   "show": "cốc men hơi nước trên cọc hàng rào gỗ trước bụi đã tỉa",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a steaming enamel mug resting on a wooden fence post in front of a neatly pruned blueberry bush, early morning soft light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "prune",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-64.mp4"
+   ]
+  },
+  {
+   "id": "105-65",
+   "t": "V",
+   "a": "Got a young bush, under three years old?",
+   "show": "cây việt quất non cao ~1 foot, cành mảnh trong lớp phủ vỏ cây",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a small young blueberry plant about a foot tall with thin spindly twigs in a mulched bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C32",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-65.mp4",
+    "105-65-2.mp4"
+   ]
+  },
+  {
+   "id": "105-66",
+   "t": "V",
+   "a": "And here's the hard one.",
+   "show": "tay bấm bỏ nụ hoa nhỏ trên cây non, cận cảnh",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. extreme close-up of an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips pinching off a small flower bud from a young blueberry plant, macro. 100mm macro lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C35 C38",
+   "lens": "100M f/5.6",
+   "move": "lock",
+   "files": [
+    "105-66.mp4"
+   ]
+  },
+  {
+   "id": "105-67",
+   "t": "V",
+   "a": "But the bush puts that energy into roots and new growth instead,",
+   "show": "cây non nảy chồi mới đỏ-xanh khoẻ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a young blueberry plant pushing fresh new shoots in spring, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, soft morning light. 85mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C35",
+   "lens": "85 f/4",
+   "move": "push",
+   "files": [
+    "105-67.mp4"
+   ]
+  },
+  {
+   "id": "105-68",
+   "t": "V",
+   "a": "That's three.",
+   "show": "luống phủ vỏ cây buổi chiều tháng 7, nắng gắt, bóng ngắn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, a mulched bed with a blueberry bush on a hot July afternoon, harsh high sun, short shadows, slight heat shimmer. 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "roots",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C47",
+   "lens": "50 f/5.6",
+   "move": "lock",
+   "files": [
+    "105-68.mp4",
+    "105-68-2.mp4"
+   ]
+  },
+  {
+   "id": "105-69",
+   "t": "V",
+   "a": "Blueberry roots are shallow and thin as hair.",
+   "show": "tay nâng bầu rễ việt quất: rễ mảnh như tóc, nông",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips holding a blueberry root ball lifted from a pot, showing fine shallow hair-thin roots in dark soil, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "roots",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C47",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "foley": [
+    "soil"
+   ],
+   "files": [
+    "105-69.mp4",
+    "105-69-2.mp4"
+   ]
+  },
+  {
+   "id": "105-70",
+   "t": "V",
+   "a": "Picture a hot July afternoon, three o'clock,",
+   "show": "lá việt quất rũ dưới nắng gắt buổi chiều",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. the drooping leaves of a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in harsh afternoon sun, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 85mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "roots",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C47 C48",
+   "lens": "85 f/4",
+   "move": "lock",
+   "files": [
+    "105-70.mp4",
+    "105-70-2.mp4"
+   ]
+  },
+  {
+   "id": "105-71",
+   "t": "V",
+   "a": "So keep the soil moist.",
+   "show": "tay tưới chậm quanh gốc bằng bình tưới mạ kẽm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips slowly watering the soil at the base of a blueberry bush with a galvanized watering can, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "roots",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C45 C46",
+   "lens": "50 f/4",
+   "move": "lock",
+   "foley": [
+    "pour"
+   ],
+   "files": [
+    "105-71.mp4",
+    "105-71-2.mp4"
+   ]
+  },
+  {
+   "id": "105-72",
+   "t": "G",
+   "a": "In a dry spell, don't let it go more than seven to ten days",
+   "show": "thẻ: ~1 inch nước/tuần; khô hạn tưới sâu mỗi 7–10 ngày",
+   "card": {
+    "kind": "notice",
+    "title": "WATER",
+    "big": "ABOUT 1 INCH / WEEK",
+    "small": "dry spell: a good soak every 7–10 days"
+   },
+   "claim": "C45 C46 C60",
+   "hold": 5.5,
+   "num_ok": true
+  },
+  {
+   "id": "105-73",
+   "t": "V",
+   "a": "Then tuck the ground in with mulch, like a blanket.",
+   "show": "tay rải vỏ cây phủ gốc bụi, lớp dày đều",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips spreading dark bark mulch in an even layer around the base of a blueberry bush, about three to four inches deep, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "roots",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C50",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-73.mp4",
+    "105-73-2.mp4"
+   ]
+  },
+  {
+   "id": "105-74",
+   "t": "V",
+   "a": "Now, what I promised.",
+   "show": "bao phân trơn không in chữ trên bàn nhà kho",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a plain unprinted white fertilizer sack on an old wooden shed bench, window light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "shed",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C39",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-74.mp4"
+   ]
+  },
+  {
+   "id": "105-75",
+   "t": "G",
+   "a": "Blueberries use the ammonium form of nitrogen.",
+   "show": "thẻ so sánh: ammonium ✅ · nitrate ❌ (cây không dùng được)",
+   "card": {
+    "kind": "vs",
+    "left": "AMMONIUM",
+    "right": "NITRATE",
+    "mid": "CAN'T USE"
+   },
+   "claim": "C39 C40",
+   "hold": 10
+  },
+  {
+   "id": "105-76",
+   "t": "V",
+   "a": "And many all-purpose garden fertilizers are mostly nitrate.",
+   "show": "tay đổ hạt phân trắng ra lòng bàn tay từ bao trơn",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips tipping a few small white fertilizer granules from a plain unprinted sack into an open palm, a shed bench behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "shed",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C41",
+   "lens": "85 f/5.6",
+   "move": "lock",
+   "files": [
+    "105-76.mp4",
+    "105-76-2.mp4"
+   ]
+  },
+  {
+   "id": "105-77",
+   "t": "V",
+   "a": "Check the label, skip the high-nitrate ones,",
+   "show": "tay cầm bao phân, mặt nhãn quay đi, để dưới tay vịn xa tầm với",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older man's weathered hands with a brown canvas chore-coat cuff, thick knuckles, a little soil on the fingertips lifting a plain unprinted fertilizer sack from a shed floor onto a high wooden shelf, label side facing away, no animals in the shot. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "shed",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "claim": "C39 C42",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-77.mp4",
+    "105-77-2.mp4"
+   ]
+  },
+  {
+   "id": "105-78",
+   "t": "V",
+   "a": "And go easy, especially on young plants.",
+   "show": "cây việt quất non trong luống phủ vỏ cây",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a young blueberry plant in a mulched bed, in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm natural summer light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "roots",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "C44",
+   "lens": "50 f/4",
+   "move": "lock",
+   "files": [
+    "105-78.mp4"
+   ]
+  },
+  {
+   "id": "105-79",
+   "t": "G",
+   "a": "Scatter it in a ring twelve to eighteen inches",
+   "show": "thẻ: vòng phân cách gốc 12–18 inch, không sát thân",
+   "card": {
+    "kind": "notice",
+    "title": "FERTILIZER RING",
+    "big": "12–18 IN OUT",
+    "small": "not against the stem"
+   },
+   "claim": "C43",
+   "hold": 6,
+   "num_ok": true
+  },
+  {
+   "id": "105-80",
+   "t": "V",
+   "a": "Follow the rate on the bag,",
+   "show": "hạt phân rắc nhẹ trên lớp phủ cách gốc, cận cảnh",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a few white fertilizer granules scattered on dark bark mulch a good distance from the stem of a blueberry plant, macro. 100mm macro lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "roots",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "claim": "C44",
+   "lens": "100M f/5.6",
+   "move": "lock",
+   "files": [
+    "105-80.mp4"
+   ]
+  },
+  {
+   "id": "105-81",
+   "t": "G",
+   "a": "Your bush will tell you which of the four it's got,",
+   "show": "bảng tự soi 4 lỗi",
+   "card": {
+    "kind": "table",
+    "title": "WHAT YOUR BUSH IS TELLING YOU",
+    "rows": [
+     [
+      "YELLOW + GREEN VEINS",
+      "SOIL pH"
+     ],
+     [
+      "BLOOMS, SMALL BERRIES",
+      "ONE BUSH"
+     ],
+     [
+      "GRAY OLD CANES",
+      "PRUNE"
+     ],
+     [
+      "WILTING IN JULY",
+      "ROOTS + FOOD"
+     ]
+    ]
+   },
+   "claim": "C02 C17 C25 C47",
+   "hold": 11.5
+  },
+  {
+   "id": "105-82",
+   "t": "V",
+   "a": "You're the kind of gardener who looks before you pour.",
+   "show": "bụi việt quất phủ vỏ cây trong ánh vàng hoàng hôn, yên bình",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a highbush blueberry bush (Vaccinium corymbosum) with smooth-edged oval matte-green leaves about two inches long, slender reddish-brown twigs, and clusters of round dusty-blue berries, each with a small star-shaped crown at the tip in a backyard garden bed edged with cedar boards and mulched with dark bark, a wooden fence and a few suburban garden trees softly blurred behind, warm golden-hour evening light, peaceful, one slow push-in. 50mm lens, f/4. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no logo.",
+   "topic": "berries",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "claim": "-",
+   "lens": "50 f/4",
+   "move": "push",
+   "files": [
+    "105-82.mp4"
+   ]
+  },
+  {
+   "id": "105-83",
+   "t": "G",
+   "a": "Test the soil.",
+   "show": "thẻ: test · trồng đối tác · tỉa cành già",
+   "card": {
+    "kind": "timeline",
+    "title": "THE THREE",
+    "items": [
+     "TEST|THE SOIL",
+     "PLANT|A PARTNER",
+     "PRUNE|THE OLD"
+    ],
+    "at": [
+     0,
+     0.15,
+     0.35,
+     0.55
+    ]
+   },
+   "claim": "",
+   "hold": 6
+  }
+ ]
+}
