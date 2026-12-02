@@ -19,7 +19,7 @@
 | 6 | Retro | yt_analytics.py retro | retro.md | ⬜ (7–14 ngày sau publish) |
 
 **Tiến độ:** 8/8 bước (ES tắt từ 26/11 — L28)
-**Bước kế tiếp:** user xem + duyệt `build/final-music.mp4` (651,6 s · −13,7 LUFS · nhạc 0–60 s) → đăng (Test & Compare thumbnail A vs B, title giữ nguyên; chapters theo giọng thật đã có trong seo-en.md). Chưa commit.
+**Bước kế tiếp:** user xem + duyệt `build/final-music.mp4` (bản dựng 4, 02/12: 24 fps · hình = tiếng 651,4/651,6 s · −13,7 LUFS · QC giật PASS 16/16) → đăng Test & Compare thumbnail A vs B. Đã sửa lỗi giật (fps 24→30, nhảy cóc 0,3 s, Ken Burns) + lỗi hình đứng từ 9:30 (part rỗng) + 2 thẻ vs gây hiểu sai.
 **⚠️ Cảnh báo:** (không có)
 
 ## 🚦 TOPIC GATE — 02/12/2026

@@ -207,7 +207,7 @@ ai("That's old wood, and an old cane gives small fruit", "một cành già xám 
    f"on a weathered wooden workbench, one thick gray peeling blueberry cane lying beside one slender reddish-brown young twig, cold window light. 85mm lens, f/5.6, slow slide.",
    claim="C25", lens="85 f/5.6", move="slide", set=SH, topic="prune")
 card("Cut any cane that's older than six years,", "thẻ: cắt cành già hơn 6 năm; vài nơi bắt đầu từ 5",
-     {"kind": "vs", "left": "OLDER THAN 6 YEARS", "right": "SOME START AT 5", "mid": "CUT"}, claim="C28 C31", hold=8, num_ok=True)
+     {"kind": "two", "items": [["CUT OLDER THAN", "6 YEARS"], ["SOME START AT", "5 YEARS"]]}, claim="C28 C31", hold=8, num_ok=True)
 ai("Cut them right down at the ground,", "tay cắt một cành xám sát gốc bằng kéo cắt cành lớn",
    f"{HAND} wearing no gloves, using long-handled loppers to cut a thick gray cane flush at the ground of a dormant blueberry bush, {WINTER}. 50mm lens, f/4, locked camera, slow motion.",
    hands=True, claim="C31", lens="50 f/4", move="lock", topic="prune")
@@ -267,8 +267,8 @@ ai("Then tuck the ground in with mulch, like a blanket.", "tay rải vỏ cây p
 ai("Now, what I promised.", "bao phân trơn không in chữ trên bàn nhà kho",
    "a plain unprinted white fertilizer sack on an old wooden shed bench, window light. 50mm lens, f/4, slow push-in.",
    claim="C39", lens="50 f/4", move="push", set=SH, topic="shed")
-card("Blueberries use the ammonium form of nitrogen.", "thẻ so sánh: ammonium ✅ · nitrate ❌ (cây không dùng được)",
-     {"kind": "vs", "left": "AMMONIUM", "right": "NITRATE", "mid": "CAN'T USE"}, claim="C39 C40", hold=10)
+card("Blueberries use the ammonium form of nitrogen.", "thẻ so sánh: nitrate ❌ (cây không dùng được) · ammonium ✅",
+     {"kind": "vs", "left": "NITRATE", "right": "AMMONIUM", "mid": "VS"}, claim="C39 C40", hold=10)
 ai("And many all-purpose garden fertilizers are mostly nitrate.", "tay đổ hạt phân trắng ra lòng bàn tay từ bao trơn",
    f"{HAND} tipping a few small white fertilizer granules from a plain unprinted sack into an open palm, a shed bench behind. 85mm lens, f/5.6, locked camera.",
    hands=True, claim="C41", lens="85 f/5.6", move="lock", set=SH, topic="shed")

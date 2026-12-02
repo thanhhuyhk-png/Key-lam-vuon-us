@@ -379,7 +379,11 @@ Dựng bằng **`tools/garden_cut.py`** (ffmpeg, không cần CapCut; builder Ca
 2. `garden_cut.py plan <map> --ai-dir <thư mục clip AI>` — có `voice/voice.words.json` thì dùng **mốc thật từng từ**; chia shot theo hợp đồng nhịp; ghi `footage/shotlist.csv` + `scenes-timed.json` (kèm look, amb, foley).
 3. `garden_cut.py render <map> --from 0 --to 60` — xem trước 1 phút; bỏ `--from/--to` để ra `build/final.mp4`. Tự làm: thẻ dữ liệu (`garden_cards.py`), **look màu** (`garden_look.py`), chữ Impact + woosh, **tiếng nền + foley**, giọng chuẩn −14 LUFS.
 4. Nhạc nền 0–60 s: chọn bản trong `_LIBRARY/music/` (tạo bằng `garden_bgm.py` nếu thiếu) → `tools/garden_music.py mix build/final.mp4 <bản nhạc>`.
-5. Người duyệt: xem 1 lượt TV + 1 lượt điện thoại; sửa bằng cách **đổi `video-map.json` rồi plan/render lại**, không sửa tay.
+5. **QC chuyển động (BẮT BUỘC, thêm 02/12/2026 — lỗi giật ở video 105):** `python -X utf8 tools/garden_qc_motion.py build/final-music.mp4 --shotlist footage/shotlist.csv --clips <thư mục clip AI>` → phải **PASS** (khung trùng ≤ 3 %, fps bản dựng = fps clip gốc). Trượt = không đưa người duyệt.
+   - **Luật fps:** clip Muse/Veo là **24 fps** → `garden_cut.py` xuất **24 fps** (`FPS = 24`). ⛔ Không dùng `fps=30` cho clip 24 fps: 4 khung gốc thành 5 khung bằng cách nhân đôi 1 khung → đứng hình mỗi khung thứ 4–5 (giật 6 Hz), đo được 18 % khung trùng, dx lặp «3 bước + 1 đứng».
+   - **Ken Burns mặc định TẮT** (`KENBURNS = False`): zoom 6 % + lia xen kẽ trái/phải mỗi shot làm hình lắc lư và đảo chiều ở mỗi điểm cắt; clip AI đã có chuyển động riêng. Muốn bật, làm sub-pixel (supersample) và không đảo chiều giữa các shot cùng clip.
+   - Nguồn khác fps (stock Pexels 25/30/60 fps) → chuyển về 24 bằng `fps=24` chỉ khi tỉ lệ chia hết gần đúng; nếu không, ưu tiên `framerate=fps=24` (pha trộn) cho shot đó.
+6. Người duyệt: xem 1 lượt TV + 1 lượt điện thoại; sửa bằng cách **đổi `video-map.json` rồi plan/render lại**, không sửa tay.
 
 ⚠️ Còn thiếu: tệp tiếng nền `amb_*.mp3` và foley `foley_*.mp3` trong `_LIBRARY/sfx/` (hiện chỉ có woosh, swing — render báo «THIẾU» và bỏ qua). Sticker equalizer chỉ có ở đường CapCut cũ.
 Kiểm màu: `garden_look.py measure <clip> --look <look>` (so đích mục 3.1) · `garden_look.py preview <clip> <look> <out.jpg>` (ảnh trước | sau).

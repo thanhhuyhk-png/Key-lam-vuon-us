@@ -1083,10 +1083,17 @@
    "a": "Cut any cane that's older than six years,",
    "show": "thẻ: cắt cành già hơn 6 năm; vài nơi bắt đầu từ 5",
    "card": {
-    "kind": "vs",
-    "left": "OLDER THAN 6 YEARS",
-    "right": "SOME START AT 5",
-    "mid": "CUT"
+    "kind": "two",
+    "items": [
+     [
+      "CUT OLDER THAN",
+      "6 YEARS"
+     ],
+     [
+      "SOME START AT",
+      "5 YEARS"
+     ]
+    ]
    },
    "claim": "C28 C31",
    "hold": 8,
@@ -1455,12 +1462,12 @@
    "id": "105-75",
    "t": "G",
    "a": "Blueberries use the ammonium form of nitrogen.",
-   "show": "thẻ so sánh: ammonium ✅ · nitrate ❌ (cây không dùng được)",
+   "show": "thẻ so sánh: nitrate ❌ (cây không dùng được) · ammonium ✅",
    "card": {
     "kind": "vs",
-    "left": "AMMONIUM",
-    "right": "NITRATE",
-    "mid": "CAN'T USE"
+    "left": "NITRATE",
+    "right": "AMMONIUM",
+    "mid": "VS"
    },
    "claim": "C39 C40",
    "hold": 10

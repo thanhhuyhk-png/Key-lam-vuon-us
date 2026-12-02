@@ -29,7 +29,8 @@ from garden_look import LOOKS
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-W, H, FPS = 1920, 1080, 30
+W, H, FPS = 1920, 1080, 24  # 24 = fps gốc của clip Muse/Veo. Đổi 24→30 bằng fps= nhân đôi mỗi khung thứ 5 → giật 6 Hz (sửa 02/12/2026, video 105).
+KENBURNS = False  # Ken Burns (zoom 6% + lia xen kẽ trái/phải mỗi shot) mặc định TẮT: clip AI đã có chuyển động, lia ngược chiều mỗi lần cắt làm nhịp hình lắc lư.
 FONT = "C:/Windows/Fonts/"
 YEL, WHITE = (255, 194, 26), (247, 245, 239)
 # Nhóm chủ đề: hết clip của cảnh thì mượn clip cùng nhóm để hình vẫn đúng nghĩa; nhóm "pots" và "pepper" là lớp cuối.
@@ -119,7 +120,7 @@ def cmd_plan(a):
     for r in csv.DictReader(open(p.parent / "footage" / "picks-resolved.csv", encoding="utf-8-sig")):
         res.setdefault(r["scene"], []).append(r["file"])
     ai = pathlib.Path(a.ai_dir)
-    durs, uses, last, pos = {}, {}, {}, {}
+    durs, uses, last, pos, lastend = {}, {}, {}, {}, {}
     pool = {}
     for s in m["scenes"]:
         # Nhiều clip AI mỗi cảnh: "files" (cảnh V) và "extra_ai" (bù cho cảnh S) — chỉ nhận file đã có trên đĩa.
@@ -157,14 +158,17 @@ def cmd_plan(a):
         if f not in durs:
             durs[f] = probe(f)
         lo, hi = trim.get(f, (0.0, durs[f]))
-        off = pos.get(f, lo + 0.2)
+        raw = pos.get(f)
+        # Hai shot liền nhau trên timeline cùng clip → LIỀN MẠCH (gap 0). Từng nhảy tiến 0,3 s ở mỗi lần cắt = mất ~7 khung chuyển động = giật (video 105, 96 cặp).
+        off = lo + 0.2 if raw is None else raw + (0.0 if abs(lastend.get(f, -9.0) - t) < 0.06 else 0.3)
         if off + d > hi:
             if m.get("rules", {}).get("no_repeat"):
                 # Không bao giờ bắt đầu sau đuôi clip (clip bị cắt ngắn khi QC): lùi điểm vào cho đủ độ dài shot.
                 off = max(lo, min(off, hi - d))
             else:
                 off = lo + 0.1
-        pos[f] = off + d + 0.3
+        pos[f] = off + d
+        lastend[f] = t + d
         uses[f] = uses.get(f, 0) + 1
         last[f] = t
         return round(off, 2)
@@ -241,6 +245,16 @@ def cmd_plan(a):
             kind = "V" if f.startswith(str(ai)) else "S"
             shots.append({"scene": s["id"], "start": round(t, 2), "end": round(e, 2), "type": kind, "file": f, "in": take(f, t, e - t) if f else 0, "fallback": fb})
             t = e
+    # Shot < 0,12 s (thường do thẻ đồ hoạ dài hơn cảnh vài centigiây) ở 24 fps làm tròn về 0 khung → part rỗng → concat gãy, video ngắn hơn tiếng (video 105, 02/12/2026). Gộp vào shot trước.
+    merged = []
+    for sh in shots:
+        if merged and sh["end"] - sh["start"] < 0.12:
+            merged[-1]["end"] = sh["end"]
+            continue
+        merged.append(sh)
+    if len(merged) != len(shots):
+        print(f"gộp {len(shots) - len(merged)} shot vụn < 0,12 s vào shot trước")
+    shots = merged
     with open(p.parent / "footage" / "shotlist.csv", "w", encoding="utf-8-sig", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["scene", "start", "end", "type", "file", "in", "fallback"])
         w.writeheader()
@@ -324,6 +338,9 @@ def cmd_render(a):
         st, en = max(float(s["start"]), t0), min(float(s["end"]), t1)
         # Làm tròn theo mốc tuyệt đối để sai số từng shot không cộng dồn thành lệch tiếng.
         frames = round((en - t0) * FPS) - round((st - t0) * FPS)
+        if frames < 1:
+            print(f"BỎ shot {s['scene']} {s['start']}–{s['end']}: < 1 khung ở {FPS} fps")
+            continue
         d = frames / FPS
         out = build / "parts" / f"{i:04d}.mp4"
         spans.append((round((st - t0) * FPS) / FPS, round((en - t0) * FPS) / FPS))
@@ -331,12 +348,16 @@ def cmd_render(a):
             marks = card_clip(scenes[s["scene"]]["card"], d, out)
             woosh_at += [st - t0 + x for x in marks]
         else:
-            dirx = "(iw-ow)*t/%.3f" % d if i % 2 else "(iw-ow)*(1-t/%.3f)" % d
             cr = crops.get(pathlib.Path(s["file"]).name)
             pre = f"crop=iw*{cr[2]}:ih*{cr[3]}:iw*{cr[0]}:ih*{cr[1]}," if cr else ""
             lk = LOOKS.get((scenes.get(s["scene"]) or {}).get("look") or "", "")
-            vf = (f"{pre}scale={int(W * 1.06)}:{int(H * 1.06)}:force_original_aspect_ratio=increase,crop={int(W * 1.06)}:{int(H * 1.06)},"
-                  f"tpad=stop_mode=clone:stop_duration=5,crop={W}:{H}:'{dirx}':'(ih-oh)/2',{lk + ',' if lk else ''}fps={FPS},format=yuv420p")
+            if KENBURNS:
+                dirx = "(iw-ow)*t/%.3f" % d if i % 2 else "(iw-ow)*(1-t/%.3f)" % d
+                fit = (f"scale={int(W * 1.06)}:{int(H * 1.06)}:force_original_aspect_ratio=increase,crop={int(W * 1.06)}:{int(H * 1.06)},"
+                       f"tpad=stop_mode=clone:stop_duration=5,crop={W}:{H}:'{dirx}':'(ih-oh)/2'")
+            else:
+                fit = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},tpad=stop_mode=clone:stop_duration=5"
+            vf = f"{pre}{fit},{lk + ',' if lk else ''}fps={FPS},format=yuv420p"
             run(["ffmpeg", "-y", "-v", "error", "-ss", s["in"], "-i", s["file"], "-frames:v", str(frames), "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(out)])
         parts.append(out)
     texts = []
@@ -418,6 +439,17 @@ def cmd_render(a):
     run(cmd + ["-filter_complex", ";".join(amix), "-map", "[a]", "-c:a", "aac", "-b:a", "192k", str(aud)])
     out = build / ("preview.mp4" if a.to or a.start else "final.mp4")
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(aud), "-map", "0:v", "-map", "1:a", "-c", "copy", "-movflags", "+faststart", str(out)])
+    # Cổng chặn: thời lượng LUỒNG HÌNH phải bằng luồng tiếng (format.duration lấy max nên không bắt được hình ngắn hơn).
+    def _dur(kind):
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", kind, "-show_entries", "stream=duration", "-of", "csv=p=0", str(out)], capture_output=True, text=True)
+        try:
+            return float(r.stdout.strip().split(",")[0])
+        except ValueError:
+            return 0.0
+    dv, da = _dur("v:0"), _dur("a:0")
+    if abs(dv - da) > 0.5:
+        sys.exit(f"LỖI: hình {dv:.1f}s ≠ tiếng {da:.1f}s ({out.name}) — có part rỗng/hỏng trong build/parts; hình sẽ đứng yên ở cuối. Kiểm part có dung lượng < 1 KB.")
+    print(f"hình {dv:.1f}s · tiếng {da:.1f}s ✓")
     print(f"{len(parts)} shot · {len(texts)} chữ -> {out} ({probe(out):.1f}s)")
 
 

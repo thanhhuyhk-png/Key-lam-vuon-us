@@ -1,0 +1,7 @@
+file 'D:/0002-Team A Nam/scripts/big-idea-105-growing-blueberries-mistakes/voice/chunks/00_018e0e5984.mp3'
+file 'D:/0002-Team A Nam/scripts/big-idea-105-growing-blueberries-mistakes/voice/chunks/gap_0.70.mp3'
+file 'D:/0002-Team A Nam/scripts/big-idea-105-growing-blueberries-mistakes/voice/chunks/01_6e11ea5eb2.mp3'
+file 'D:/0002-Team A Nam/scripts/big-idea-105-growing-blueberries-mistakes/voice/chunks/gap_0.70.mp3'
+file 'D:/0002-Team A Nam/scripts/big-idea-105-growing-blueberries-mistakes/voice/chunks/02_3eac8047d1.mp3'
+file 'D:/0002-Team A Nam/scripts/big-idea-105-growing-blueberries-mistakes/voice/chunks/gap_0.70.mp3'
+file 'D:/0002-Team A Nam/scripts/big-idea-105-growing-blueberries-mistakes/voice/chunks/03_c876b1e950.mp3'
