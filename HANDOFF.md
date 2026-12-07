@@ -41,3 +41,10 @@
 
 ## 5. Bảo mật
 Khoá API (ElevenLabs, key4u, vidIQ, Goha) chỉ đọc từ `.env` / `~/.claude/vidiq_keys.txt` — **không in ra, không chép vào tệp khác**. Trước công cụ tốn credit vidIQ: xem số dư và báo user dùng tài khoản nào.
+
+## 6. CẬP NHẬT 01/12/2026 — 104 đã dựng xong (thay cho mục 2)
+- **Clip:** 83/83 đã gửi Muse, 82 tải về `_LIBRARY/_inbox/104/ai/` (QC: `_LIBRARY/_inbox/104/_qc/qc-104.json`, không lộ mặt). `104-47` bị Muse từ chối (policy) → dùng `104-47-2`. `104-10` đã cắt đuôi (bản gốc `_goc/`).
+- **Bản dựng:** `scripts/big-idea-104-jade-plant-care/build/final-music.mp4` (644,9 s, −14,4 LUFS, nhạc 0–60 s). Cần `footage/picks-resolved.csv` rỗng (chỉ có tiêu đề) cho `garden_cut.py plan`; thẻ `timeline` có số hình = số mục + 1 nên `card.at` phải đủ số mốc (lỗi cũ ở 104-55 đã sửa trong `video-map.json` và `build_map104.py`).
+- **Thumbnail:** `thumbnail-a.jpg` / `thumbnail-b.jpg` (+ bản 200 px) ghép bằng `footage/thumb104.py` từ nền Muse `thumbnail-*-clean.png`.
+- **Mẹo Muse:** lệnh đầu tiên của mỗi đợt gọi song song hay báo HTTP 500 (không tạo job, không tốn lượt) → đặt một lệnh lấy ước tính miễn phí lên đầu đợt.
+- **Còn lại:** nghe kiểm tiếng nền/foley `_LIBRARY/sfx/` (hỏi user trước khi dùng earshot) → dựng lại có foley nếu muốn → duyệt → đăng (Test & Compare A vs B, title giữ nguyên). Chưa commit.

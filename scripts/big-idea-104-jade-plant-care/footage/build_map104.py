@@ -203,7 +203,7 @@ ai("So let's get back to those flowers.", "phòng mát lúc chạng vạng, jade
    "a jade plant (Crassula ovata) in a cool, quiet room at dusk, a watering can set aside on the shelf, soft fading light. 50mm lens, f/4, slow push-in.",
    claim="C24", lens="50 f/4", move="push", topic="bloom", look=H)
 card("Here's the recipe.", "thẻ công thức: thu ít nước · đêm ~55°F · tối không đèn · rồi tưới khi đất khô",
-     {"kind": "timeline", "title": "BLOOM RECIPE", "items": ["FALL|LESS WATER", "NIGHTS|~55°F", "AFTER DARK|NO LAMPS", "THEN|WATER WHEN DRY"], "at": [0, 0.2, 0.45, 0.7]},
+     {"kind": "timeline", "title": "BLOOM RECIPE", "items": ["FALL|LESS WATER", "NIGHTS|~55°F", "AFTER DARK|NO LAMPS", "THEN|WATER WHEN DRY"], "at": [0, 0.1, 0.3, 0.52, 0.74]},
      claim="C24 C26", hold=14)
 ai("And here's the one thing you've got to get right at night.", "tay tắt đèn bàn, jade chìm vào bóng tối",
    f"{HAND} switching off a small table lamp beside a jade plant at night, the room going dark. 50mm lens, f/4, locked camera.",
