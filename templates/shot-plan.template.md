@@ -12,7 +12,7 @@
 
 ## Quy tắc chung
 1. **Stock trước, AI sau.** Chỉ chuyển sang A/V khi tìm stock ≥3 lần với cụm khác nhau không ra clip đúng cây, đúng bối cảnh.
-2. **Không gắn nhãn chữ "illustration" lên hình** (user quyết 01/11/2026). Vì không có nhãn, A/V không được thể hiện "kết quả đã xảy ra"; khi đăng, xét khai báo **altered or synthetic content** trong YouTube Studio nếu hình AI trông như quay thật.
+2. **Không gắn nhãn chữ "illustration" lên hình** (user quyết 01/11/2026). Vì không có nhãn, A/V không được thể hiện "kết quả đã xảy ra"; khi đăng, **BẮT BUỘC** khai báo **altered or synthetic content** trong YouTube Studio nếu có hình A/V trông như quay thật VÀ cho thấy kết quả hoặc sự kiện (cây hồi sinh, quả chín sau X ngày, sâu bị diệt…) — L34, user duyệt 07/12/2026. Hình AI rõ là minh hoạ (sơ đồ, hoạt hoạ) thì không cần.
 3. **Con số trên hình = con số trong script.** Không để clip time-lapse chạy 3 ngày khi lời nói "7–21 ngày".
 4. **Không dùng lại clip** trong 3 video gần nhất (sổ duy nhất: cột `used_in` trong `_LIBRARY/catalog.csv`); ưu tiên clip ít phổ biến, cắt/ghép/chỉnh màu.
 5. **Style bible cho A/V** (giữ nhất quán): cùng bệ cửa sổ, ánh sáng, loại cây; 16:9; ghi seed/ảnh tham chiếu.
@@ -26,5 +26,6 @@
 ## Kiểm cuối
 - [ ] Mỗi mục trong script có hình; không có đoạn >8 giây không đổi hình trong phần montage; phần giải thích dài (bảng) có hình G.
 - [ ] Không clip nào mâu thuẫn con số trong lời nói.
-- [ ] Không hình A/V nào thể hiện kết quả như đã xảy ra; đã quyết định khai báo synthetic trong Studio.
+- [ ] Không hình A/V nào thể hiện kết quả như đã xảy ra.
+- [ ] Liệt kê ID shot A/V trông như quay thật: `<…>` → có ≥ 1 thì ghi `ALTERED_CONTENT: YES` vào block CHECKLIST PUBLIC của pipeline-state.md (L34).
 - [ ] Đã cập nhật `used_in` trong catalog.

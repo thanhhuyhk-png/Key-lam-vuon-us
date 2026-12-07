@@ -77,6 +77,8 @@ Bước 0-T → 🚦 PHỄU GỘP: bậc 0 `tools/kiem_de_tai.py kiem` (0 credit
             └─ danh mục 3 an toàn : 1 CÚ ĐÁNH LỚN (ý từ video outlier ≥5 của ATS, cổng riêng ở topic-gate-en.md) · thắng: an toàn ≥1,5× · bứt ≥5× trung vị views_5d
             └─ CN (0 credit): du_bao.py dong-bo → dna_kenh.py do → du_bao.py dien → du_bao.py cong → kiem_de_tai.py lap (⏸️ sinh_y.py tạm ngưng 29/11)
             └─ cần ≥2/3 · ghi block vào pipeline-state.md · chi tiết `references/topic-gate-en.md`
+Bước 0-G → 🧭 THẺ GÓC (mọi lane, user duyệt 07/12/2026): 1 trong 6 trục làm vườn · 3 lỗ hổng có bằng chứng (transcript 5 video thắng → competitor-transcripts/ · cum_binh_luan) · khung K1–K6 xoay · 2 công cụ S1–S7
+            └─ chuẩn `references/chuan-kich-ban-khac-biet.md` · L30–L33 🧪 · ghi block vào pipeline-state.md
 Bước 0   → LANE A: ý đã qua TOPIC GATE · LANE B: R1 tái thẩm seed (monthly_growth ≥5%) → lọc SEED PHẢI BỎ
             ├─ LANE B 🔴 R1.5 PHÂN LOẠI ARCHETYPE (A1..A6) — quyết định 8 biến cho mọi bước sau
             └─ LANE B 🔴 GATE 0: duyệt archetype + tài sản khoá (R2) + trục đã đổi (R3) + title
@@ -208,3 +210,4 @@ scripts\big-idea-[NNN]-[slug]\   ← hoặc remake-[NNN]-[slug]\
 - **Narrator = educator**, không phải người trồng có kinh nghiệm cá nhân (xem Narrator Integrity Rules trong `references/brand-voice-dna.md`)
 - **Khóa tệp Mỹ & Thumbnail ảnh sạch ghép chữ tay (L28, L29 — user duyệt 26/11/2026):** chỉ xuất bản `en-US` (`translate_es: false`, cấm bật Auto-dubbing/Localization ngôn ngữ ngoài Mỹ); thumbnail tách **ảnh nền sạch không chữ** (`no text`) + ghép chữ 2 tầng & badge ❌/✅ bằng Canva/Photoshop hoặc Pillow (`tools/garden_thumb_real.py`) để sắc nét trên cả **Smart TV** lẫn **mobile**.
 - **Auto Trend Studio = đường tìm chủ đề CHÍNH (user chốt 29/11/2026):** dự án `Kênh làm vườn US` (`kenh-lam-vuon-us`) — dò trend, cổng ②③ⓑ, kho bình luận thật US cho L13/Q&A, Model Link `Frugal Solutions`. Quy trình: `references/tim-chu-de-ats.md`. `do_trend.py` / `sinh_y.py` / `san-y-tuong` tạm ngưng.
+- **Chuẩn kịch bản khác biệt (user duyệt 07/12/2026):** đề tài lấy từ trend, góc + bằng chứng + cách kể là của kênh — Thẻ Góc (Bước 0-G), 3 phép thử chống chung chung (T1 đổi tên cây · T2 đổi kênh · T3 tối nay làm được gì), so trùng transcript đối thủ, checklist chính sách trước Public [5P]; clip AI tả thực cho thấy kết quả → bắt buộc khai Altered content (L34 🔴). Chi tiết: `references/chuan-kich-ban-khac-biet.md`.
