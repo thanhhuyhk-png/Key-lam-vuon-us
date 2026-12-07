@@ -6,7 +6,7 @@ Video: https://youtu.be/PLkt1mJSKoM · đăng 2026-08-22 · thời lượng 11:0
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 173 | trung vị 10 video gần nhất 596 |
+| views_5d | 173 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 434 | — |
 | AVD | 11.1% · 73s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 52.1 / 21.0 / 12.4 / 8.3 % | — |

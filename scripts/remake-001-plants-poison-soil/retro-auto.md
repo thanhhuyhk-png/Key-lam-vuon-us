@@ -6,7 +6,7 @@ Video: https://youtu.be/cpLpYrKBNkQ · đăng 2026-09-26 · thời lượng 11:0
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 515 | trung vị 10 video gần nhất 596 |
+| views_5d | 515 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 631 | — |
 | AVD | 22.9% · 151s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 57.6 / 35.9 / 28.6 / 22.6 % | — |

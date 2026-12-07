@@ -6,7 +6,7 @@ Video: https://youtu.be/fsafoTOrrs4 · đăng 2026-07-14 · thời lượng 14:0
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 220 | trung vị 10 video gần nhất 596 |
+| views_5d | 220 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 288 | — |
 | AVD | 32.3% · 271s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 68.3 / 54.6 / 50.3 / 36.1 % | — |

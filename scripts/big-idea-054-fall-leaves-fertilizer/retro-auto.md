@@ -6,7 +6,7 @@ Video: https://youtu.be/AaOMVkbPalg · đăng 2026-09-20 · thời lượng 8:13
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 531 | trung vị 10 video gần nhất 596 |
+| views_5d | 531 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 697 | — |
 | AVD | 30.8% · 151s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 58.6 / 43.1 / 36.1 / 30.6 % | — |

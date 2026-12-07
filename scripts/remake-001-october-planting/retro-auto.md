@@ -6,7 +6,7 @@ Video: https://youtu.be/pUgLlp8Qt_w · đăng 2026-09-14 · thời lượng 23:2
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 800 | trung vị 10 video gần nhất 596 |
+| views_5d | 800 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 952 | — |
 | AVD | 26.6% · 372s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 79.7 / 58.3 / 47.7 / 38.0 % | — |

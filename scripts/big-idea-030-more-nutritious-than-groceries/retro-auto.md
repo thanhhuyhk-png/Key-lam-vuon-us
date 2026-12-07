@@ -6,7 +6,7 @@ Video: https://youtu.be/wbSI0-ekcQs · đăng 2026-07-24 · thời lượng 10:1
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 173 | trung vị 10 video gần nhất 596 |
+| views_5d | 173 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 652 | — |
 | AVD | 22.1% · 135s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 52.2 / 34.6 / 27.8 / 22.1 % | — |

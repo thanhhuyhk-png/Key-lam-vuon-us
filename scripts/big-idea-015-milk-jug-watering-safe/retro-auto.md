@@ -6,7 +6,7 @@ Video: https://youtu.be/c3gvAJpDT2s · đăng 2026-07-06 · thời lượng 13:1
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 250 | trung vị 10 video gần nhất 596 |
+| views_5d | 250 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 443 | — |
 | AVD | 27.3% · 217s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 67.0 / 44.5 / 32.2 / 28.7 % | — |

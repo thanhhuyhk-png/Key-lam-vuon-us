@@ -6,7 +6,7 @@ Video: https://youtu.be/WAGiVPj8_mw · đăng 2026-07-31 · thời lượng 9:07
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 142 | trung vị 10 video gần nhất 596 |
+| views_5d | 142 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 272 | — |
 | AVD | 31.4% · 171s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 60.8 / 47.0 / 38.2 / 30.9 % | — |

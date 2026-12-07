@@ -6,7 +6,7 @@ Video: https://youtu.be/9PWB233HBFc · đăng 2026-11-11 · thời lượng 11:1
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 850 | trung vị 10 video gần nhất 596 |
+| views_5d | 850 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 922 | — |
 | AVD | 24.9% · 168s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 67.7 / 46.2 / 35.9 / 25.9 % | — |

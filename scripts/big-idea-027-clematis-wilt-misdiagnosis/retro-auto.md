@@ -6,7 +6,7 @@ Video: https://youtu.be/iKUYogaUeBA · đăng 2026-07-16 · thời lượng 11:5
 
 | Chỉ số | Thật | Mốc kênh |
 |---|---|---|
-| views_5d | 217 | trung vị 10 video gần nhất 596 |
+| views_5d | 217 | trung vị 10 video gần nhất 515 |
 | Views (tới nay) | 303 | — |
 | AVD | 18.9% · 135s | — |
 | Còn lại @0:30 / 1:00 / 2:00 / 4:00 | 50.9 / 35.4 / 25.7 / 20.8 % | — |

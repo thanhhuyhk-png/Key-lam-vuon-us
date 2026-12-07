@@ -1,14 +1,95 @@
 {
-  "fetched_at": "2026-11-25T20:32:10",
-  "median_5d_last10": 596,
+  "fetched_at": "2026-11-30T22:43:28",
+  "median_5d_last10": 515,
   "videos": [
     {
-      "videoId": "zK1CQBLKBck",
-      "title": "4 Amish Fall Garden Habits That Beat a Rototiller",
-      "published": "2026-11-25",
+      "videoId": "M7fKSBbIWO4",
+      "title": "Christmas Cactus in Water: 10 Free Plants by Next Christmas",
+      "published": "2026-11-30",
       "privacy": "private",
       "views_5d": 0,
       "views": 0,
+      "partial": true
+    },
+    {
+      "videoId": "q6xBkx2BJ7s",
+      "title": "Don't Pull These 'Weeds' — They're Free Flowers (Seedling ID Before Spring Cleanup)",
+      "published": "2026-11-30",
+      "privacy": "public",
+      "views_5d": 0,
+      "views": 10,
+      "partial": true
+    },
+    {
+      "videoId": "Fke8FBwgG8M",
+      "title": "9 Flowers You Plant Once — They Come Back Every Year on Their Own (Sow Before Spring)",
+      "published": "2026-11-29",
+      "privacy": "public",
+      "views_5d": 0,
+      "views": 280,
+      "partial": true
+    },
+    {
+      "videoId": "LXHG00748As",
+      "title": "Don't Cut These 6 Flowers Back This Winter — Leave the Seed Heads Standing",
+      "published": "2026-11-28",
+      "privacy": "private",
+      "views_5d": 0,
+      "views": 0,
+      "partial": true
+    },
+    {
+      "videoId": "xYgPSm00Wcs",
+      "title": "7 Flower Seeds to Scatter in Winter — Even on Snow (The Lazy Gardener's Head Start)",
+      "published": "2026-11-28",
+      "privacy": "public",
+      "views_5d": 0,
+      "views": 283,
+      "partial": true
+    },
+    {
+      "videoId": "vfRPdSRzHws",
+      "title": "8 Flowers That Keep Pests Out of Your Vegetable Garden",
+      "published": "2026-11-28",
+      "privacy": "private",
+      "views_5d": 0,
+      "views": 0,
+      "partial": true
+    },
+    {
+      "videoId": "JoxzebJ-vQA",
+      "title": "Winter Sowing in Milk Jugs: 6 Seeds That Work (and 3 That Don’t)",
+      "published": "2026-11-28",
+      "privacy": "private",
+      "views_5d": 0,
+      "views": 0,
+      "partial": true
+    },
+    {
+      "videoId": "HzqqnpXGkVk",
+      "title": "Free Aloe Vera Plants Separate Pups the Easy Way (5 Steps)",
+      "published": "2026-11-28",
+      "privacy": "private",
+      "views_5d": 0,
+      "views": 0,
+      "partial": true
+    },
+    {
+      "videoId": "zK1CQBLKBck",
+      "title": "4 Amish Fall Garden Habits That Beat a Rototiller",
+      "published": "2026-11-27",
+      "privacy": "public",
+      "views_5d": 278,
+      "views": 529,
+      "partial": true
+    },
+    {
+      "videoId": "rdsi3pGRMlg",
+      "title": "Stop Buying Fruit Bushes: Grow 6 for Free From Winter Cuttings",
+      "published": "2026-11-26",
+      "privacy": "public",
+      "views_5d": 334,
+      "views": 425,
       "partial": true
     },
     {
@@ -16,17 +97,8 @@
       "title": "No Greenhouse Needed 5 Ways to Grow Food All Winter",
       "published": "2026-11-25",
       "privacy": "public",
-      "views_5d": 0,
-      "views": 6,
-      "partial": true
-    },
-    {
-      "videoId": "rdsi3pGRMlg",
-      "title": "Stop Buying Fruit Bushes: Grow 6 for Free From Winter Cuttings",
-      "published": "2026-11-24",
-      "privacy": "private",
-      "views_5d": 0,
-      "views": 0,
+      "views_5d": 158,
+      "views": 169,
       "partial": true
     },
     {
@@ -34,18 +106,18 @@
       "title": "What to Plant in November 5 Crops That Shrug Off 28°F",
       "published": "2026-11-22",
       "privacy": "public",
-      "views_5d": 142,
-      "views": 204,
-      "partial": true
+      "views_5d": 236,
+      "views": 241,
+      "partial": false
     },
     {
       "videoId": "8bHtI8SpcTc",
       "title": "Root Cellar Without a Cellar 3 Zones That Keep Veggies All Winter",
       "published": "2026-11-20",
       "privacy": "public",
-      "views_5d": 272,
-      "views": 330,
-      "partial": true
+      "views_5d": 330,
+      "views": 365,
+      "partial": false
     },
     {
       "videoId": "rr_1fCTtuP4",
@@ -53,7 +125,7 @@
       "published": "2026-11-15",
       "privacy": "public",
       "views_5d": 1180,
-      "views": 1264,
+      "views": 1280,
       "partial": false
     },
     {
@@ -62,7 +134,7 @@
       "published": "2026-11-11",
       "privacy": "public",
       "views_5d": 850,
-      "views": 985,
+      "views": 1000,
       "partial": false
     },
     {
@@ -71,7 +143,7 @@
       "published": "2026-11-06",
       "privacy": "public",
       "views_5d": 289,
-      "views": 362,
+      "views": 364,
       "partial": false
     },
     {
@@ -89,7 +161,7 @@
       "published": "2026-10-28",
       "privacy": "public",
       "views_5d": 649,
-      "views": 755,
+      "views": 758,
       "partial": false
     },
     {
@@ -98,7 +170,7 @@
       "published": "2026-10-26",
       "privacy": "public",
       "views_5d": 543,
-      "views": 638,
+      "views": 642,
       "partial": false
     },
     {
@@ -107,7 +179,7 @@
       "published": "2026-10-18",
       "privacy": "public",
       "views_5d": 488,
-      "views": 580,
+      "views": 582,
       "partial": false
     },
     {
@@ -125,7 +197,7 @@
       "published": "2026-10-16",
       "privacy": "public",
       "views_5d": 650,
-      "views": 813,
+      "views": 825,
       "partial": false
     },
     {
@@ -134,7 +206,7 @@
       "published": "2026-10-13",
       "privacy": "public",
       "views_5d": 779,
-      "views": 953,
+      "views": 956,
       "partial": false
     },
     {
@@ -143,7 +215,7 @@
       "published": "2026-10-11",
       "privacy": "public",
       "views_5d": 519,
-      "views": 667,
+      "views": 674,
       "partial": false
     },
     {
@@ -152,7 +224,7 @@
       "published": "2026-10-09",
       "privacy": "public",
       "views_5d": 544,
-      "views": 648,
+      "views": 659,
       "partial": false
     },
     {
@@ -161,7 +233,7 @@
       "published": "2026-10-07",
       "privacy": "public",
       "views_5d": 716,
-      "views": 818,
+      "views": 819,
       "partial": false
     },
     {
@@ -179,7 +251,7 @@
       "published": "2026-09-26",
       "privacy": "public",
       "views_5d": 515,
-      "views": 632,
+      "views": 633,
       "partial": false
     },
     {
@@ -197,7 +269,7 @@
       "published": "2026-09-22",
       "privacy": "public",
       "views_5d": 350,
-      "views": 523,
+      "views": 525,
       "partial": false
     },
     {
@@ -206,7 +278,7 @@
       "published": "2026-09-20",
       "privacy": "public",
       "views_5d": 531,
-      "views": 703,
+      "views": 704,
       "partial": false
     },
     {
@@ -224,7 +296,7 @@
       "published": "2026-09-18",
       "privacy": "public",
       "views_5d": 590,
-      "views": 725,
+      "views": 727,
       "partial": false
     },
     {
@@ -242,7 +314,7 @@
       "published": "2026-09-14",
       "privacy": "public",
       "views_5d": 800,
-      "views": 953,
+      "views": 954,
       "partial": false
     },
     {
@@ -251,7 +323,7 @@
       "published": "2026-09-12",
       "privacy": "public",
       "views_5d": 763,
-      "views": 1065,
+      "views": 1069,
       "partial": false
     },
     {
@@ -305,7 +377,7 @@
       "published": "2026-08-31",
       "privacy": "public",
       "views_5d": 549,
-      "views": 676,
+      "views": 678,
       "partial": false
     },
     {
@@ -314,7 +386,7 @@
       "published": "2026-08-30",
       "privacy": "public",
       "views_5d": 458,
-      "views": 545,
+      "views": 546,
       "partial": false
     },
     {
@@ -332,7 +404,7 @@
       "published": "2026-08-26",
       "privacy": "public",
       "views_5d": 138,
-      "views": 176,
+      "views": 177,
       "partial": false
     },
     {
@@ -341,7 +413,7 @@
       "published": "2026-08-24",
       "privacy": "public",
       "views_5d": 291,
-      "views": 464,
+      "views": 467,
       "partial": false
     },
     {
@@ -359,7 +431,7 @@
       "published": "2026-08-20",
       "privacy": "public",
       "views_5d": 207,
-      "views": 990,
+      "views": 996,
       "partial": false
     },
     {
@@ -377,7 +449,7 @@
       "published": "2026-08-17",
       "privacy": "public",
       "views_5d": 201,
-      "views": 269,
+      "views": 272,
       "partial": false
     },
     {
@@ -386,7 +458,7 @@
       "published": "2026-08-15",
       "privacy": "public",
       "views_5d": 335,
-      "views": 554,
+      "views": 559,
       "partial": false
     },
     {
@@ -422,7 +494,7 @@
       "published": "2026-08-07",
       "privacy": "public",
       "views_5d": 187,
-      "views": 264,
+      "views": 265,
       "partial": false
     },
     {
@@ -440,7 +512,7 @@
       "published": "2026-08-03",
       "privacy": "public",
       "views_5d": 81,
-      "views": 296,
+      "views": 304,
       "partial": false
     },
     {
@@ -449,7 +521,16 @@
       "published": "2026-08-01",
       "privacy": "public",
       "views_5d": 204,
-      "views": 271,
+      "views": 272,
+      "partial": false
+    },
+    {
+      "videoId": "WAGiVPj8_mw",
+      "title": "Why Afternoon Sun Kills Aloe Plants—And the Biology of Where to Move It",
+      "published": "2026-07-31",
+      "privacy": "public",
+      "views_5d": 142,
+      "views": 274,
       "partial": false
     },
     {
@@ -458,7 +539,7 @@
       "published": "2026-07-29",
       "privacy": "public",
       "views_5d": 115,
-      "views": 227,
+      "views": 228,
       "partial": false
     },
     {
@@ -467,7 +548,7 @@
       "published": "2026-07-28",
       "privacy": "public",
       "views_5d": 236,
-      "views": 568,
+      "views": 572,
       "partial": false
     },
     {
@@ -476,7 +557,7 @@
       "published": "2026-07-26",
       "privacy": "public",
       "views_5d": 140,
-      "views": 188,
+      "views": 189,
       "partial": false
     },
     {
@@ -494,7 +575,7 @@
       "published": "2026-07-22",
       "privacy": "public",
       "views_5d": 232,
-      "views": 444,
+      "views": 450,
       "partial": false
     },
     {
@@ -503,7 +584,7 @@
       "published": "2026-07-20",
       "privacy": "public",
       "views_5d": 338,
-      "views": 407,
+      "views": 408,
       "partial": false
     },
     {
@@ -539,7 +620,7 @@
       "published": "2026-07-12",
       "privacy": "public",
       "views_5d": 373,
-      "views": 2129,
+      "views": 2144,
       "partial": false
     },
     {
@@ -566,7 +647,7 @@
       "published": "2026-07-06",
       "privacy": "public",
       "views_5d": 250,
-      "views": 446,
+      "views": 447,
       "partial": false
     },
     {
@@ -575,7 +656,7 @@
       "published": "2026-07-04",
       "privacy": "public",
       "views_5d": 257,
-      "views": 383,
+      "views": 384,
       "partial": false
     },
     {
@@ -602,7 +683,7 @@
       "published": "2026-06-28",
       "privacy": "public",
       "views_5d": 321,
-      "views": 568,
+      "views": 570,
       "partial": false
     },
     {
@@ -620,7 +701,7 @@
       "published": "2026-06-24",
       "privacy": "public",
       "views_5d": 210,
-      "views": 338,
+      "views": 339,
       "partial": false
     },
     {
@@ -647,7 +728,7 @@
       "published": "2026-06-18",
       "privacy": "public",
       "views_5d": 138,
-      "views": 499,
+      "views": 502,
       "partial": false
     },
     {
@@ -674,7 +755,7 @@
       "published": "2026-06-12",
       "privacy": "public",
       "views_5d": 180,
-      "views": 535,
+      "views": 536,
       "partial": false
     },
     {
@@ -692,7 +773,7 @@
       "published": "2026-06-09",
       "privacy": "public",
       "views_5d": 87,
-      "views": 351,
+      "views": 358,
       "partial": false
     },
     {
@@ -710,7 +791,7 @@
       "published": "2026-06-07",
       "privacy": "public",
       "views_5d": 135,
-      "views": 335,
+      "views": 336,
       "partial": false
     },
     {
@@ -728,7 +809,7 @@
       "published": "2026-06-05",
       "privacy": "public",
       "views_5d": 144,
-      "views": 637,
+      "views": 643,
       "partial": false
     },
     {
@@ -737,7 +818,7 @@
       "published": "2026-06-04",
       "privacy": "public",
       "views_5d": 144,
-      "views": 381,
+      "views": 382,
       "partial": false
     },
     {
@@ -746,7 +827,7 @@
       "published": "2026-06-03",
       "privacy": "public",
       "views_5d": 107,
-      "views": 261,
+      "views": 262,
       "partial": false
     },
     {
@@ -773,7 +854,7 @@
       "published": "2026-05-31",
       "privacy": "public",
       "views_5d": 85,
-      "views": 274,
+      "views": 275,
       "partial": false
     },
     {
@@ -782,7 +863,7 @@
       "published": "2026-05-30",
       "privacy": "public",
       "views_5d": 324,
-      "views": 707,
+      "views": 714,
       "partial": false
     },
     {
@@ -836,7 +917,7 @@
       "published": "2026-05-24",
       "privacy": "public",
       "views_5d": 90,
-      "views": 310,
+      "views": 311,
       "partial": false
     },
     {
@@ -845,7 +926,7 @@
       "published": "2026-05-23",
       "privacy": "public",
       "views_5d": 135,
-      "views": 347,
+      "views": 348,
       "partial": false
     },
     {
@@ -854,7 +935,7 @@
       "published": "2026-05-22",
       "privacy": "public",
       "views_5d": 246,
-      "views": 788,
+      "views": 790,
       "partial": false
     },
     {
@@ -908,7 +989,7 @@
       "published": "2026-05-16",
       "privacy": "public",
       "views_5d": 1686,
-      "views": 4712,
+      "views": 4715,
       "partial": false
     },
     {
@@ -962,7 +1043,7 @@
       "published": "2026-05-10",
       "privacy": "public",
       "views_5d": 2019,
-      "views": 6232,
+      "views": 6235,
       "partial": false
     },
     {
@@ -998,7 +1079,7 @@
       "published": "2026-05-06",
       "privacy": "public",
       "views_5d": 245,
-      "views": 551,
+      "views": 553,
       "partial": false
     },
     {
@@ -1007,7 +1088,7 @@
       "published": "2026-05-05",
       "privacy": "public",
       "views_5d": 842,
-      "views": 2123,
+      "views": 2129,
       "partial": false
     },
     {
@@ -1016,7 +1097,7 @@
       "published": "2026-05-04",
       "privacy": "public",
       "views_5d": 328,
-      "views": 953,
+      "views": 956,
       "partial": false
     },
     {
@@ -1034,7 +1115,7 @@
       "published": "2026-05-02",
       "privacy": "public",
       "views_5d": 299,
-      "views": 531,
+      "views": 532,
       "partial": false
     },
     {
@@ -1052,7 +1133,7 @@
       "published": "2026-04-30",
       "privacy": "public",
       "views_5d": 441,
-      "views": 866,
+      "views": 869,
       "partial": false
     },
     {
@@ -1124,7 +1205,7 @@
       "published": "2026-04-21",
       "privacy": "public",
       "views_5d": 6901,
-      "views": 9749,
+      "views": 9753,
       "partial": false
     },
     {
@@ -1151,7 +1232,7 @@
       "published": "2026-04-18",
       "privacy": "public",
       "views_5d": 55888,
-      "views": 186555,
+      "views": 187772,
       "partial": false
     },
     {
@@ -1160,7 +1241,7 @@
       "published": "2026-04-17",
       "privacy": "public",
       "views_5d": 788,
-      "views": 1486,
+      "views": 1489,
       "partial": false
     },
     {
@@ -1169,7 +1250,7 @@
       "published": "2026-04-16",
       "privacy": "public",
       "views_5d": 582,
-      "views": 794,
+      "views": 795,
       "partial": false
     },
     {
@@ -1178,7 +1259,7 @@
       "published": "2026-04-15",
       "privacy": "public",
       "views_5d": 5444,
-      "views": 6510,
+      "views": 6511,
       "partial": false
     },
     {
@@ -1187,7 +1268,7 @@
       "published": "2026-04-14",
       "privacy": "public",
       "views_5d": 614,
-      "views": 821,
+      "views": 823,
       "partial": false
     },
     {
@@ -1196,7 +1277,7 @@
       "published": "2026-04-13",
       "privacy": "public",
       "views_5d": 3227,
-      "views": 4977,
+      "views": 4978,
       "partial": false
     },
     {
@@ -1205,7 +1286,7 @@
       "published": "2026-04-12",
       "privacy": "public",
       "views_5d": 453,
-      "views": 641,
+      "views": 642,
       "partial": false
     },
     {
@@ -1214,7 +1295,7 @@
       "published": "2026-04-11",
       "privacy": "public",
       "views_5d": 1517,
-      "views": 3813,
+      "views": 3820,
       "partial": false
     },
     {
@@ -1223,7 +1304,7 @@
       "published": "2026-04-10",
       "privacy": "public",
       "views_5d": 1398,
-      "views": 3191,
+      "views": 3193,
       "partial": false
     },
     {
@@ -1241,7 +1322,7 @@
       "published": "2026-04-08",
       "privacy": "public",
       "views_5d": 22378,
-      "views": 937326,
+      "views": 937346,
       "partial": false
     },
     {
@@ -1250,7 +1331,7 @@
       "published": "2026-04-07",
       "privacy": "public",
       "views_5d": 301,
-      "views": 538,
+      "views": 539,
       "partial": false
     },
     {
@@ -1286,7 +1367,7 @@
       "published": "2026-04-03",
       "privacy": "public",
       "views_5d": 788,
-      "views": 1411,
+      "views": 1418,
       "partial": false
     },
     {
@@ -1313,7 +1394,7 @@
       "published": "2026-03-31",
       "privacy": "public",
       "views_5d": 1095,
-      "views": 2206,
+      "views": 2207,
       "partial": false
     },
     {
@@ -1331,7 +1412,7 @@
       "published": "2026-03-29",
       "privacy": "public",
       "views_5d": 787,
-      "views": 1172,
+      "views": 1173,
       "partial": false
     },
     {
@@ -1349,7 +1430,7 @@
       "published": "2026-03-27",
       "privacy": "public",
       "views_5d": 687,
-      "views": 1026,
+      "views": 1027,
       "partial": false
     },
     {
@@ -1358,7 +1439,7 @@
       "published": "2026-03-26",
       "privacy": "public",
       "views_5d": 5003,
-      "views": 11990,
+      "views": 11992,
       "partial": false
     },
     {
@@ -1385,7 +1466,7 @@
       "published": "2026-03-23",
       "privacy": "public",
       "views_5d": 1119,
-      "views": 2494,
+      "views": 2496,
       "partial": false
     },
     {
@@ -1412,7 +1493,7 @@
       "published": "2026-03-20",
       "privacy": "public",
       "views_5d": 3827,
-      "views": 15998,
+      "views": 16005,
       "partial": false
     },
     {
@@ -1430,7 +1511,7 @@
       "published": "2026-03-18",
       "privacy": "public",
       "views_5d": 406,
-      "views": 486,
+      "views": 487,
       "partial": false
     },
     {
@@ -1583,7 +1664,7 @@
       "published": "2026-03-01",
       "privacy": "public",
       "views_5d": 438,
-      "views": 811,
+      "views": 816,
       "partial": false
     },
     {
@@ -1637,79 +1718,7 @@
       "published": "2026-02-23",
       "privacy": "public",
       "views_5d": 409,
-      "views": 1809,
-      "partial": false
-    },
-    {
-      "videoId": "bNjnGzggDPQ",
-      "title": "STOP Feeding Your Plants (Pests Will Starve)",
-      "published": "2026-02-23",
-      "privacy": "public",
-      "views_5d": 214,
-      "views": 411,
-      "partial": false
-    },
-    {
-      "videoId": "WUG727kLdAs",
-      "title": "Stop Lugging Soil! 5 Flowering Vines That Thrive in Water",
-      "published": "2026-02-21",
-      "privacy": "public",
-      "views_5d": 544,
-      "views": 2416,
-      "partial": false
-    },
-    {
-      "videoId": "nR1HybeI5Ks",
-      "title": "Stop Using Baking Soda on Plants! (Do This 1 Thing Instead)",
-      "published": "2026-02-20",
-      "privacy": "public",
-      "views_5d": 1808,
-      "views": 2222,
-      "partial": false
-    },
-    {
-      "videoId": "a4PcaDieEVY",
-      "title": "The 2-Ingredient Pantry Trick For Heavy Citrus",
-      "published": "2026-02-19",
-      "privacy": "public",
-      "views_5d": 5814,
-      "views": 7884,
-      "partial": false
-    },
-    {
-      "videoId": "IaOic41MKCo",
-      "title": "The Baking Soda Garden Hack That Is Secretly Harming Your Soil",
-      "published": "2026-02-18",
-      "privacy": "public",
-      "views_5d": 703,
-      "views": 947,
-      "partial": false
-    },
-    {
-      "videoId": "mGMOQqFHE0U",
-      "title": "The Fertilizer Mistake Making Your Citrus Trees Fade (Do This Instead)",
-      "published": "2026-02-17",
-      "privacy": "public",
-      "views_5d": 996,
-      "views": 1272,
-      "partial": false
-    },
-    {
-      "videoId": "G7Kf12eUJ5k",
-      "title": "Never Buy Potting Soil Again Do This Instead",
-      "published": "2026-02-16",
-      "privacy": "public",
-      "views_5d": 18033,
-      "views": 28604,
-      "partial": false
-    },
-    {
-      "videoId": "WacAut-mTzc",
-      "title": "Stop Buying Fertilizer! The Mistake Killing Your Soil",
-      "published": "2026-02-15",
-      "privacy": "public",
-      "views_5d": 351,
-      "views": 470,
+      "views": 1813,
       "partial": false
     }
   ]
