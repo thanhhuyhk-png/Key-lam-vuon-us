@@ -1,0 +1,8 @@
+# Thẻ Góc (4 dòng cách ly cho mục 7)
+
+TRỤC CHÍNH:         Trục 2 — Lát cắt thời gian — chia hành trình 8 tuần gieo hạt ớt chuông trong nhà thành 4 cửa sổ quyết định có hạn chót (Ngày 0 chọn hạt & đo nhiệt đất · Ngày 7–14 phút tắt nhiệt đáy & tháo nắp ẩm · Tuần 3–4 cặp lá thật đầu tiên & bữa phân đầu trong giá thể rỗng dinh dưỡng · Tuần 6–8 tách chậu, ngắt nụ hoa sớm, tôi cây & an toàn thú cưng)
+LỜI HỨA (1 câu):    lên đúng lịch gieo ngược 8–10 tuần theo vùng nhà bạn, đo đúng nhiệt đất 80°F ngay tối nay bằng nhiệt kế bếp sẵn có và nuôi ra khay cây ớt chuông thân mập khỏe không vươn đổ, không đứng hình
+ĐỐI THỦ ĐÃ NÓI:     (5 transcript: 7CpsxliGiVI, Cu1J7K2VKDY, h7rJoowB-kI, AjZYE_JJWQI, MtwBXtKSjcE — tổng 15.740 từ) lặp lại lời khuyên chung "mua heat mat, dùng grow light, đừng tưới quá tay, dùng đất tơi, harden off" dưới khuôn listicle dài 15–30 phút không có lịch mốc rõ → nói gọn phần cơ bản, dồn thời lượng vào các điểm gãy bị bỏ sót
+3 LỖ HỔNG:          1) 0/5 đối thủ (0 lần thermometer, 0 lần store-bought/hybrid/F1 trên 15.740 từ) dạy đo nhiệt đất bằng nhiệt kế bếp sẵn có và giải mã bẫy hạt ớt chuông siêu thị (ớt xanh non chưa chín vs ớt đỏ F1).
+                    2) Nỗi đau lặp lại dưới hit gốc mWWTNg8dY_s & Suggested EP8TBK3FTHo: tầng hầm lạnh 52°F phía Bắc, lịch theo vùng trồng, và cây con đứng hình 6 tuần–3 tháng trong giá thể xơ dừa/perlite rỗng dinh dưỡng (chỉ 1/5 đối thủ nhắc true leaves & damping-off).
+                    3) 0/5 đối thủ cảnh báo an toàn thú cưng (ASPCA: Capsicum vs Ornamental Pepper Solanum pseudocapsicum độc) và làm rõ việc ngắt nụ hoa sớm vs giữ nguyên thân non.

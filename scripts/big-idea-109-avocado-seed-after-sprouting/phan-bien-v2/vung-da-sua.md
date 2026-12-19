@@ -1,0 +1,12 @@
+# Vùng đã sửa sau Phản biện Vòng 1 (D1–D11)
+- D1 (CHẶN): Sửa P16 & LOOP #3 sang "every part of this indoor tree — especially those leaves — carries a toxin..."; chuyển toàn bộ beat YMYL Pet Safety (C27) lên TRƯỚC tóm tắt 3 triệu chứng (đóng Loop #3 sau 75s).
+- D2 (CHẶN): Sửa P02 khớp sát nguyên văn C28 (bỏ "over and over").
+- D3: Nén câu mở P01 còn 16 từ + chèn keyword "when growing avocado from seed" + bổ sung "with great drainage" (C01) ở P01 & P11 (bỏ "twice as hard").
+- D4: Tách phạm vi C02 & C03 ở P02.
+- D5: Đồng nhất P09 "those shallow sips" (bỏ "daily sips") + cập nhật header LOOP #2.
+- D6: Ghi rõ độ F & tách Guatemalan (27–30°F) vs Mexican (24–26°F) ở P14 (C23/C24).
+- D7: Sửa cụm TTS (`months is`, `soil's soaking wet underneath`, `you'll snap those fine feeder roots right off`) + bỏ lặp P15 + ghi rõ Merck's Veterinary Manual ở C27.
+- D8: Neo P05 vào rễ nông 6 inch (C04) + sửa câu chốt P18 bỏ "That's it.".
+- D9: Rút gọn `ENDING_FROM` còn 39 từ (~14s @165 wpm), giữ nguyên callback `ACTION_TIP` ngay trước `ENDING_FROM`.
+- D10: Đổi Thumbnail PA2 sang `DROOPY IN WET SOIL?` / `ROOTS NEED AIR`.
+- D11: Sát nguyên văn C12 ("darkening and destroying") và C27 ("fatal toxicity", "cardiovascular damage", "relatively resistant").

@@ -1,0 +1,1420 @@
+{
+ "video": "remake-003-honeyberry-vs-raspberries",
+ "script": "script.md",
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "wpm": 134.8,
+ "style": "American Garden Doc, full-frame digital cinema camera, natural color science, 14 stops dynamic range, gentle highlight roll-off, true-to-life greens, soft lifted shadows, documentary realism, no text, no letters, no numbers, no logos.",
+ "negative": "text, watermark, logo, letters, numbers, human face, half face, person looking at camera, deformed hands, extra fingers, round blueberries instead of elongated honeyberries, red berries on honeyberry bush, teal-orange cinematic grade, neon artificial green, cowboy hat, European architecture",
+ "scenes": [
+  {
+   "id": "108-01",
+   "t": "V",
+   "a": "Forget raspberries? Calling any berry ten times better is a bold claim, folks",
+   "show": "hàng mâm xôi đỏ mọc rậm gai góc bên hàng rào gỗ sân sau Mỹ",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. A tangled backyard row of thorny upright red raspberry (Rubus idaeus) canes with serrated green leaves and bright red aggregate berries growing along a rustic cedar fence in morning daylight, gentle breeze moving leaves. 35mm lens, f/5.6, slow horizontal slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "rasp",
+   "claim": "C06",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-01.mp4",
+    "108-01-2.mp4"
+   ]
+  },
+  {
+   "id": "108-02",
+   "t": "G",
+   "a": "This shrub shrugs off forty below zero in winter,",
+   "show": "thẻ bằng chứng L6 <20s: chịu lạnh -40°F & hoa chịu sương 19°F",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "WINTER WOOD",
+      "-40 F"
+     ],
+     [
+      "SPRING BLOSSOMS",
+      "19 F FROST"
+     ]
+    ]
+   },
+   "claim": "C01 C02",
+   "hold": 5.5,
+   "amb": "kitchen_winter",
+   "topic": "frost"
+  },
+  {
+   "id": "108-03",
+   "t": "V",
+   "a": "Fair warning: it isn't invasive Japanese wineberry, already flagged in sixteen states.",
+   "show": "cành mâm xôi Nhật xâm lấn thân phủ lông đỏ rậm mọc hoang (cảnh báo loại bỏ)",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Close-up of wild invasive Japanese wineberry (Rubus phoenicolasius) arching canes covered in dense reddish bristly hairs and shiny red-orange berries in an overgrown thicket sprawling uncontrollably along a wooded fence edge, light breeze swaying bristly red stems. 50mm lens, f/5.6, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "wine",
+   "claim": "C21",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "INVASIVE IN 16 STATES",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-03.mp4"
+   ]
+  },
+  {
+   "id": "108-04",
+   "t": "V",
+   "a": "It's called honeyberry, or haskap — always buy labeled Lonicera caerulea,",
+   "show": "chùm quả honeyberry xanh đậm thuôn dài trên cành và 1 quả cắt đôi lộ ruột tím đỏ trên bàn gỗ",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Close-up of a honeyberry (haskap, Lonicera caerulea) shrub bearing clusters of distinctive ELONGATED OVAL dark navy-blue berries with soft dusty bloom (oblong tubular shape, strictly NOT round blueberries and NOT red berries) and rich crimson-purple flesh when halved on a thriving branch, with one elongated berry resting halved lengthwise on a clean cedar plank beside it showing vivid purple-red flesh, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 85mm lens, f/5.6, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "honey",
+   "claim": "C01 C09 C22 C23 C24",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-04.mp4",
+    "108-04-2.mp4"
+   ]
+  },
+  {
+   "id": "108-05",
+   "t": "G",
+   "a": "We're running seven honest rounds against red raspberries,",
+   "show": "thẻ bảng đối đầu 7 vòng Honeyberry vs Red Raspberry",
+   "card": {
+    "kind": "vs",
+    "left": "RED RASPBERRY",
+    "right": "HONEYBERRY",
+    "mid": "VS"
+   },
+   "claim": "C01 C06",
+   "hold": 6.0,
+   "amb": "kitchen_spring",
+   "topic": "honey"
+  },
+  {
+   "id": "108-06",
+   "t": "S",
+   "a": "And stick close for Round Two, because one sneaky habit turns a neat raspberry row",
+   "show": "bãi cỏ sân sau xanh mượt dọc luống vườn gia đình Mỹ",
+   "q": [
+    "green backyard lawn garden fence morning",
+    "backyard garden border grass sunlight"
+   ],
+   "alt": "108-14",
+   "topic": "lawn",
+   "claim": "C06",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-07",
+   "t": "S",
+   "a": "Round One's all about brutal winter cold and false springs that wreck backyard fruit.",
+   "show": "vườn cây phủ tuyết và sương giá trắng mùa đông lạnh",
+   "q": [
+    "winter frost garden branches snow morning",
+    "frozen berry bush frost cold winter"
+   ],
+   "alt": "108-08",
+   "topic": "frost",
+   "claim": "C01 C07",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "108-08",
+   "t": "V",
+   "a": "If you've ever watched a false spring push early buds out before a cold snap kills cane tips back,",
+   "show": "cận cảnh đầu cành mâm xôi đỏ bị sương giá đánh khô đen chết ngọn",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Macro close-up of winter-injured red raspberry cane tips shriveled, blackened, and dusted with pale morning frost rime after a late freeze, in a quiet snow-dusted Midwest American backyard garden beside a weathered wooden fence in crisp winter morning light. 100mm macro lens, f/8, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "frost",
+   "claim": "C07 C26",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "lock": "REAL",
+   "files": [
+    "108-08.mp4",
+    "108-08-2.mp4"
+   ]
+  },
+  {
+   "id": "108-09",
+   "t": "V",
+   "a": "With red raspberries, winter dieback's common enough that spring starts with pruners in your hand,",
+   "show": "tay đeo găng da dùng kéo cắt tỉa bỏ 1/4 đầu cành mâm xôi chết lạnh mùa xuân",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Close-up of an older American gardener's hands wearing worn tan leather gardening gloves and a muted plaid flannel cuff using sharp bypass hand pruners to cleanly snip dead brown winter-injured tips off thorny raspberry canes in crisp spring morning light, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 50mm lens, f/4, locked camera with gentle hand motion. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "prune",
+   "claim": "C07",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "foley": [
+    "snap"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-09.mp4",
+    "108-09-2.mp4"
+   ]
+  },
+  {
+   "id": "108-10",
+   "t": "V",
+   "a": "Honeyberry's tough as nails in Zone Two winters where unprotected raspberry tips die back.",
+   "show": "bụi honeyberry vững chãi giữa sân vườn phủ tuyết trắng mùa đông Zone 2",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. A sturdy dormant deciduous honeyberry shrub standing unharmed in deep white snow beside a wooden fence under clear winter daylight, light snow drifting gently, in a quiet snow-dusted Midwest American backyard garden beside a weathered wooden fence in crisp winter morning light. 35mm lens, f/5.6, slow horizontal slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "frost",
+   "claim": "C01 C07 C18",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "text": "NDSU · UTAH STATE EXT.",
+   "num_ok": true,
+   "files": [
+    "108-10.mp4"
+   ]
+  },
+  {
+   "id": "108-11",
+   "t": "V",
+   "a": "Winter cold down to forty below zero doesn't faze the wood, and those early blossoms",
+   "show": "cận cảnh hoa ống màu vàng kem của honeyberry nở tươi giữa sương muối 17–20°F",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Macro close-up of a honeyberry (Lonicera caerulea) branch in early spring with pale creamy-yellow tubular paired blossoms opening through light morning frost crystals with crisp white frost crystals on surrounding twig bark while the delicate creamy-yellow flowers stay firm and healthy in early spring sun. 100mm macro lens, f/8, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "bloom",
+   "claim": "C01 C02",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "BLOSSOMS: 17-20 F",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-11.mp4",
+    "108-11-2.mp4"
+   ]
+  },
+  {
+   "id": "108-12",
+   "t": "S",
+   "a": "Because they bloom while winter's barely gone, a late snap won't wipe out your June crop.",
+   "show": "hoa cây ăn quả nở sớm trong nắng xuân dịu ngoài vườn",
+   "q": [
+    "spring fruit tree blossoms early morning frost",
+    "delicate white yellow spring blossoms branch"
+   ],
+   "alt": "108-11",
+   "topic": "bloom",
+   "claim": "C02 C10",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-13",
+   "t": "G",
+   "a": "Before you buy, run a quick two-minute zone check tonight",
+   "show": "thẻ ACTION_TIP: dải USDA Zones 2–6 ngọt nhất cho Honeyberry",
+   "card": {
+    "kind": "zones",
+    "hi": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "title": "SWEET SPOT: ZONES 2-6",
+    "sub": "Check your USDA Zone tonight (2-minute free check)"
+   },
+   "claim": "C18",
+   "hold": 8.5,
+   "amb": "kitchen_spring",
+   "topic": "frost"
+  },
+  {
+   "id": "108-14",
+   "t": "S",
+   "a": "Round One's honeyberry's: one to nothing.",
+   "show": "chùm quả mọng xanh đậm chín sớm trong vườn nắng nhẹ",
+   "q": [
+    "dark blue berries bush garden morning",
+    "fresh berries growing garden sunlight"
+   ],
+   "alt": "108-04",
+   "topic": "honey",
+   "claim": "C01",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "SCORE: 1 - 0 HONEYBERRY",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-15",
+   "t": "V",
+   "a": "Surviving winter's only half the job — the chore that wears folks out happens in summer,",
+   "show": "chồi rễ mâm xôi đỏ mọc lan chằng chịt xâm lấn sang bãi cỏ xanh sân sau",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Low-angle backyard view of unruly green thorny red raspberry root-sucker shoots popping up across a neat green grass lawn several feet outside a berry border, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 35mm lens, f/5.6, slow lateral slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "sucker",
+   "claim": "C06",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-15.mp4",
+    "108-15-2.mp4",
+    "108-15-3.mp4",
+    "108-15-4.mp4"
+   ]
+  },
+  {
+   "id": "108-16",
+   "t": "V",
+   "a": "You've gotta confine red raspberries to a one- to two-foot-wide hedgerow,",
+   "show": "tay ấn xẻng thép xắn thẳng xuống đất cắt chặn chồi rễ mâm xôi lan ra cỏ",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Low close-up of an older American gardener's hands wearing worn tan leather gardening gloves and a muted plaid flannel cuff pushing a steel garden spade vertically into the turf edge beside a raspberry bed to slice wandering underground root suckers cleanly, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 50mm lens, f/4, steady camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "sucker",
+   "claim": "C06",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "foley": [
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-16.mp4",
+    "108-16-2.mp4"
+   ]
+  },
+  {
+   "id": "108-17",
+   "t": "V",
+   "a": "Plus, raspberry canes only live two years. With regular summer raspberries,",
+   "show": "tay đeo găng cắt sát gốc cành mâm xôi năm 2 đã khô nâu và gom bó ra ngoài",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Close-up of an older American gardener's hands wearing worn tan leather gardening gloves and a muted plaid flannel cuff using loppers to cut dry brown spent second-year raspberry floricanes cleanly at ground level beside fresh green first-year primocanes, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 50mm lens, f/4, steady camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "prune",
+   "claim": "C06 C07",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "foley": [
+    "snap"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-17.mp4",
+    "108-17-2.mp4",
+    "108-17-3.mp4"
+   ]
+  },
+  {
+   "id": "108-18",
+   "t": "V",
+   "a": "Honeyberry doesn't creep into your grass at all — its crown stays put without underground runners.",
+   "show": "gốc bụi honeyberry gọn gàng sạch sẽ trên nền vỏ gỗ tối màu, 0 chồi rễ lan ra bãi cỏ kế bên",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Low-angle clean shot of a single tidy compact a honeyberry (haskap, Lonicera caerulea) shrub bearing clusters of distinctive ELONGATED OVAL dark navy-blue berries with soft dusty bloom (oblong tubular shape, strictly NOT round blueberries and NOT red berries) and rich crimson-purple flesh when halved base anchored neatly in dark brown wood-chip mulch right next to clean unbroken green grass with zero stray suckers anywhere, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 35mm lens, f/5.6, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "honey",
+   "claim": "C05",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "ZERO UNDERGROUND RUNNERS",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-18.mp4"
+   ]
+  },
+  {
+   "id": "108-19",
+   "t": "V",
+   "a": "The bushes stay in a tidy clump roughly four to six feet tall and wide,",
+   "show": "tay cầm kéo tỉa nhẹ 1 cành khô nhỏ trên bụi honeyberry gọn 4–6 ft",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Close-up of an older American gardener's weathered hands wearing a muted dark plaid flannel shirt cuff and canvas chore-coat sleeve, short clean nails, light garden soil on fingertips holding clean bypass pruners, making a single light snip on one small dead crossing twig inside a tidy compact honeyberry shrub, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 85mm lens, f/5.6, steady camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "prune",
+   "claim": "C03 C05",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "foley": [
+    "snap"
+   ],
+   "amb": "kitchen_spring",
+   "files": [
+    "108-19.mp4",
+    "108-19-2.mp4",
+    "108-19-3.mp4"
+   ]
+  },
+  {
+   "id": "108-20",
+   "t": "G",
+   "a": "Look at the bang for your buck, too. A single bush can produce for up to thirty years",
+   "show": "thẻ S3 quy đổi 30–50 năm, năng suất 5–15 lb/cây và giá cặp 2 cây $26–$60",
+   "card": {
+    "kind": "table",
+    "title": "LONG-TERM BERRY VALUE",
+    "rows": [
+     [
+      "LIFESPAN",
+      "30-50 YEARS (COLD ZONES)"
+     ],
+     [
+      "MATURE YIELD",
+      "5-15 LBS / BUSH / YEAR"
+     ],
+     [
+      "STARTER PAIR",
+      "$26-$60 (ONE GREEN WORLD)"
+     ],
+     [
+      "PRUNING",
+      "MINIMAL FIRST 3-4 YRS"
+     ]
+    ]
+   },
+   "claim": "C03 C04 C08 C09",
+   "amb": "kitchen_spring",
+   "topic": "harvest",
+   "hold": 10.4
+  },
+  {
+   "id": "108-21",
+   "t": "S",
+   "a": "Mature shrubs yield five to fifteen pounds of fruit a year.",
+   "show": "rổ mây đựng đầy quả mọng tươi thu hoạch ngoài vườn nhà",
+   "q": [
+    "harvesting fresh berries basket garden",
+    "wooden bowl fresh dark berries garden table"
+   ],
+   "alt": "108-04",
+   "topic": "harvest",
+   "claim": "C08",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-22",
+   "t": "S",
+   "a": "Before we move on, what USDA zone are you gardening in,",
+   "show": "sân vườn gia đình Mỹ thanh bình có luống quả và bãi cỏ xanh dưới nắng dịu",
+   "q": [
+    "american backyard garden sunlit lawn fence",
+    "home vegetable berry garden path morning"
+   ],
+   "alt": "108-18",
+   "topic": "yard",
+   "claim": "C06 C18",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "SCORE: 2 - 0 HONEYBERRY",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-23",
+   "t": "S",
+   "a": "Zero lawn runners and light pruning sound easy, yet the biggest calendar advantage",
+   "show": "luống dâu tây xanh đang mới bắt đầu ra quả đầu tháng 6",
+   "q": [
+    "green strawberries ripening garden june",
+    "strawberry plants backyard garden spring"
+   ],
+   "alt": "108-24",
+   "topic": "straw",
+   "claim": "C10",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-24",
+   "t": "V",
+   "a": "Honeyberries ripen in early to mid-June, usually right before strawberries start producing.",
+   "show": "tay hái những quả honeyberry xanh đậm thuôn dài chín sớm đầu tháng 6 trong nắng sớm",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Close-up of an older American gardener's weathered hands wearing a muted dark plaid flannel shirt cuff and canvas chore-coat sleeve, short clean nails, light garden soil on fingertips gently picking plump elongated dark-blue honeyberries off a leafy branch into a small rustic berry basket in crisp early-June morning sunlight, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 85mm lens, f/5.6, gentle hand motion. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "honey",
+   "claim": "C10",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "T1 @TAY_B",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-24.mp4",
+    "108-24-2.mp4"
+   ]
+  },
+  {
+   "id": "108-25",
+   "t": "G",
+   "a": "Now, you'll hear online videos claim some hidden ban kept honeyberries",
+   "show": "thẻ timeline S2 lịch sử thật Bắc Mỹ (Ainu → 1990s Maxine Thompson → 25 năm Bob Bors → 2024)",
+   "card": {
+    "kind": "table",
+    "title": "WHY NOBODY STOCKS THEM",
+    "rows": [
+     [
+      "ORIGIN",
+      "AINU PEOPLE (HASKAP)"
+     ],
+     [
+      "MID-1990S",
+      "DR. MAXINE THOMPSON (US)"
+     ],
+     [
+      "TO 2024",
+      "25 YRS · UNIV. OF SASK."
+     ],
+     [
+      "GROCERY ISSUE",
+      "THIN SKINS (NO SHIPPING)"
+     ]
+    ]
+   },
+   "claim": "C11 C12",
+   "amb": "kitchen_spring",
+   "topic": "farm",
+   "hold": 20.0
+  },
+  {
+   "id": "108-26",
+   "t": "S",
+   "a": "helping Canada grow over three thousand acres.",
+   "show": "hàng bụi cây ăn quả thẳng tắp trên nông trại phương Bắc rộng lớn",
+   "q": [
+    "berry farm rows agriculture northern field",
+    "fruit orchard rows aerial farm morning"
+   ],
+   "alt": "108-24",
+   "topic": "farm",
+   "claim": "C11",
+   "set": "SET_ROW",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-27",
+   "t": "V",
+   "a": "Here's why you still won't find fresh clamshells at the supermarket. Honeyberries have fairly thin skins.",
+   "show": "cận cảnh macro quả honeyberry vỏ mỏng bóng mịn mọng nước trên lòng bàn tay",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Macro close-up of an older American gardener's weathered hands wearing a muted dark plaid flannel shirt cuff and canvas chore-coat sleeve, short clean nails, light garden soil on fingertips gently cradling three ripe elongated dark-blue honeyberries, one lightly pressed to show its delicate thin skin and juicy deep ruby-purple pulp, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 100mm macro lens, f/8, steady camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "skin",
+   "claim": "C12",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-27.mp4",
+    "108-27-2.mp4"
+   ]
+  },
+  {
+   "id": "108-28",
+   "t": "S",
+   "a": "Commercial farms freeze most of the crop instead.",
+   "show": "quả mọng xanh tím đông lạnh phủ lớp tuyết mỏng sạch sẽ",
+   "q": [
+    "frozen dark berries frost closeup bowl",
+    "blue berries frost cold kitchen bowl"
+   ],
+   "alt": "108-27",
+   "topic": "frozen",
+   "claim": "C12",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-29",
+   "t": "V",
+   "a": "What about bugs? Early June ripening means early types often finish before midsummer spotted wing fruit flies",
+   "show": "cận cảnh quả mâm xôi đỏ chín mềm giữa mùa hè và bụi honeyberry chín sạch đầu tháng 6",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Close-up of soft overripe red raspberries on thorny summer canes in warm July sun beside a clean early-season garden path, subtle breeze moving foliage, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 85mm lens, f/5.6, slow slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pest",
+   "claim": "C10 C12",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "UMN EXTENSION · 2025",
+   "num_ok": true,
+   "amb": "kitchen_spring",
+   "files": [
+    "108-29.mp4",
+    "108-29-2.mp4",
+    "108-29-3.mp4",
+    "108-29-4.mp4"
+   ]
+  },
+  {
+   "id": "108-30",
+   "t": "V",
+   "a": "Powdery mildew can dust leaves late in summer too, though it seldom touches the berries",
+   "show": "lá bụi quả cuối hè có vài vệt phấn trắng nhẹ trên mặt lá sau khi đã thu hoạch xong quả",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Close-up of mature green shrub leaves in late August sunlight showing a faint white dusty powdery mildew patch on upper leaf surfaces with empty picked berry stems, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 100mm macro lens, f/8, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "mildew",
+   "claim": "C25",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "SCORE: 3 - 0 HONEYBERRY",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-30.mp4",
+    "108-30-3.mp4"
+   ]
+  },
+  {
+   "id": "108-31",
+   "t": "V",
+   "a": "Three to nothing already — and Round Four's all about the soggy-soil root rot",
+   "show": "đất vườn sũng nước đọng vũng quanh gốc hàng mâm xôi đỏ kém thoát nước",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Low outdoor shot of heavy wet mud and standing rainwater pooling around the base of a red raspberry row after heavy rain, soil dark and waterlogged, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 35mm lens, f/5.6, slow slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "rot",
+   "claim": "C14",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "foley": [
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-31.mp4",
+    "108-31-2.mp4"
+   ]
+  },
+  {
+   "id": "108-32",
+   "t": "V",
+   "a": "In wet, slow-draining soil, a water mold called Phytophthora attacks the roots.",
+   "show": "cành mâm xôi năm 1 héo rũ gục ngọn và mép lá vàng cháy do thối rễ Phytophthora",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Close-up of drooping first-year red raspberry primocanes with wilted bent shoot tips and leaves yellowing and scorching brown along their edges in wet garden soil, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 85mm lens, f/5.6, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "rot",
+   "claim": "C07 C14",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "PHYTOPHTHORA ROOT ROT · UC IPM",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-32.mp4",
+    "108-32-2.mp4",
+    "108-32-3.mp4",
+    "108-32-4.mp4"
+   ]
+  },
+  {
+   "id": "108-33",
+   "t": "V",
+   "a": "Honeyberry's far less picky. Its wild ancestors grow along riverbeds and damp ground,",
+   "show": "bụi honeyberry xanh tốt mọc khỏe trên nền đất vườn ẩm ven rìa suối/vườn đất kiềm",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. A vigorous leafy honeyberry shrub thriving in rich damp dark garden loam near mossy stones beside a natural garden edge, dappled sunlight on lush green foliage, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 35mm lens, f/5.6, slow horizontal slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "soil",
+   "claim": "C13",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-33.mp4"
+   ]
+  },
+  {
+   "id": "108-34",
+   "t": "G",
+   "a": "and it handles alkaline soil with a pH up to seven point seven",
+   "show": "thẻ so sánh đất: Honeyberry pH tới 8.0 vs Mâm xôi nhạy đất úng",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "HONEYBERRY SOIL pH",
+      "UP TO 7.7 - 8.0"
+     ],
+     [
+      "RASPBERRY RISK",
+      "WET ROOT ROT"
+     ]
+    ]
+   },
+   "claim": "C13 C14",
+   "hold": 7.0,
+   "amb": "kitchen_spring",
+   "topic": "soil"
+  },
+  {
+   "id": "108-35",
+   "t": "S",
+   "a": "Still, don't let it sit bone-dry in summer — deep water every five to seven days",
+   "show": "tưới nước sâu vào gốc bụi cây ăn quả vườn nhà ngày hè nắng ráo",
+   "q": [
+    "watering garden bush soil hose summer",
+    "deep watering backyard shrub mulch"
+   ],
+   "alt": "108-33",
+   "topic": "water",
+   "claim": "C20",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "foley": [
+    "pour"
+   ],
+   "text": "SCORE: 4 - 0 HONEYBERRY",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-36",
+   "t": "V",
+   "a": "Four to nothing looks like a blowout — until you hit the one mistake",
+   "show": "chùm quả honeyberry tuần 5 vỏ đã xanh tím đậm nhưng bên trong vẫn hơi xanh chua",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Macro close-up of a honeyberry branch at week five with elongated berries fully dark blue on the outside, still firm on the twig in bright morning light, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 100mm macro lens, f/8, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "trap",
+   "claim": "C15",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-36.mp4",
+    "108-36-2.mp4"
+   ]
+  },
+  {
+   "id": "108-37",
+   "t": "S",
+   "a": "Round Five is where raspberries finally get on the scoreboard, and it's all about flavor",
+   "show": "cận cảnh những quả mâm xôi đỏ chín mọng tươi ngon trên cành",
+   "q": [
+    "ripe red raspberries bush closeup sunlight",
+    "fresh red raspberries picking garden"
+   ],
+   "alt": "108-01",
+   "topic": "rasp",
+   "claim": "C06",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-38",
+   "t": "V",
+   "a": "Honeyberry plays a trick on your eyes. Four weeks after blooming,",
+   "show": "cận cảnh 2 quả honeyberry cắt đôi đặt cạnh nhau: trái tuần 5 ruột xanh nhạt chua, phải tuần 7 ruột tím đỏ ngọt",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Macro tabletop comparison on a weathered cedar board on a weathered wooden potting bench inside an American backyard garden shed with soft window daylight: left side shows a halved elongated dark-blue honeyberry with pale greenish-white unripe center flesh; right side shows a fully ripe halved honeyberry with deep saturated crimson-purple juicy flesh throughout. 100mm macro lens, f/8, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "trap",
+   "claim": "C15",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-38.mp4",
+    "108-38-2.mp4",
+    "108-38-3.mp4"
+   ]
+  },
+  {
+   "id": "108-39",
+   "t": "G",
+   "a": "Here's where the harvest timing splits.",
+   "show": "bảng bất đồng D2 (CITE_ZONE 1): USask 1–2 tuần vs UMN ~2 tuần vs NDSU 2–3 tuần & 15 Brix",
+   "card": {
+    "kind": "table",
+    "title": "WAIT AFTER TURNING BLUE",
+    "rows": [
+     [
+      "UNIV. OF SASK.",
+      "WEEK 6-7 (+1-2 WKS)"
+     ],
+     [
+      "UMN EXTENSION",
+      "~2 WEEKS (WEATHER)"
+     ],
+     [
+      "NDSU EXT.",
+      "2-3 FULL WEEKS"
+     ],
+     [
+      "MONTANA STATE",
+      "15 BRIX · TASTE FIRST"
+     ]
+    ]
+   },
+   "claim": "C15 C26",
+   "amb": "kitchen_spring",
+   "topic": "trap",
+   "hold": 20.0
+  },
+  {
+   "id": "108-40",
+   "t": "V",
+   "a": "Montana State's Zach Miller points to fifteen degrees Brix as the sweet spot",
+   "show": "tay ngắt thử đúng 1 quả honeyberry chín mọng tách đôi kiểm tra ruột tím trước khi hái cả bụi",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Close-up of an older American gardener's weathered hands wearing a muted dark plaid flannel shirt cuff and canvas chore-coat sleeve, short clean nails, light garden soil on fingertips gently pinching one plump elongated dark-blue honeyberry off a branch and splitting it open between thumb and forefinger to inspect deep purple-red juice inside, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 100mm macro lens, f/8, steady camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "taste",
+   "claim": "C15",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "foley": [
+    "snap"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-40.mp4",
+    "108-40-2.mp4",
+    "108-40-3.mp4"
+   ]
+  },
+  {
+   "id": "108-41",
+   "t": "V",
+   "a": "Older Russian varieties can taste small and tart, whereas newer Canadian releases changed everything.",
+   "show": "so sánh trên bàn gỗ: nhóm quả giống Nga nhỏ hơn (trái) vs quả Boreal Blizzard & Aurora to dài gấp 2–3 lần (phải)",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Top-down flat-lay macro on a clean rustic wooden board on a weathered wooden potting bench inside an American backyard garden shed with soft window daylight: on the left, a small cluster of narrow petite dark-blue honeyberries; on the right, noticeably large plump elongated Boreal Blizzard and Aurora honeyberries two to three times bigger and heavier. 85mm lens, f/8, locked top-down. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "cultivar",
+   "claim": "C16 C20",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "AURORA: HALF THE ACID",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-41.mp4",
+    "108-41-2.mp4",
+    "108-41-3.mp4"
+   ]
+  },
+  {
+   "id": "108-42",
+   "t": "S",
+   "a": "like a mix of blueberry, raspberry, and black currant.",
+   "show": "đĩa quả mọng tươi việt quất, mâm xôi và lý chua đen dưới nắng ấm",
+   "q": [
+    "blueberries raspberries black currants bowl",
+    "fresh summer mixed berries wooden table"
+   ],
+   "alt": "108-41",
+   "topic": "mix",
+   "claim": "C20",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-43",
+   "t": "G",
+   "a": "Even so, honeyberry's tricky wait shows why red raspberries earn Round Five",
+   "show": "thẻ điểm số Round 5: Mâm xôi gỡ 1 điểm (4–1)",
+   "card": {
+    "kind": "notice",
+    "title": "ROUND FIVE: FLAVOR & TIMING",
+    "big": "SCORE: 4 - 1",
+    "small": "Red raspberries earn their first point"
+   },
+   "claim": "C15",
+   "hold": 5.5,
+   "amb": "kitchen_spring",
+   "topic": "rasp"
+  },
+  {
+   "id": "108-44",
+   "t": "S",
+   "a": "Now raspberries are on the board, and if you only buy one honeyberry bush,",
+   "show": "cành mâm xôi đỏ sai quả chín đỏ ngay mùa thu năm đầu",
+   "q": [
+    "red raspberry bush autumn harvest garden",
+    "ripe raspberries garden vine sunlight"
+   ],
+   "alt": "108-01",
+   "topic": "rasp",
+   "claim": "C07",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_fall"
+  },
+  {
+   "id": "108-45",
+   "t": "V",
+   "a": "There aren't separate male and female bushes, so both plants bear fruit",
+   "show": "ong nghệ lông vàng đen thụ phấn trên hoa vàng kem của honeyberry trong tiết xuân mát",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Macro close-up of a fuzzy bumblebee visiting pale creamy-yellow tubular honeyberry blossoms on an early spring branch in cool crisp daylight, wings gently fluttering. 100mm macro lens, f/8, locked camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "bee",
+   "claim": "C17",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-45.mp4",
+    "108-45-2.mp4",
+    "108-45-3.mp4"
+   ]
+  },
+  {
+   "id": "108-46",
+   "t": "S",
+   "a": "Breeders group 'em into five bloom windows roughly five days apart,",
+   "show": "ong nghệ bay chuyển hoa giữa hai bụi cây mùa xuân ngoài vườn",
+   "q": [
+    "bumblebee pollinating spring blossoms garden",
+    "bee flower pollination backyard spring"
+   ],
+   "alt": "108-45",
+   "topic": "bee",
+   "claim": "C17",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-47",
+   "t": "G",
+   "a": "If two cultivars miss each other's bloom window, spring bumblebees can't bridge that gap",
+   "show": "bảng ghép cặp thụ phấn USask Table 1 (Aurora+Honey Bee ✅ · Beast+Blizzard/Beauty ✅ · Aurora+Blizzard ❌)",
+   "card": {
+    "kind": "table",
+    "title": "HONEYBERRY PAIRING SHEET",
+    "rows": [
+     [
+      "EARLY / MID",
+      "AURORA + HONEY BEE (GOOD)"
+     ],
+     [
+      "LATE PAIR 1",
+      "BOREAL BEAST + BLIZZARD"
+     ],
+     [
+      "LATE PAIR 2",
+      "BOREAL BEAST + BEAUTY"
+     ],
+     [
+      "AVOID PAIR",
+      "AURORA + BLIZZARD / BEAUTY"
+     ]
+    ]
+   },
+   "claim": "C17",
+   "amb": "kitchen_spring",
+   "topic": "bee",
+   "hold": 24.0
+  },
+  {
+   "id": "108-48",
+   "t": "V",
+   "a": "Add the wait: honeyberry usually gives just a handful early on and ramps up in year three or four.",
+   "show": "hai bụi honeyberry non trồng cách nhau gọn gàng trên luống phủ vỏ gỗ có vài chùm quả bói",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Medium outdoor shot of two young thriving honeyberry bushes planted neatly side by side in a dark wood-chip mulched backyard border, showing a small early handful of dark-blue berries on young branches, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 35mm lens, f/5.6, slow horizontal slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pair",
+   "claim": "C08 C17",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "SCORE: 4 - 2",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-48.mp4",
+    "108-48-2.mp4",
+    "108-48-3.mp4"
+   ]
+  },
+  {
+   "id": "108-49",
+   "t": "G",
+   "a": "So the score's four to two for honeyberry — and Round Seven doesn't add a point at all.",
+   "show": "thẻ CITE_ZONE 2 bất đồng vùng ấm D1: Iowa/UW Zone 6 · UMN Zone 7 · USU cháy lá trên Zone 6 · Bors Zone 5",
+   "card": {
+    "kind": "table",
+    "title": "HEAT LIMIT: SOURCES SPLIT",
+    "rows": [
+     [
+      "IOWA / UW-MADISON",
+      "ZONES 2-6"
+     ],
+     [
+      "UMN EXT. (2025)",
+      "ZONES 2-7 (DIPS WARM)"
+     ],
+     [
+      "UTAH STATE EXT.",
+      "SCORCHES PAST ZONE 6"
+     ],
+     [
+      "DR. BOB BORS",
+      "HIT-OR-MISS PAST ZONE 5"
+     ]
+    ]
+   },
+   "claim": "C18",
+   "amb": "kitchen_spring",
+   "topic": "yard",
+   "hold": 22.0
+  },
+  {
+   "id": "108-50",
+   "t": "V",
+   "a": "So if you're gardening in hot Zone Eight-B Texas — a question a commenter asked",
+   "show": "bụi cây sân vườn nắng gắt mùa hè miền Nam bị cháy xém mép lá vì quá nóng",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Outdoor shot of a garden shrub in intense bright southern summer sun with crisp brown sun-scorched leaf margins and dry baked soil around the base, heat shimmer aesthetic. 50mm lens, f/5.6, slow push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "heat",
+   "claim": "C18 C26",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-50.mp4",
+    "108-50-2.mp4"
+   ]
+  },
+  {
+   "id": "108-51",
+   "t": "S",
+   "a": "Second, birds are non-negotiable. Deer usually leave honeyberry leaves alone,",
+   "show": "chim vườn đậu trên cành cây tìm ăn quả mọng chín mùa hè",
+   "q": [
+    "garden bird eating berries branch backyard",
+    "songbird perched berry bush summer"
+   ],
+   "alt": "108-52",
+   "topic": "bird",
+   "claim": "C19",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_spring"
+  },
+  {
+   "id": "108-52",
+   "t": "V",
+   "a": "Drape bird netting in late May or early June so they don't strip your crop",
+   "show": "tay phủ tấm lưới chống chim mỏng nhẹ phủ kín bụi honeyberry đang chớm đổi màu quả",
+   "p": "Tight framing: ONLY the hands and forearms are in frame — no head, no face, no person's torso ever enters the shot; the camera stays locked low and never tilts up or pulls back. Medium close-up of an older American gardener's weathered hands wearing a muted dark plaid flannel shirt cuff and canvas chore-coat sleeve, short clean nails, light garden soil on fingertips gently draping fine black garden bird netting over a leafy honeyberry shrub bearing developing dark-blue berries in late May sunlight, securing edges cleanly, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 50mm lens, f/4, steady camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "net",
+   "claim": "C19",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_B",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-52.mp4"
+   ]
+  },
+  {
+   "id": "108-53",
+   "t": "V",
+   "a": "Third, a plain safety check. Minnesota's agriculture department evaluated honeyberry",
+   "show": "cành mâm xôi Nhật xâm lấn thân gai đỏ mọc lan dày ngoài bìa rừng (nhắc lý do loại bỏ)",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Medium shot of overgrown wild wild invasive Japanese wineberry (Rubus phoenicolasius) arching canes covered in dense reddish bristly hairs and shiny red-orange berries in an overgrown thicket tangling across woodland brush, dense reddish-hairy canes spreading rapidly in dappled shade. 35mm lens, f/5.6, slow slider. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "wine",
+   "claim": "C21 C22",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "MDA: NOT INVASIVE · WINEBERRY: 16 STATES",
+   "num_ok": true,
+   "amb": "kitchen_spring",
+   "files": [
+    "108-53.mp4",
+    "108-53-2.mp4",
+    "108-53-3.mp4",
+    "108-53-4.mp4"
+   ]
+  },
+  {
+   "id": "108-54",
+   "t": "V",
+   "a": "Just remember honeyberry shares the Lonicera genus with invasive ornamental bush honeysuckles",
+   "show": "CẢNH BÁO YMYL: cận cảnh quả tròn đỏ/cam 1/4 inch của kim ngân bụi dại Amur/Tatarian (tuyệt đối không người/thú cưng chạm vào)",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Strict botanical reference macro of an invasive wild bush honeysuckle (Lonicera maackii) thicket branch loaded with small glossy quarter-inch round bright red and orange berries growing wild along a fence line — bright small round red and orange berries clearly different from elongated blue honeyberries, overcast daylight. 100mm macro lens, f/8, locked camera. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "toxic",
+   "claim": "C23 C24",
+   "set": "SET_YARD",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "DO NOT EAT WILD RED/ORANGE BERRIES",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-54.mp4",
+    "108-54-2.mp4",
+    "108-54-3.mp4"
+   ]
+  },
+  {
+   "id": "108-55",
+   "t": "G",
+   "a": "Since there isn't ASPCA pet data for honeyberry itself,",
+   "show": "thẻ cảnh báo an toàn YMYL: giữ trẻ em & thú cưng tránh quả kim ngân đỏ/cam, chỉ mua cây có nhãn Lonicera caerulea",
+   "card": {
+    "kind": "notice",
+    "title": "PLANT & PET SAFETY CHECK",
+    "big": "LONICERA CAERULEA ONLY",
+    "small": "Avoid wild red/orange berries · No ASPCA listing · Check local extension"
+   },
+   "claim": "C22 C23 C24",
+   "hold": 10.0,
+   "amb": "kitchen_spring",
+   "topic": "honey"
+  },
+  {
+   "id": "108-56",
+   "t": "V",
+   "a": "So in Zones Two through Six — and cool Zone Seven spots — honeyberry wins four to two:",
+   "show": "bụi honeyberry xanh mướt sai quả xanh đậm thuôn dài trong nắng chiều dịu sân sau Mỹ",
+   "p": "Still-life outdoor documentary scene with NO person at all: no people, no hands, no face. Warm golden-hour medium hero shot of a mature thriving a honeyberry (haskap, Lonicera caerulea) shrub bearing clusters of distinctive ELONGATED OVAL dark navy-blue berries with soft dusty bloom (oblong tubular shape, strictly NOT round blueberries and NOT red berries) and rich crimson-purple flesh when halved standing tidy and loaded with elongated dark-blue berries in a peaceful Midwest backyard garden, in a sunlit Midwest American backyard berry garden beside a weathered cedar fence and dark wood-chip mulch bed, natural overcast daylight. 50mm lens, f/4, slow gentle push-in. Natural color science, true-to-life greens, soft lifted shadows, 14 stops dynamic range, documentary realism, gentle natural wind or slow camera slider motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "honey",
+   "claim": "C17 C18",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "text": "FINAL SCORE: 4 - 2 (ZONES 2-6)",
+   "lock": "REAL",
+   "amb": "kitchen_spring",
+   "files": [
+    "108-56.mp4",
+    "108-56-2.mp4",
+    "108-56-3.mp4"
+   ]
+  },
+  {
+   "id": "108-57",
+   "t": "S",
+   "a": "Which berry wins in your yard? Tell me in the comments.",
+   "show": "rổ quả mọng tươi đặt trên bàn gỗ sân vườn nắng vàng ấm áp",
+   "q": [
+    "fresh berries wooden garden table golden hour",
+    "peaceful backyard garden sunset sunlight"
+   ],
+   "alt": "108-56",
+   "topic": "end",
+   "claim": "C08",
+   "set": "SET_YARD",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_spring"
+  }
+ ],
+ "topics": {
+  "rasp": [
+   "108-01",
+   "108-37",
+   "108-44"
+  ],
+  "wine": [
+   "108-03",
+   "108-53"
+  ],
+  "honey": [
+   "108-04",
+   "108-14",
+   "108-18",
+   "108-24",
+   "108-56"
+  ],
+  "lawn": [
+   "108-06"
+  ],
+  "frost": [
+   "108-07",
+   "108-08",
+   "108-10"
+  ],
+  "prune": [
+   "108-09",
+   "108-17",
+   "108-19"
+  ],
+  "bloom": [
+   "108-11",
+   "108-12"
+  ],
+  "sucker": [
+   "108-15",
+   "108-16"
+  ],
+  "harvest": [
+   "108-21"
+  ],
+  "yard": [
+   "108-22"
+  ],
+  "straw": [
+   "108-23"
+  ],
+  "farm": [
+   "108-26"
+  ],
+  "skin": [
+   "108-27"
+  ],
+  "frozen": [
+   "108-28"
+  ],
+  "pest": [
+   "108-29"
+  ],
+  "mildew": [
+   "108-30"
+  ],
+  "rot": [
+   "108-31",
+   "108-32"
+  ],
+  "soil": [
+   "108-33"
+  ],
+  "water": [
+   "108-35"
+  ],
+  "trap": [
+   "108-36",
+   "108-38"
+  ],
+  "taste": [
+   "108-40"
+  ],
+  "cultivar": [
+   "108-41"
+  ],
+  "mix": [
+   "108-42"
+  ],
+  "bee": [
+   "108-45",
+   "108-46"
+  ],
+  "pair": [
+   "108-48"
+  ],
+  "heat": [
+   "108-50"
+  ],
+  "bird": [
+   "108-51"
+  ],
+  "net": [
+   "108-52"
+  ],
+  "toxic": [
+   "108-54"
+  ],
+  "end": [
+   "108-57"
+  ]
+ },
+ "topic_fallback": {
+  "rasp": [
+   "sucker",
+   "prune",
+   "yard"
+  ],
+  "honey": [
+   "harvest",
+   "cultivar",
+   "pair",
+   "yard"
+  ],
+  "frost": [
+   "bloom",
+   "yard",
+   "honey"
+  ],
+  "bloom": [
+   "bee",
+   "frost",
+   "honey"
+  ],
+  "prune": [
+   "sucker",
+   "rasp",
+   "yard"
+  ],
+  "sucker": [
+   "prune",
+   "lawn",
+   "yard"
+  ],
+  "lawn": [
+   "yard",
+   "sucker"
+  ],
+  "harvest": [
+   "honey",
+   "mix",
+   "end"
+  ],
+  "yard": [
+   "lawn",
+   "honey",
+   "farm"
+  ],
+  "straw": [
+   "harvest",
+   "yard",
+   "honey"
+  ],
+  "farm": [
+   "yard",
+   "honey",
+   "harvest"
+  ],
+  "skin": [
+   "honey",
+   "frozen",
+   "harvest"
+  ],
+  "frozen": [
+   "harvest",
+   "honey",
+   "skin"
+  ],
+  "pest": [
+   "rasp",
+   "mildew",
+   "yard"
+  ],
+  "mildew": [
+   "pest",
+   "yard",
+   "soil"
+  ],
+  "rot": [
+   "soil",
+   "rasp",
+   "yard"
+  ],
+  "soil": [
+   "water",
+   "honey",
+   "yard"
+  ],
+  "water": [
+   "soil",
+   "yard",
+   "honey"
+  ],
+  "trap": [
+   "taste",
+   "cultivar",
+   "honey"
+  ],
+  "taste": [
+   "trap",
+   "cultivar",
+   "honey"
+  ],
+  "cultivar": [
+   "honey",
+   "harvest",
+   "trap"
+  ],
+  "mix": [
+   "harvest",
+   "honey",
+   "end"
+  ],
+  "bee": [
+   "bloom",
+   "pair",
+   "honey"
+  ],
+  "pair": [
+   "honey",
+   "yard",
+   "bee"
+  ],
+  "heat": [
+   "yard",
+   "soil",
+   "water"
+  ],
+  "bird": [
+   "net",
+   "honey",
+   "yard"
+  ],
+  "net": [
+   "bird",
+   "honey",
+   "yard"
+  ],
+  "end": [
+   "harvest",
+   "honey",
+   "yard"
+  ],
+  "wine": [
+   "yard"
+  ],
+  "toxic": [
+   "yard"
+  ]
+ },
+ "topic_last": [
+  "honey",
+  "yard",
+  "harvest",
+  "bloom"
+ ],
+ "no_borrow": [
+  "108-03",
+  "108-53",
+  "108-54"
+ ],
+ "rules": {
+  "max_uses_per_clip": 3,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (Muse 16:9 24fps AI video) + S (Pexels/Pixabay real stock) + G (chalkboard cards)",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (134.8 wpm · 859.7s)",
+  "an_toan": "no_borrow locks wineberry (108-03, 108-53) & toxic red bush honeysuckle (108-54); Altered Content = YES (L34); en-US only (L28)"
+ }
+}

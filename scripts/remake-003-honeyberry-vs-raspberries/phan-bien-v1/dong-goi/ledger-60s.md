@@ -1,0 +1,12 @@
+# Claim & Disagreement Ledger cho 60 giây đầu, Tiêu đề và Thumbnail
+- **C01 (A):** Winter temperatures of -40°F do not affect honeyberries; flowers withstand 17°F (NDSU Carrington REC).
+- **C02 (A):** Blossoms withstand hard spring frosts down to 19°F (Utah State Ext, peer-reviewed) / ~20°F (UW-Madison Ext 2025).
+- **C03 (A):** Deciduous cold-hardy shrub, lives up to 30 years, 4–6 ft tall/wide (Utah State Ext + Iowa State Ext).
+- **C04 (A):** Easy to grow and can live up to 50 years (UC Marin Master Gardeners 2022).
+- **C05 (A):** Bushes do not sucker; minimal pruning first 3–4 years (Utah State Ext). *(Ghi chú: không có gai như mâm xôi/wineberry — Illinois Ext C21 ghi wineberry có "thin, straight prickles".)*
+- **C07 (A):** Red raspberries suffer winter tip dieback; prune back to live wood or remove top 1/4 (Iowa State Ext).
+- **C18 (A):** Zones 2–6 (Iowa State/UW-Madison) · Zones 2–7 with decline warmer than 6–7 (UMN 2025) · scorch above Zone 6 (Utah State).
+- **C21 (A):** Japanese wineberry escaped in 24 states, formal invasive list in 16 states, regulated in 4 states (Univ. of Illinois Ext 2020).
+- **C22 (A):** MDA evaluation found no strong evidence honeyberries are an invasive threat to Minnesota ecology (UMN Ext 2025).
+- **Disagreement D3:** Tuổi thọ 30 năm (Utah State Ext) vs 50 năm (UC Marin Master Gardeners).
+- **Disagreement D1:** Ngưỡng vùng ấm Zone 5–6–7 (USask / Iowa State / UMN / Utah State).

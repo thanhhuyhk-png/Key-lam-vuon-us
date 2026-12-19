@@ -48,3 +48,11 @@ Khoá API (ElevenLabs, key4u, vidIQ, Goha) chỉ đọc từ `.env` / `~/.claude
 - **Thumbnail:** `thumbnail-a.jpg` / `thumbnail-b.jpg` (+ bản 200 px) ghép bằng `footage/thumb104.py` từ nền Muse `thumbnail-*-clean.png`.
 - **Mẹo Muse:** lệnh đầu tiên của mỗi đợt gọi song song hay báo HTTP 500 (không tạo job, không tốn lượt) → đặt một lệnh lấy ước tính miễn phí lên đầu đợt.
 - **Còn lại:** nghe kiểm tiếng nền/foley `_LIBRARY/sfx/` (hỏi user trước khi dùng earshot) → dựng lại có foley nếu muốn → duyệt → đăng (Test & Compare A vs B, title giữ nguyên). Chưa commit.
+
+## 7. CẬP NHẬT 13/12/2026 — `big-idea-107-low-light-plants-in-water` (Chi tiết ở `scripts/big-idea-107-low-light-plants-in-water/HANDOFF-107.md`)
+- **YouTube OAuth & ATS:** nâng cấp `tools/yt_analytics.py` (`whoami`, `auth`, `discover`), refresh baseline 13/12 (`median_5d_views=359`, AVD `30,0 %`, `cTuGnXMSdnw` #1 kéo chéo avg 528s) + `research/trend-ats/20261213/bao-cao-ats.md`.
+- **107 đã xong 100% tiền kỳ + giọng + stock + ảnh QC + thumbnail + bản dựng nháp:**
+  - Title chốt GATE [3] (R3): **`7 Low Light Indoor Plants in Water (No Soil, No Bugs)`** (53 ký tự) · Phần tiếp theo trực tiếp của `cTuGnXMSdnw`.
+  - `script.md` (1.905 từ · 7/7 `gate.py` PASS · 2 vòng phản biện độc lập 0 CHẶN · Hook 34/35 · Compliance Safety 10/10) · `prediction.md` · `seo-en.md` (CHỈ `en-US` L28, 11 chapter đồng bộ giọng thật `148,1 wpm`).
+  - Giọng ElevenLabs Quentin `voice/voice.mp3` (`785,3 s = 13:05`, `148,1 wpm`) · `video-map.json` (76 cảnh: 42 V · 20 S · 14 G, `garden_map.py check` PASS 0 cảnh báo) · 49 clip stock thật HD/4K (`_LIBRARY/_inbox/107/`) · 29 ảnh 16:9 đã QC 8/8 (`footage/plates/`) · `thumbnail-a.jpg` / `thumbnail-b.jpg` (+ `-200px.jpg`) · `build/final.mp4` (`293,8 MB` bản nháp ảnh chuyển động 24 fps) · `build/music.wav`.
+- **Điểm dừng bàn giao sang acc mới:** User chốt **Phương án A2** (render video AI thật từ Muse trên Goha dùng `khung_mo_dau=true` từ `footage/plates/`, đã đồng ý chạy trước 4 clip mẫu `107-01/03/07/12`) và yêu cầu **kiểm tra & fix lỗi `HTTP 500` trên Goha MCP** trước để dùng ổn định lâu dài. Đọc `scripts/big-idea-107-low-light-plants-in-water/HANDOFF-107.md` để tiếp nối ngay.

@@ -1,0 +1,7 @@
+# Gói từ khóa & Outlier (cho R3 đóng gói)
+- Title chốt: Growing Avocado From Seed: 4 Mistakes After It Sprouts (54 ký tự)
+- Title dự phòng B: How to Grow an Avocado Tree Indoors (4 Mistakes to Fix) (55 ký tự)
+- Title C: Growing Avocado From Seed: Why Leaf Tips Turn Brown (51 ký tự)
+- Keyword chính (vidIQ US): growing avocado from seed (3.728/th, comp 51, #4 YT_SEARCH kênh) · how to grow an avocado tree (4.445/th) · how to grow avocado (19.164/th) · how to plant avocado seed (13.671/th, comp 33)
+- Loại video: How-to / Problem-Fix (Phần tiếp theo trực tiếp của NmL--ywpKns 527K views)
+- Video ngoài kéo Suggested: The BEST Way To Grow Avocado From Seed (9.1M) · How to Grow an Avocado from Seed (2.2M) · How To Grow Avocados From A Store Bought Avocado Seed (1.8M)

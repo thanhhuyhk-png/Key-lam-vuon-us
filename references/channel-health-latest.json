@@ -1,29 +1,17 @@
 {
-  "fetched_at": "2026-11-30T15:39:29Z",
+  "fetched_at": "2026-12-16T01:53:14Z",
   "channel_slug": "garden-us-60k",
   "window": {
-    "start": "2026-10-05",
-    "end": "2026-11-30",
+    "start": "2026-10-21",
+    "end": "2026-12-16",
     "weeks": 8
   },
   "weekly_trend": [
     {
-      "week": "2026-W41",
-      "views": 22307,
-      "avd_pct": 28.9,
-      "avg_dur_s": 237
-    },
-    {
-      "week": "2026-W42",
-      "views": 19675,
-      "avd_pct": 29.8,
-      "avg_dur_s": 244
-    },
-    {
       "week": "2026-W43",
-      "views": 17302,
-      "avd_pct": 29.9,
-      "avg_dur_s": 252
+      "views": 12366,
+      "avd_pct": 30.1,
+      "avg_dur_s": 253
     },
     {
       "week": "2026-W44",
@@ -51,135 +39,141 @@
     },
     {
       "week": "2026-W48",
-      "views": 9270,
-      "avd_pct": 29.0,
+      "views": 13690,
+      "avd_pct": 28.8,
       "avg_dur_s": 232
+    },
+    {
+      "week": "2026-W49",
+      "views": 12126,
+      "avd_pct": 30.1,
+      "avg_dur_s": 242
+    },
+    {
+      "week": "2026-W50",
+      "views": 8925,
+      "avd_pct": 30.3,
+      "avg_dur_s": 244
     }
   ],
   "avd_trend": {
-    "current": 29.0,
+    "current": 30.3,
     "median_prior_weeks": 29.3,
-    "delta_pts": -0.3,
-    "direction": "flat"
+    "delta_pts": 1.0,
+    "direction": "up"
   },
-  "watch_budget_s": 240,
+  "watch_budget_s": 241,
   "traffic_mix": {
     "current_28d": {
-      "browse": 71.1,
-      "suggested": 12.6,
-      "search": 10.2,
+      "browse": 70.5,
+      "suggested": 11.6,
+      "search": 12.6,
       "shorts": 0.0,
-      "external": 4.7,
+      "external": 3.7,
       "playlist": 0.4,
-      "notification": 0.3,
-      "other": 0.7
+      "notification": 0.5,
+      "other": 0.6
     },
     "previous_28d": {
-      "browse": 68.7,
-      "suggested": 15.1,
-      "search": 9.8,
+      "browse": 70.6,
+      "suggested": 13.4,
+      "search": 9.9,
       "shorts": 0.0,
-      "external": 5.2,
+      "external": 4.9,
       "playlist": 0.4,
-      "notification": 0.3,
-      "other": 0.5
+      "notification": 0.2,
+      "other": 0.6
     },
     "delta_pts": {
-      "browse": 2.4,
-      "suggested": -2.5,
-      "search": 0.4,
+      "browse": -0.1,
+      "suggested": -1.8,
+      "search": 2.7,
       "shorts": 0.0,
-      "external": -0.5,
+      "external": -1.2,
       "playlist": 0.0,
-      "notification": 0.0,
-      "other": 0.2
+      "notification": 0.3,
+      "other": 0.0
     }
   },
   "outliers": {
     "scope": "long-form only",
-    "median_views": 345,
-    "count_3x": 10,
-    "total": 50,
-    "ratio_3x_pct": 20.0,
+    "median_views": 502,
+    "count_3x": 8,
+    "total": 29,
+    "ratio_3x_pct": 27.6,
     "top": [
       {
         "title": "5 Secrets to Growing Aloe Vera FAST and EASY",
-        "views": 44210,
-        "avd_pct": 25.6,
+        "views": 34625,
+        "avd_pct": 25.8,
         "duration_s": 977,
-        "multiple": 128.1
+        "multiple": 69.0
       },
       {
         "title": "Grow Avocado From Seed - The Lazy Way That Actually Works",
-        "views": 32602,
-        "avd_pct": 32.0,
+        "views": 29211,
+        "avd_pct": 31.9,
         "duration_s": 699,
-        "multiple": 94.5
+        "multiple": 58.2
       },
       {
         "title": "Stop Rooting Cuttings in Water! Use This Instead (50 Plants ",
-        "views": 12901,
-        "avd_pct": 33.8,
+        "views": 12167,
+        "avd_pct": 33.6,
         "duration_s": 684,
-        "multiple": 37.4
+        "multiple": 24.2
       },
       {
         "title": "I STOPPED Watering My Lemon Tree - What Happened in Week 4 S",
-        "views": 10357,
-        "avd_pct": 27.6,
+        "views": 9005,
+        "avd_pct": 28.2,
         "duration_s": 1088,
-        "multiple": 30.0
+        "multiple": 17.9
       },
       {
         "title": "7 Cheap Root Cellar Ideas That Keep Vegetables Fresh ALL WIN",
-        "views": 6065,
-        "avd_pct": 32.6,
+        "views": 5515,
+        "avd_pct": 32.0,
         "duration_s": 703,
-        "multiple": 17.6
+        "multiple": 11.0
       }
     ]
   },
   "duration_bands": [
     {
-      "band": "5-8′",
-      "n": 1,
-      "median_views": 817,
-      "median_avd_pct": 28.9
-    },
-    {
       "band": "8-12′",
-      "n": 27,
-      "median_views": 292,
-      "median_avd_pct": 31.3
+      "n": 15,
+      "median_views": 625,
+      "median_avd_pct": 31.9
     },
     {
       "band": "12-20′",
-      "n": 19,
-      "median_views": 363,
-      "median_avd_pct": 27.6
+      "n": 13,
+      "median_views": 397,
+      "median_avd_pct": 25.8
     },
     {
       "band": "20-40′",
-      "n": 3,
-      "median_views": 641,
-      "median_avd_pct": 27.2
+      "n": 1,
+      "median_views": 965,
+      "median_avd_pct": 25.3
     }
   ],
   "shorts": null,
   "excluded": {
     "shorts": 0,
-    "private": 0,
+    "private": 14,
     "deleted": 0,
-    "counted_longform": 50,
-    "total_from_api": 50,
-    "views_lost_to_removed": 0
+    "counted_longform": 29,
+    "total_from_api": 43,
+    "views_lost_to_removed": 1830
   },
   "catalog_split": {
-    "old_videos": 33,
-    "old_views": 125347,
-    "new_videos": 17,
-    "new_views": 10269,
-    "old_share_pct": 92.4,
+    "old_videos": 16,
+    "old_views": 104295,
+    "new_videos": 13,
+    "new_views": 6715,
+    "old_share_pct": 94.0,
     "channel_avg_represents": "catalog cũ",
     "_warn": "old_share_pct cao => CTR/AVD trung binh cap kenh KHONG mo ta video moi. Phai lay CTR tung video tu Studio truoc khi cham truc Dong goi."
   },
@@ -187,63 +181,63 @@
     "scope": "long-form only",
     "videos": [
       {
+        "videoId": "hP3pEky2Pwg",
+        "title": "Growing Blueberries: 4 Mistakes Behind Few, Small Berries",
+        "published": "2026-12-11",
+        "views_5d": 311,
+        "partial": false
+      },
+      {
+        "videoId": "vfRPdSRzHws",
+        "title": "8 Flowers That Keep Pests Out of Your Vegetable Garden",
+        "published": "2026-12-03",
+        "views_5d": 357,
+        "partial": false
+      },
+      {
+        "videoId": "M7fKSBbIWO4",
+        "title": "Christmas Cactus in Water: 10 Free Plants by Next Christmas",
+        "published": "2026-12-01",
+        "views_5d": 405,
+        "partial": false
+      },
+      {
+        "videoId": "q6xBkx2BJ7s",
+        "title": "Don't Pull These 'Weeds' — They're Free Flowers (Seedling ID",
+        "published": "2026-11-30",
+        "views_5d": 195,
+        "partial": false
+      },
+      {
+        "videoId": "Fke8FBwgG8M",
+        "title": "9 Flowers You Plant Once — They Come Back Every Year on Thei",
+        "published": "2026-11-29",
+        "views_5d": 362,
+        "partial": false
+      },
+      {
+        "videoId": "xYgPSm00Wcs",
+        "title": "7 Flower Seeds to Scatter in Winter — Even on Snow (The Lazy",
+        "published": "2026-11-28",
+        "views_5d": 340,
+        "partial": false
+      },
+      {
         "videoId": "zK1CQBLKBck",
         "title": "4 Amish Fall Garden Habits That Beat a Rototiller",
         "published": "2026-11-27",
-        "views_5d": 278,
-        "partial": true
+        "views_5d": 570,
+        "partial": false
       },
       {
         "videoId": "rdsi3pGRMlg",
         "title": "Stop Buying Fruit Bushes: Grow 6 for Free From Winter Cuttin",
         "published": "2026-11-26",
-        "views_5d": 334,
-        "partial": false
-      },
-      {
-        "videoId": "3q44GhlmPes",
-        "title": "No Greenhouse Needed 5 Ways to Grow Food All Winter",
-        "published": "2026-11-25",
-        "views_5d": 158,
-        "partial": false
-      },
-      {
-        "videoId": "krtVPWEZimY",
-        "title": "What to Plant in November 5 Crops That Shrug Off 28°F",
-        "published": "2026-11-22",
-        "views_5d": 236,
-        "partial": false
-      },
-      {
-        "videoId": "8bHtI8SpcTc",
-        "title": "Root Cellar Without a Cellar 3 Zones That Keep Veggies All W",
-        "published": "2026-11-20",
-        "views_5d": 330,
-        "partial": false
-      },
-      {
-        "videoId": "rr_1fCTtuP4",
-        "title": "Nobody Believed Dragon Fruit Could Survive on Desert Sand — ",
-        "published": "2026-11-15",
-        "views_5d": 1180,
-        "partial": false
-      },
-      {
-        "videoId": "9PWB233HBFc",
-        "title": "You’re Throwing Away Free Plants: Root These 9 in a Glass of",
-        "published": "2026-11-11",
-        "views_5d": 850,
-        "partial": false
-      },
-      {
-        "videoId": "Uanf2aMH0iU",
-        "title": "Don’t Pull Your Pepper Plants Yet. They Can Live for Years",
-        "published": "2026-11-06",
-        "views_5d": 289,
+        "views_5d": 440,
         "partial": false
       }
     ],
-    "median_5d_views": 330
+    "median_5d_views": 359
   },
   "videos": [
     {
@@ -254,9 +248,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 44210,
-      "avd_pct": 25.6,
-      "avg_dur_s": 250
+      "views": 34625,
+      "avd_pct": 25.8,
+      "avg_dur_s": 252
     },
     {
       "videoId": "NmL--ywpKns",
@@ -266,9 +260,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 32602,
-      "avd_pct": 32.0,
-      "avg_dur_s": 223
+      "views": 29211,
+      "avd_pct": 31.9,
+      "avg_dur_s": 222
     },
     {
       "videoId": "9qcpNPXL4f8",
@@ -278,9 +272,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 12901,
-      "avd_pct": 33.8,
-      "avg_dur_s": 231
+      "views": 12167,
+      "avd_pct": 33.6,
+      "avg_dur_s": 229
     },
     {
       "videoId": "ac7pP47tYXM",
@@ -290,9 +284,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 10357,
-      "avd_pct": 27.6,
-      "avg_dur_s": 299
+      "views": 9005,
+      "avd_pct": 28.2,
+      "avg_dur_s": 306
     },
     {
       "videoId": "x0-7HzQnLaU",
@@ -302,21 +296,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 6065,
-      "avd_pct": 32.6,
-      "avg_dur_s": 228
-    },
-    {
-      "videoId": "cTuGnXMSdnw",
-      "title": "7 Indoor Plants That Thrive in JUST Water (No Soil Needed!)",
-      "published": "2026-02-09",
-      "duration_s": 562,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 5342,
-      "avd_pct": 34.0,
-      "avg_dur_s": 191
+      "views": 5515,
+      "avd_pct": 32.0,
+      "avg_dur_s": 224
     },
     {
       "videoId": "7GzeVsMet3s",
@@ -326,9 +308,21 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 4475,
-      "avd_pct": 40.5,
-      "avg_dur_s": 243
+      "views": 4374,
+      "avd_pct": 40.7,
+      "avg_dur_s": 244
+    },
+    {
+      "videoId": "cTuGnXMSdnw",
+      "title": "7 Indoor Plants That Thrive in JUST Water (No Soil Needed!)",
+      "published": "2026-02-09",
+      "duration_s": 562,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 3851,
+      "avd_pct": 35.3,
+      "avg_dur_s": 198
     },
     {
       "videoId": "mWWTNg8dY_s",
@@ -338,21 +332,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 3235,
-      "avd_pct": 34.8,
-      "avg_dur_s": 285
-    },
-    {
-      "videoId": "AO3EEPkYqaI",
-      "title": "5 Minerals That SUPERCHARGE Your Harvest in Just 30 Days",
-      "published": "2025-11-15",
-      "duration_s": 2063,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 1365,
-      "avd_pct": 27.2,
-      "avg_dur_s": 561
+      "views": 2932,
+      "avd_pct": 34.1,
+      "avg_dur_s": 279
     },
     {
       "videoId": "rr_1fCTtuP4",
@@ -362,7 +344,7 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 1276,
+      "views": 1289,
       "avd_pct": 23.9,
       "avg_dur_s": 143
     },
@@ -374,69 +356,21 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 994,
-      "avd_pct": 25.1,
-      "avg_dur_s": 169
+      "views": 1023,
+      "avd_pct": 25.4,
+      "avg_dur_s": 171
     },
     {
-      "videoId": "es8EANbfaxM",
-      "title": "Why Your Grocery Store Ginger Won't Grow (And How to Fix It)",
-      "published": "2026-10-13",
-      "duration_s": 512,
+      "videoId": "AO3EEPkYqaI",
+      "title": "5 Minerals That SUPERCHARGE Your Harvest in Just 30 Days",
+      "published": "2025-11-15",
+      "duration_s": 2063,
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 955,
-      "avd_pct": 27.7,
-      "avg_dur_s": 141
-    },
-    {
-      "videoId": "OsXFj3Lqku8",
-      "title": "Warning: Don't Use Potato Water On Orchids Until You Watch This!",
-      "published": "2026-10-07",
-      "duration_s": 509,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 819,
-      "avd_pct": 15.3,
-      "avg_dur_s": 77
-    },
-    {
-      "videoId": "j3YlJirYv88",
-      "title": "Stop Throwing Away Pineapple Tops — Grow a Free Plant Instead",
-      "published": "2026-10-16",
-      "duration_s": 443,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 817,
-      "avd_pct": 28.9,
-      "avg_dur_s": 127
-    },
-    {
-      "videoId": "ocByKNBqZFg",
-      "title": "Geraniums Will Explode With Flowers If You Do This Now",
-      "published": "2026-10-28",
-      "duration_s": 1071,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 757,
-      "avd_pct": 12.5,
-      "avg_dur_s": 134
-    },
-    {
-      "videoId": "8NERWTnoiz8",
-      "title": "I Put a Worm Pipe in My Garden and Never Bought Fertilizer Again",
-      "published": "2026-05-05",
-      "duration_s": 1090,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 744,
-      "avd_pct": 29.7,
-      "avg_dur_s": 323
+      "views": 965,
+      "avd_pct": 25.3,
+      "avg_dur_s": 522
     },
     {
       "videoId": "pmOG3rko45A",
@@ -446,141 +380,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 704,
-      "avd_pct": 25.8,
-      "avg_dur_s": 290
-    },
-    {
-      "videoId": "mISpbkQ58F8",
-      "title": "Your Christmas Cactus Isn't Blooming Because of This",
-      "published": "2026-10-11",
-      "duration_s": 536,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 673,
-      "avd_pct": 35.3,
-      "avg_dur_s": 189
-    },
-    {
-      "videoId": "O_DXIaRQOvA",
-      "title": "Plant ONE Garlic Clove in a Pot Harvest a Full Head Next Summer",
-      "published": "2026-10-09",
-      "duration_s": 498,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 653,
-      "avd_pct": 29.9,
-      "avg_dur_s": 148
-    },
-    {
-      "videoId": "NFPmRO2FZYI",
-      "title": "No Flowers on Your Lemon Tree? Count This 1 Number Tomorrow",
-      "published": "2026-10-26",
-      "duration_s": 1212,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 641,
-      "avd_pct": 16.1,
-      "avg_dur_s": 194
-    },
-    {
-      "videoId": "RSSJLmTNYbg",
-      "title": "The Winter Window Test: How To Know If You Have Enough Light",
-      "published": "2026-10-18",
-      "duration_s": 1005,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 581,
-      "avd_pct": 12.8,
-      "avg_dur_s": 128
-    },
-    {
-      "videoId": "pGy_4R5qfv0",
-      "title": "Save Any Dying Aloe in 5 Steps (Even Mushy Black Roots)",
-      "published": "2026-07-12",
-      "duration_s": 815,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 508,
-      "avd_pct": 39.9,
-      "avg_dur_s": 325
-    },
-    {
-      "videoId": "KybDlhJ-Zgc",
-      "title": "Rose Cuttings in a Potato One Small Study Found No Roots",
-      "published": "2026-11-03",
-      "duration_s": 1155,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 376,
-      "avd_pct": 16.0,
-      "avg_dur_s": 184
-    },
-    {
-      "videoId": "Uanf2aMH0iU",
-      "title": "Don’t Pull Your Pepper Plants Yet. They Can Live for Years",
-      "published": "2026-11-06",
-      "duration_s": 1018,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 363,
-      "avd_pct": 18.1,
-      "avg_dur_s": 184
-    },
-    {
-      "videoId": "8bHtI8SpcTc",
-      "title": "Root Cellar Without a Cellar 3 Zones That Keep Veggies All Winter",
-      "published": "2026-11-20",
-      "duration_s": 706,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 355,
-      "avd_pct": 18.6,
-      "avg_dur_s": 131
-    },
-    {
-      "videoId": "rdsi3pGRMlg",
-      "title": "Stop Buying Fruit Bushes: Grow 6 for Free From Winter Cuttings",
-      "published": "2026-11-26",
-      "duration_s": 641,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 335,
-      "avd_pct": 16.9,
-      "avg_dur_s": 108
-    },
-    {
-      "videoId": "0K3K9vZ4E5o",
-      "title": "These 6 Weeds Could Be the Most Valuable Plants in Your Yard",
-      "published": "2026-04-08",
-      "duration_s": 754,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 309,
-      "avd_pct": 24.1,
-      "avg_dur_s": 181
-    },
-    {
-      "videoId": "i4qstbuk904",
-      "title": "This Ancient Liquid Revives Dead Soil Instantly - No Fertilizer Needed!",
-      "published": "2025-12-21",
-      "duration_s": 602,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 292,
-      "avd_pct": 30.4,
-      "avg_dur_s": 182
+      "views": 651,
+      "avd_pct": 26.6,
+      "avg_dur_s": 300
     },
     {
       "videoId": "zK1CQBLKBck",
@@ -590,9 +392,141 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 279,
-      "avd_pct": 19.1,
-      "avg_dur_s": 137
+      "views": 625,
+      "avd_pct": 27.4,
+      "avg_dur_s": 196
+    },
+    {
+      "videoId": "rdsi3pGRMlg",
+      "title": "Stop Buying Fruit Bushes: Grow 6 for Free From Winter Cuttings",
+      "published": "2026-11-26",
+      "duration_s": 641,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 511,
+      "avd_pct": 17.6,
+      "avg_dur_s": 112
+    },
+    {
+      "videoId": "M7fKSBbIWO4",
+      "title": "Christmas Cactus in Water: 10 Free Plants by Next Christmas",
+      "published": "2026-12-01",
+      "duration_s": 625,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 502,
+      "avd_pct": 25.0,
+      "avg_dur_s": 156
+    },
+    {
+      "videoId": "xYgPSm00Wcs",
+      "title": "7 Flower Seeds to Scatter in Winter — Even on Snow (The Lazy Gardener's Head Start)",
+      "published": "2026-11-28",
+      "duration_s": 897,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 433,
+      "avd_pct": 24.2,
+      "avg_dur_s": 217
+    },
+    {
+      "videoId": "Fke8FBwgG8M",
+      "title": "9 Flowers You Plant Once — They Come Back Every Year on Their Own (Sow Before Spring)",
+      "published": "2026-11-29",
+      "duration_s": 879,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 417,
+      "avd_pct": 23.7,
+      "avg_dur_s": 208
+    },
+    {
+      "videoId": "vfRPdSRzHws",
+      "title": "8 Flowers That Keep Pests Out of Your Vegetable Garden",
+      "published": "2026-12-03",
+      "duration_s": 994,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 397,
+      "avd_pct": 19.4,
+      "avg_dur_s": 193
+    },
+    {
+      "videoId": "KybDlhJ-Zgc",
+      "title": "Rose Cuttings in a Potato One Small Study Found No Roots",
+      "published": "2026-11-03",
+      "duration_s": 1155,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 391,
+      "avd_pct": 16.9,
+      "avg_dur_s": 195
+    },
+    {
+      "videoId": "Uanf2aMH0iU",
+      "title": "Don’t Pull Your Pepper Plants Yet. They Can Live for Years",
+      "published": "2026-11-06",
+      "duration_s": 1018,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 375,
+      "avd_pct": 19.6,
+      "avg_dur_s": 199
+    },
+    {
+      "videoId": "8bHtI8SpcTc",
+      "title": "Root Cellar Without a Cellar 3 Zones That Keep Veggies All Winter",
+      "published": "2026-11-20",
+      "duration_s": 706,
+      "is_short": false,
+      "privacy": "private",
+      "available": false,
+      "views": 369,
+      "avd_pct": 18,
+      "avg_dur_s": 127
+    },
+    {
+      "videoId": "hP3pEky2Pwg",
+      "title": "Growing Blueberries: 4 Mistakes Behind Few, Small Berries",
+      "published": "2026-12-11",
+      "duration_s": 652,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 311,
+      "avd_pct": 25.1,
+      "avg_dur_s": 163
+    },
+    {
+      "videoId": "pGy_4R5qfv0",
+      "title": "Save Any Dying Aloe in 5 Steps (Even Mushy Black Roots)",
+      "published": "2026-07-12",
+      "duration_s": 815,
+      "is_short": false,
+      "privacy": "private",
+      "available": false,
+      "views": 294,
+      "avd_pct": 39.8,
+      "avg_dur_s": 324
+    },
+    {
+      "videoId": "0K3K9vZ4E5o",
+      "title": "These 6 Weeds Could Be the Most Valuable Plants in Your Yard",
+      "published": "2026-04-08",
+      "duration_s": 754,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 265,
+      "avd_pct": 26.6,
+      "avg_dur_s": 200
     },
     {
       "videoId": "krtVPWEZimY",
@@ -600,11 +534,23 @@
       "published": "2026-11-22",
       "duration_s": 713,
       "is_short": false,
+      "privacy": "private",
+      "available": false,
+      "views": 247,
+      "avd_pct": 18.3,
+      "avg_dur_s": 130
+    },
+    {
+      "videoId": "q6xBkx2BJ7s",
+      "title": "Don't Pull These 'Weeds' — They're Free Flowers (Seedling ID Before Spring Cleanup)",
+      "published": "2026-11-30",
+      "duration_s": 900,
+      "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 237,
-      "avd_pct": 17.6,
-      "avg_dur_s": 125
+      "views": 243,
+      "avd_pct": 18.4,
+      "avg_dur_s": 165
     },
     {
       "videoId": "HePDp9DFHUs",
@@ -614,57 +560,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 199,
-      "avd_pct": 39.1,
-      "avg_dur_s": 211
-    },
-    {
-      "videoId": "N4Ttqqp7cAM",
-      "title": "STOP Buying Fungicides – Almost Everyone Mixes This Wrong",
-      "published": "2025-12-19",
-      "duration_s": 907,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 188,
-      "avd_pct": 29.5,
-      "avg_dur_s": 267
-    },
-    {
-      "videoId": "kNtZ0raZgWo",
-      "title": "Pineapple Farming TRICKS Cold Climate Growers Need Now",
-      "published": "2025-12-28",
-      "duration_s": 1525,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 177,
-      "avd_pct": 33.4,
-      "avg_dur_s": 509
-    },
-    {
-      "videoId": "Gl0v2xx-tw4",
-      "title": "Why Your Avocado Tree Will Never Fruit (And the 2-Year Fix)",
-      "published": "2026-04-11",
-      "duration_s": 849,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 175,
-      "avd_pct": 32.7,
-      "avg_dur_s": 277
-    },
-    {
-      "videoId": "f8I-4O-QWWY",
-      "title": "4 Hidden Reasons Your Snake Plant Is Struggling (Not Root Rot)",
-      "published": "2026-09-30",
-      "duration_s": 533,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 175,
-      "avd_pct": 37.4,
-      "avg_dur_s": 199
+      "views": 229,
+      "avd_pct": 42.2,
+      "avg_dur_s": 228
     },
     {
       "videoId": "3q44GhlmPes",
@@ -674,45 +572,33 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 158,
-      "avd_pct": 10.3,
-      "avg_dur_s": 64
+      "views": 198,
+      "avd_pct": 11.0,
+      "avg_dur_s": 69
     },
     {
-      "videoId": "SRHqhc1Au0U",
-      "title": "Grow BIGGER Ginger in Just 5 Minutes Every 2 Weeks",
-      "published": "2026-01-11",
-      "duration_s": 865,
+      "videoId": "i4qstbuk904",
+      "title": "This Ancient Liquid Revives Dead Soil Instantly - No Fertilizer Needed!",
+      "published": "2025-12-21",
+      "duration_s": 602,
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 121,
-      "avd_pct": 40.3,
-      "avg_dur_s": 348
+      "views": 197,
+      "avd_pct": 39.2,
+      "avg_dur_s": 236
     },
     {
-      "videoId": "UmSfqi3vQWM",
-      "title": "Fertilizer Companies HATE This Fall Soil Trick (Saves You $200/Year)",
-      "published": "2025-11-27",
-      "duration_s": 1159,
+      "videoId": "kNtZ0raZgWo",
+      "title": "Pineapple Farming TRICKS Cold Climate Growers Need Now",
+      "published": "2025-12-28",
+      "duration_s": 1525,
       "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 116,
-      "avd_pct": 28.5,
-      "avg_dur_s": 330
-    },
-    {
-      "videoId": "a3ZnkHxNqzk",
-      "title": "STOP Planting Aloe Pups Immediately (100% Survival Rate)",
-      "published": "2026-02-23",
-      "duration_s": 559,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 116,
-      "avd_pct": 66.6,
-      "avg_dur_s": 372
+      "privacy": "private",
+      "available": false,
+      "views": 125,
+      "avd_pct": 35.7,
+      "avg_dur_s": 544
     },
     {
       "videoId": "yz05d95_BsE",
@@ -722,9 +608,69 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 110,
+      "views": 125,
       "avd_pct": 28.9,
       "avg_dur_s": 209
+    },
+    {
+      "videoId": "N4Ttqqp7cAM",
+      "title": "STOP Buying Fungicides – Almost Everyone Mixes This Wrong",
+      "published": "2025-12-19",
+      "duration_s": 907,
+      "is_short": false,
+      "privacy": "private",
+      "available": false,
+      "views": 123,
+      "avd_pct": 28.2,
+      "avg_dur_s": 256
+    },
+    {
+      "videoId": "8NERWTnoiz8",
+      "title": "I Put a Worm Pipe in My Garden and Never Bought Fertilizer Again",
+      "published": "2026-05-05",
+      "duration_s": 1090,
+      "is_short": false,
+      "privacy": "private",
+      "available": false,
+      "views": 118,
+      "avd_pct": 37.5,
+      "avg_dur_s": 408
+    },
+    {
+      "videoId": "SRHqhc1Au0U",
+      "title": "Grow BIGGER Ginger in Just 5 Minutes Every 2 Weeks",
+      "published": "2026-01-11",
+      "duration_s": 865,
+      "is_short": false,
+      "privacy": "public",
+      "available": true,
+      "views": 108,
+      "avd_pct": 40.5,
+      "avg_dur_s": 350
+    },
+    {
+      "videoId": "Gl0v2xx-tw4",
+      "title": "Why Your Avocado Tree Will Never Fruit (And the 2-Year Fix)",
+      "published": "2026-04-11",
+      "duration_s": 849,
+      "is_short": false,
+      "privacy": "private",
+      "available": false,
+      "views": 96,
+      "avd_pct": 38.0,
+      "avg_dur_s": 322
+    },
+    {
+      "videoId": "a3ZnkHxNqzk",
+      "title": "STOP Planting Aloe Pups Immediately (100% Survival Rate)",
+      "published": "2026-02-23",
+      "duration_s": 559,
+      "is_short": false,
+      "privacy": "private",
+      "available": false,
+      "views": 87,
+      "avd_pct": 67.7,
+      "avg_dur_s": 378
     },
     {
       "videoId": "Vjyu8DzlYKs",
@@ -734,33 +680,9 @@
       "is_short": false,
       "privacy": "public",
       "available": true,
-      "views": 108,
-      "avd_pct": 44.7,
-      "avg_dur_s": 291
-    },
-    {
-      "videoId": "RsX0XOfNPAg",
-      "title": "Stop Killing Ants! The $0.50 Bait That Destroys the Queen in 3 Days",
-      "published": "2026-04-10",
-      "duration_s": 725,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 105,
-      "avd_pct": 30.3,
-      "avg_dur_s": 219
-    },
-    {
-      "videoId": "mCvtwjODkVg",
-      "title": "Save a Dying Pothos in 5 Steps (Even Black, Rotten Roots) | Senior Gardening Tips",
-      "published": "2026-08-03",
-      "duration_s": 624,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 99,
-      "avd_pct": 29.9,
-      "avg_dur_s": 186
+      "views": 75,
+      "avd_pct": 47.3,
+      "avg_dur_s": 308
     },
     {
       "videoId": "CCyZCM1bjNQ",
@@ -768,35 +690,35 @@
       "published": "2026-08-15",
       "duration_s": 512,
       "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 85,
-      "avd_pct": 31.4,
-      "avg_dur_s": 160
+      "privacy": "private",
+      "available": false,
+      "views": 71,
+      "avd_pct": 35.6,
+      "avg_dur_s": 182
     },
     {
-      "videoId": "IVz1L7Pct5s",
-      "title": "7 Plants That Thrive in the Darkest Room in Your House",
-      "published": "2026-09-22",
-      "duration_s": 504,
+      "videoId": "mCvtwjODkVg",
+      "title": "Save a Dying Pothos in 5 Steps (Even Black, Rotten Roots) | Senior Gardening Tips",
+      "published": "2026-08-03",
+      "duration_s": 624,
       "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 85,
-      "avd_pct": 34.2,
-      "avg_dur_s": 172
+      "privacy": "private",
+      "available": false,
+      "views": 65,
+      "avd_pct": 24.0,
+      "avg_dur_s": 149
     },
     {
-      "videoId": "pU87syqoMyg",
-      "title": "STOP Putting Coffee Grounds on These 3 Plants (They Die)",
-      "published": "2026-06-05",
-      "duration_s": 1102,
+      "videoId": "UmSfqi3vQWM",
+      "title": "Fertilizer Companies HATE This Fall Soil Trick (Saves You $200/Year)",
+      "published": "2025-11-27",
+      "duration_s": 1159,
       "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 83,
-      "avd_pct": 17.7,
-      "avg_dur_s": 194
+      "privacy": "private",
+      "available": false,
+      "views": 62,
+      "avd_pct": 24.6,
+      "avg_dur_s": 284
     },
     {
       "videoId": "qGALNpq-dHY",
@@ -804,35 +726,23 @@
       "published": "2026-07-28",
       "duration_s": 636,
       "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 79,
-      "avd_pct": 31.3,
+      "privacy": "private",
+      "available": false,
+      "views": 62,
+      "avd_pct": 31.4,
       "avg_dur_s": 199
     },
     {
-      "videoId": "R_F8iPe124Y",
-      "title": "4 Rooting Tricks Ranked by What Actually Works (Not What’s Popular)",
-      "published": "2026-09-24",
-      "duration_s": 629,
+      "videoId": "J7sLZqwJGY8",
+      "title": "I Tried the $2 Copper Wire Trick on My Tomatoes (Slug-Free Results!)",
+      "published": "2026-01-19",
+      "duration_s": 514,
       "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 75,
-      "avd_pct": 40.4,
-      "avg_dur_s": 254
-    },
-    {
-      "videoId": "Yow52AF_660",
-      "title": "Stop Buying Fertilizer! 5 FREE Kitchen Hacks That Work Better",
-      "published": "2026-01-21",
-      "duration_s": 627,
-      "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 75,
-      "avd_pct": 26.9,
-      "avg_dur_s": 168
+      "privacy": "private",
+      "available": false,
+      "views": 57,
+      "avd_pct": 42.8,
+      "avg_dur_s": 219
     },
     {
       "videoId": "bB7zVVGN82Y",
@@ -840,11 +750,11 @@
       "published": "2026-05-30",
       "duration_s": 1114,
       "is_short": false,
-      "privacy": "public",
-      "available": true,
-      "views": 67,
-      "avd_pct": 21.6,
-      "avg_dur_s": 240
+      "privacy": "private",
+      "available": false,
+      "views": 54,
+      "avd_pct": 19.2,
+      "avg_dur_s": 213
     }
   ],
   "_note": "SELF-BASELINE. Moc so sanh la chinh kenh ky truoc, KHONG phai nguong pho quat. Shorts (<=180s) da tach khoi outliers/duration_bands/early_velocity. CTR khong co trong API."

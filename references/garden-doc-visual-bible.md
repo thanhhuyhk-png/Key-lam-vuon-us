@@ -171,6 +171,8 @@ Phần ngắn được rút còn 3–2–4 hoặc 2–3–4. Không bao giờ b�
 
 ### 6.3 Nhịp (giữ hợp đồng nhịp Garden, thêm ngoại lệ có kiểm soát)
 - Hợp đồng gốc (`templates/video-assembly.template.md`): 0–1′ avg ≤ 2,2 s · 1–3′ avg ≤ 3,0 s · sau 3′ avg ≤ 3,5 s · clip stock < 4 s.
+- **Quy tắc chống lặp hình ảnh (chốt 16/12/2026 — khóa cứng trong `garden_cut.py` & `garden_map.py`):** **Mỗi file clip/hình chỉ được dùng TỐI ĐA `2` lần trong toàn video (`max_uses_per_clip <= 2`), tuyệt đối `0` lặp file liền kề**, và không lặp cùng file trong vòng `60 giây`.
+- **Quy tắc chống tiếng ù TTS (chốt 16/12/2026 — khóa cứng trong `eleven_voice.py`):** Chia đoạn thu ElevenLabs tối đa `--max-chars 1350` (~80–90s/lần) và chạy tự động `check_chunk_hum()` trên từng đoạn để chặn tuyệt đối lỗi ElevenLabs tự sinh tiếng ù trầm dạng organ ở đoạn đọc dài.
 - **Ngoại lệ «hero hold»:** shot bằng chứng macro (bước 4) được giữ **3–6 s**, ≤ 1 lần mỗi 45 s. Thẻ đồ hoạ ≥ 9 s như template.
 - Phá nhịp mỗi ≤ 45 s: đổi bối cảnh, đổi cỡ cảnh mạnh, hoặc thẻ đồ hoạ.
 
@@ -241,6 +243,7 @@ no extra fingers, no distorted hands, [negative riêng của loài từ 8.4].
 | Tỏi | flat strap-like leaves, papery bulb with cloves | no onion-round bulb, no green onion tubes |
 | Lô hội (aloe) | thick fleshy lance leaves with small soft teeth, rosette | no agave, no sharp black spines |
 | Ớt | glossy oval leaves, white star flowers, hanging pods | no tomato leaves |
+| Chanh Meyer lùn (chậu) | glossy oval pointed leaves growing singly on thin green-brown twigs, one slender woody trunk, small white five-petaled blossoms | no orange or lime fruit, no compound or serrated leaves, no ficus |
 
 ---
 

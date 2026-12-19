@@ -1,0 +1,1830 @@
+{
+ "topics": {
+  "tree": [
+   "106-01",
+   "106-17",
+   "106-28",
+   "106-87",
+   "106-95",
+   "106-96"
+  ],
+  "water": [
+   "106-02",
+   "106-04",
+   "106-05",
+   "106-06",
+   "106-07",
+   "106-11",
+   "106-12",
+   "106-13",
+   "106-14",
+   "106-16",
+   "106-19",
+   "106-21",
+   "106-27",
+   "106-29",
+   "106-30",
+   "106-31",
+   "106-32",
+   "106-33",
+   "106-73",
+   "106-93"
+  ],
+  "thermo": [
+   "106-09",
+   "106-10",
+   "106-35",
+   "106-36",
+   "106-37",
+   "106-38",
+   "106-41",
+   "106-43",
+   "106-49"
+  ],
+  "leaves": [
+   "106-20",
+   "106-22",
+   "106-24",
+   "106-25"
+  ],
+  "pets": [
+   "106-26",
+   "106-76"
+  ],
+  "pot": [
+   "106-34",
+   "106-56",
+   "106-57",
+   "106-69",
+   "106-70",
+   "106-72",
+   "106-74",
+   "106-75",
+   "106-94"
+  ],
+  "spot": [
+   "106-40",
+   "106-42",
+   "106-45",
+   "106-50",
+   "106-51",
+   "106-52",
+   "106-53",
+   "106-54",
+   "106-55"
+  ],
+  "branch": [
+   "106-46",
+   "106-63",
+   "106-64",
+   "106-79",
+   "106-80",
+   "106-81",
+   "106-83",
+   "106-84",
+   "106-85",
+   "106-86",
+   "106-89",
+   "106-90",
+   "106-91",
+   "106-92"
+  ],
+  "light": [
+   "106-58",
+   "106-59",
+   "106-61",
+   "106-62",
+   "106-65",
+   "106-67",
+   "106-68"
+  ]
+ },
+ "topic_fallback": {
+  "water": [
+   "pot",
+   "tree"
+  ],
+  "leaves": [
+   "tree",
+   "water"
+  ],
+  "thermo": [
+   "spot",
+   "tree"
+  ],
+  "spot": [
+   "tree",
+   "light"
+  ],
+  "light": [
+   "tree"
+  ],
+  "pot": [
+   "tree",
+   "water"
+  ],
+  "pets": [
+   "tree"
+  ],
+  "branch": [
+   "tree",
+   "leaves"
+  ],
+  "tree": [
+   "light",
+   "spot",
+   "pot"
+  ]
+ },
+ "topic_last": [
+  "tree",
+  "light",
+  "spot",
+  "pot"
+ ],
+ "video": "big-idea-106-lemon-tree-winter-care",
+ "script": "script.md",
+ "wpm": 156.7,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "style": "Photorealistic American home-garden documentary. A dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot. Midwest farmhouse room in winter: tall paned window, white shiplap wall, wooden floor, butcher-block counter. When hands appear: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring. Full-frame cinema camera look, natural color science, true-to-life greens, soft lifted shadows, slow steady camera.",
+ "negative": "text, captions, letters, numbers, digital readout, watermark, logo, brand labels, faces, heads, reflections of faces, full body, orange tree, orange fruit, lime tree, kumquat, ficus, compound leaves, serrated leaves, cactus, oversaturated neon green, teal and orange grade, fisheye, shallow f/1.4 blur, extra fingers, deformed hands, time-lapse growth, fast motion, European outlets",
+ "rules": {
+  "max_uses_per_clip": 4,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (video AI) — user chốt 30/11/2026: stock thật chỉ phụ hoạ",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (156,7 wpm)",
+  "an_toan": "không có thú cưng gần lá hoặc vỏ chanh; không bê cây tới miệng sưởi để thử; nhiệt kế không lộ số"
+ },
+ "scenes": [
+  {
+   "id": "106-01",
+   "t": "V",
+   "a": "Leaves on the floor under your lemon tree?",
+   "show": "lá chanh xanh và vàng rụng quanh gốc chậu trên sàn gỗ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A few fallen green and yellow lemon leaves lie on a wooden floor around the base of a dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "tree",
+   "claim": "C01",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-01.mp4"
+   ]
+  },
+  {
+   "id": "106-02",
+   "t": "V",
+   "a": "Don't grab the watering can just yet.",
+   "show": "tay dừng trên quai bình tưới rồi buông",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring reaching for the handle of a galvanized watering can on a wooden floor, pausing, then drawing back, a potted lemon tree softly behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-02.mp4"
+   ]
+  },
+  {
+   "id": "106-03",
+   "t": "G",
+   "a": "That leaf drop can mean it's had too much water,",
+   "show": "thẻ: rụng lá có thể do thừa nước",
+   "card": {
+    "kind": "notice",
+    "title": "LEAVES DROPPING?",
+    "big": "TOO MUCH WATER",
+    "small": "it can be, not too little"
+   },
+   "claim": "C01",
+   "hold": 4.8,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-04",
+   "t": "V",
+   "a": "When soil stays soggy,",
+   "show": "đất sũng nước, đĩa lót đầy nước",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of dark waterlogged potting soil in a terracotta pot with water standing in the saucer, the slender trunk of a lemon tree rising from it. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-04.mp4"
+   ]
+  },
+  {
+   "id": "106-05",
+   "t": "V",
+   "a": "Push a finger two to three inches into the pot.",
+   "show": "ngón trỏ cắm sâu vào đất chậu chanh",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing one index finger straight down into the potting soil beside a lemon tree trunk, past the second knuckle. 100mm macro lens, f/8, locked camera, slow motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C04",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "2–3 INCHES",
+   "num_ok": true,
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-05.mp4"
+   ]
+  },
+  {
+   "id": "106-06",
+   "t": "V",
+   "a": "If it's damp down there,",
+   "show": "ngón tay rút lên dính đất ẩm sẫm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring lifting an index finger out of potting soil, dark damp crumbs clinging to the skin. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C03",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-06.mp4"
+   ]
+  },
+  {
+   "id": "106-07",
+   "t": "V",
+   "a": "Got water sitting in the saucer?",
+   "show": "tay đổ nước trong đĩa lót vào bồn sứ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tipping a terracotta saucer full of water into a white porcelain farmhouse sink. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-07.mp4"
+   ]
+  },
+  {
+   "id": "106-08",
+   "t": "G",
+   "a": "Now folks, your thermostat's only telling you about the air.",
+   "show": "thẻ: máy điều nhiệt đo khí, không đo đất",
+   "card": {
+    "kind": "vs",
+    "left": "THERMOSTAT = AIR",
+    "right": "YOUR POT = SOIL",
+    "mid": "VS"
+   },
+   "claim": "C05",
+   "amb": "kitchen_winter",
+   "full": true
+  },
+  {
+   "id": "106-09",
+   "t": "V",
+   "a": "So dig out a kitchen thermometer.",
+   "show": "tay lấy nhiệt kế khỏi ngăn kéo bếp",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring lifting a plain instant-read kitchen thermometer with a long thin metal stem, its dial turned away from the camera out of a wooden kitchen drawer. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-09.mp4"
+   ]
+  },
+  {
+   "id": "106-10",
+   "t": "V",
+   "a": "In a couple of minutes we'll poke it in that pot,",
+   "show": "nhiệt kế trên bàn gỗ cạnh chậu chanh (chưa đo)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A plain instant-read kitchen thermometer with a long thin metal stem, its dial turned away from the camera, lying on a butcher-block counter beside a dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot. 85mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-10.mp4"
+   ]
+  },
+  {
+   "id": "106-11",
+   "t": "V",
+   "a": "First, let's make sure that finger's telling you the truth.",
+   "show": "bàn tay đến gần mặt đất trông khô",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring approaching the pale dry-looking soil surface of a terracotta pot holding a lemon tree. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C04",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-11.mp4"
+   ]
+  },
+  {
+   "id": "106-12",
+   "t": "V",
+   "a": "Don't stop at the top.",
+   "show": "ngón tay ấn qua lớp mặt khô xuống đất sẫm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing a finger through a pale dry crust of potting soil into darker moist soil beneath. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C04",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-12.mp4"
+   ]
+  },
+  {
+   "id": "106-13",
+   "t": "V",
+   "a": "Feel for cool, clingy soil",
+   "show": "ngón cái xoa đất ẩm trên đầu ngón trỏ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently rubbing damp dark potting soil between thumb and index finger. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C03",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-13.mp4"
+   ]
+  },
+  {
+   "id": "106-14",
+   "t": "V",
+   "a": "If it's dry that deep,",
+   "show": "tưới chậm vào đất khô",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly pouring water from a galvanized watering can onto the dry soil of a dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C03",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-14.mp4"
+   ]
+  },
+  {
+   "id": "106-15",
+   "t": "G",
+   "a": "Two to three inches is the tried and true check",
+   "show": "thẻ: kiểm bằng ngón tay 2–3 inch",
+   "card": {
+    "kind": "notice",
+    "title": "THE FINGER CHECK",
+    "big": "2–3 INCHES",
+    "small": "university extension guides for potted citrus"
+   },
+   "claim": "C04",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-16",
+   "t": "V",
+   "a": "Your finger's got fresher news than the calendar does.",
+   "show": "lịch giấy trắng trên tường cạnh chậu chanh",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A blank-paged paper wall calendar hanging on a white shiplap wall beside a dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, one page stirring very slightly. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C04",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-16.mp4"
+   ]
+  },
+  {
+   "id": "106-17",
+   "t": "V",
+   "a": "Here's why too much water does so much harm.",
+   "show": "chậu đất sẫm ướt, lá rũ xỉn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, with dark wet soil and slightly drooping dull leaves, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "tree",
+   "claim": "C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-17.mp4"
+   ]
+  },
+  {
+   "id": "106-18",
+   "t": "G",
+   "a": "Roots need air as well as water.",
+   "show": "thẻ: rễ cần cả nước lẫn không khí",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "ROOTS NEED",
+      "WATER"
+     ],
+     [
+      "AND ALSO",
+      "AIR"
+     ]
+    ]
+   },
+   "claim": "C12",
+   "amb": "kitchen_winter",
+   "full": true
+  },
+  {
+   "id": "106-19",
+   "t": "V",
+   "a": "Roots that start dying can't take up what the tree needs.",
+   "show": "rễ nâu mềm trong bầu đất ướt (minh hoạ)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of a small citrus root ball resting on plain brown paper, several roots brown, soft and mushy among wet soil. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "note": "rễ thối = minh hoạ",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-19.mp4"
+   ]
+  },
+  {
+   "id": "106-20",
+   "t": "V",
+   "a": "So the leaves look hungry or thirsty,",
+   "show": "lá chanh vàng nhạt, rũ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of pale yellowing drooping lemon leaves on a thin twig in soft winter window light. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "leaves",
+   "claim": "C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-20.mp4"
+   ]
+  },
+  {
+   "id": "106-21",
+   "t": "V",
+   "a": "That's the trap.",
+   "show": "tay nâng bình tưới rồi đặt xuống không rót",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring lifting a galvanized watering can toward a potted lemon tree, stopping, and setting it back on the floor without pouring. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-21.mp4"
+   ]
+  },
+  {
+   "id": "106-22",
+   "t": "V",
+   "a": "There's a handy clue, too.",
+   "show": "tay nhặt một lá chanh rụng",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring picking up one fallen lemon leaf from a wooden floor. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "leaves",
+   "claim": "C01",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-22.mp4"
+   ]
+  },
+  {
+   "id": "106-23",
+   "t": "G",
+   "a": "Leaves coming down point toward too much water.",
+   "show": "thẻ: lá rụng → thừa nước · hoa rụng → thiếu nước",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "LEAVES FALLING",
+      "TOO WET"
+     ],
+     [
+      "BLOSSOMS FALLING",
+      "TOO DRY"
+     ]
+    ]
+   },
+   "claim": "C01 C02",
+   "amb": "kitchen_winter",
+   "full": true
+  },
+  {
+   "id": "106-24",
+   "t": "V",
+   "a": "Same tree, same floor,",
+   "show": "hoa chanh trắng và lá nằm cạnh nhau trên sàn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A few small white five-petaled lemon blossoms and two green lemon leaves lying side by side on a wooden floor. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "leaves",
+   "claim": "C02",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-24.mp4"
+   ]
+  },
+  {
+   "id": "106-25",
+   "t": "V",
+   "a": "Take a good look, then sweep",
+   "show": "tay quét lá vào hốt rác kim loại",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sweeping fallen lemon leaves into a small metal dustpan with a wooden hand broom. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "leaves",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-25.mp4"
+   ]
+  },
+  {
+   "id": "106-26",
+   "t": "V",
+   "a": "Got a dog or cat?",
+   "show": "chó già nằm trên thảm ở hành lang, không cây không lá",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. An old golden retriever resting calmly on a braided rug in a farmhouse hallway, clean floor, no plants and no leaves anywhere. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pets",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-26.mp4"
+   ]
+  },
+  {
+   "id": "106-27",
+   "t": "V",
+   "a": "Now, back to that pot.",
+   "show": "nhìn từ trên: ngón tay trong đất",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Overhead top-down view of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring with one finger pushed into the soil of a terracotta pot holding a lemon tree. 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C03 C04",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-27.mp4",
+    "106-27-2.mp4"
+   ]
+  },
+  {
+   "id": "106-28",
+   "t": "V",
+   "a": "When your lemon isn't busy growing,",
+   "show": "chanh đứng yên bên cửa sổ tuyết",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, quiet and still, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside, snow falling gently outside. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "tree",
+   "claim": "C13",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-28.mp4"
+   ]
+  },
+  {
+   "id": "106-29",
+   "t": "V",
+   "a": "If you're still pouring on the summer schedule,",
+   "show": "bình tưới đầy cạnh chậu, ánh đông xám",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A large full galvanized watering can standing beside a potted lemon tree on a wooden floor, cold gray winter light from the window. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C13",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-29.mp4"
+   ]
+  },
+  {
+   "id": "106-30",
+   "t": "V",
+   "a": "Then look underneath.",
+   "show": "tay xoay chậu lộ đĩa lót đọng nước",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently turning a terracotta pot that stands in a saucer holding visible water. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-30.mp4",
+    "106-30-2.mp4"
+   ]
+  },
+  {
+   "id": "106-31",
+   "t": "V",
+   "a": "Water left standing there",
+   "show": "đáy chậu ngâm trong đĩa nước, đất nung sẫm vì thấm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Extreme close-up of the bottom of a terracotta pot sitting in a saucer of standing water, the clay darkened where it soaks up the water. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C25",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-31.mp4"
+   ]
+  },
+  {
+   "id": "106-32",
+   "t": "V",
+   "a": "It's thirty seconds, slippers and all.",
+   "show": "tay mang đĩa nước tới bồn đổ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring carrying a terracotta saucer of water and pouring it into a white farmhouse sink. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-32.mp4"
+   ]
+  },
+  {
+   "id": "106-33",
+   "t": "V",
+   "a": "Next time you water, watch the top.",
+   "show": "nước đọng trên mặt đất rút chậm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of water pooled on top of dense potting mix in a terracotta pot, draining very slowly. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C11",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-33.mp4"
+   ]
+  },
+  {
+   "id": "106-34",
+   "t": "V",
+   "a": "That's where root rot hits hardest,",
+   "show": "bao đất và vỏ thông trên bàn ươm (để sang xuân)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A closed plain unmarked burlap sack of potting mix and a small wooden bowl of coarse pine bark on a potting bench, soft light. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C11 C20",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-34.mp4"
+   ]
+  },
+  {
+   "id": "106-35",
+   "t": "V",
+   "a": "All right. Time for that thermometer.",
+   "show": "tay cầm nhiệt kế cạnh chậu chanh",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a plain instant-read kitchen thermometer with a long thin metal stem, its dial turned away from the camera beside a dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-35.mp4"
+   ]
+  },
+  {
+   "id": "106-36",
+   "t": "V",
+   "a": "Slide it a few inches into the soil,",
+   "show": "cắm nhiệt kế vào đất giữa thân và mép chậu",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly sliding the metal stem of a plain instant-read kitchen thermometer with a long thin metal stem, its dial turned away from the camera into potting soil halfway between a lemon trunk and the pot rim. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-36.mp4",
+    "106-36-2.mp4"
+   ]
+  },
+  {
+   "id": "106-37",
+   "t": "V",
+   "a": "Give it a minute to settle,",
+   "show": "tay cầm bút trên sổ trắng, nhiệt kế cắm trong chậu phía sau",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a pencil over a blank small notepad on a counter, a kitchen thermometer standing in the soil of a potted lemon behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "paper"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-37.mp4"
+   ]
+  },
+  {
+   "id": "106-38",
+   "t": "V",
+   "a": "Wash it well before it goes anywhere near supper.",
+   "show": "rửa que nhiệt kế dưới vòi",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring washing the metal stem of a kitchen thermometer with soap under running water at a white farmhouse sink. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-38.mp4"
+   ]
+  },
+  {
+   "id": "106-39",
+   "t": "G",
+   "a": "Now compare your spots.",
+   "show": "bảng ba chỗ đặt chậu (Editorial Signature)",
+   "card": {
+    "kind": "table",
+    "title": "THREE SPOTS TO COMPARE",
+    "rows": [
+     [
+      "FLOOR",
+      "by the window or door"
+     ],
+     [
+      "STAND",
+      "up near the same light"
+     ],
+     [
+      "VENT",
+      "close to a heat vent"
+     ]
+    ]
+   },
+   "claim": "C19 C27",
+   "hold": 11,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-40",
+   "t": "V",
+   "a": "Only got one tree?",
+   "show": "chậu chanh đứng xa miệng sưởi",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, standing well away from a metal floor heating register across the room, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-40.mp4"
+   ]
+  },
+  {
+   "id": "106-41",
+   "t": "V",
+   "a": "Take a reading where it sits tonight.",
+   "show": "tối đèn ấm, nhiệt kế cắm trong chậu trên sàn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Evening: a kitchen thermometer standing in the soil of a potted lemon tree on a wooden floor beside a dark window, warm lamp glow, dial turned away. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-41.mp4"
+   ]
+  },
+  {
+   "id": "106-42",
+   "t": "V",
+   "a": "If it's on the floor, set it on a stand",
+   "show": "tay đặt chậu lên đôn gỗ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring setting a small terracotta pot with a young lemon tree onto a low wooden plant stand beside a window. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-42.mp4",
+    "106-42-2.mp4"
+   ]
+  },
+  {
+   "id": "106-43",
+   "t": "V",
+   "a": "Here's the honest part.",
+   "show": "sổ trắng, bút chì, nhiệt kế úp mặt số",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A blank open notepad, a pencil and a kitchen thermometer lying dial down on a butcher-block counter, a potted lemon softly behind. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-43.mp4"
+   ]
+  },
+  {
+   "id": "106-44",
+   "t": "G",
+   "a": "So you can relax, since that reading isn't a pass or a fail.",
+   "show": "thẻ: số đo đất chỉ để so các chỗ",
+   "card": {
+    "kind": "notice",
+    "title": "THAT SOIL NUMBER",
+    "big": "COMPARE ONLY",
+    "small": "not a pass or a fail"
+   },
+   "claim": "C05",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-45",
+   "t": "V",
+   "a": "Which spot is your pot sitting in right now:",
+   "show": "chậu trên đôn cạnh cửa sổ (câu hỏi bình luận)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, on a wooden plant stand beside the window in a quiet room, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "FLOOR · STAND · VENT?",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-45.mp4",
+    "106-45-2.mp4"
+   ]
+  },
+  {
+   "id": "106-46",
+   "t": "V",
+   "a": "And if your tree's already down to bare sticks,",
+   "show": "cây chanh gần trụi lá bên cửa sổ đông",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A potted lemon tree nearly leafless, thin bare green-brown twigs and only a few leaves left, beside a winter window. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C26",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-46.mp4",
+    "106-46-2.mp4"
+   ]
+  },
+  {
+   "id": "106-47",
+   "t": "G",
+   "a": "Three different things make three different calls.",
+   "show": "bảng ai quyết việc gì (Editorial Signature)",
+   "card": {
+    "kind": "table",
+    "title": "WHO DECIDES WHAT",
+    "rows": [
+     [
+      "FINGER",
+      "when to water"
+     ],
+     [
+      "AIR & DRAFTS",
+      "whether to move it"
+     ],
+     [
+      "SOIL NUMBER",
+      "compares your spots"
+     ]
+    ]
+   },
+   "claim": "C04 C05 C27",
+   "hold": 12,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-48",
+   "t": "G",
+   "a": "For the air, here's what you're aiming for.",
+   "show": "thẻ: ngày 65–75°F · đêm 55–65°F (không khí)",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "DAY AIR",
+      "65–75°F"
+     ],
+     [
+      "NIGHT AIR",
+      "55–65°F"
+     ]
+    ]
+   },
+   "claim": "C05",
+   "hold": 10,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-49",
+   "t": "V",
+   "a": "So at bedtime, wipe that thermometer dry",
+   "show": "tối: tay giơ nhiệt kế cạnh tán lá",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Evening: an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a plain instant-read kitchen thermometer with a long thin metal stem, its dial turned away from the camera up in the air right beside the glossy leaves of a potted lemon tree, warm lamp light. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "thermo",
+   "claim": "C05",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-49.mp4"
+   ]
+  },
+  {
+   "id": "106-50",
+   "t": "V",
+   "a": "If it reads under fifty-five,",
+   "show": "tay kéo chậu khỏi cửa sổ tối vào chỗ ấm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a small potted lemon tree on its saucer away from a dark frosty window toward the middle of a warm lamp-lit room. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C05",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-50.mp4",
+    "106-50-2.mp4"
+   ]
+  },
+  {
+   "id": "106-51",
+   "t": "V",
+   "a": "Picture a January evening.",
+   "show": "tay kéo rèm dày, chậu bị kẹt phía kính",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Evening: an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring drawing a heavy linen curtain closed across a window, a potted lemon tree left on the glass side of the curtain. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-51.mp4"
+   ]
+  },
+  {
+   "id": "106-52",
+   "t": "V",
+   "a": "That little pocket against the glass",
+   "show": "lá chanh kẹt giữa rèm và kính sương giá",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Night: lemon leaves in the narrow cold space between a drawn linen curtain and a frosted window pane, blue moonlight. 85mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-52.mp4",
+    "106-52-2.mp4"
+   ]
+  },
+  {
+   "id": "106-53",
+   "t": "V",
+   "a": "So set the pot on the room side of the curtain",
+   "show": "tay đưa chậu ra phía phòng của rèm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring moving a potted lemon tree out to the room side of a drawn linen curtain, warm lamp glow. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-53.mp4"
+   ]
+  },
+  {
+   "id": "106-54",
+   "t": "V",
+   "a": "The vent's got its own problem.",
+   "show": "lá chanh rung trong hơi nóng từ miệng sưởi",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Lemon leaves trembling in warm air rising from a metal floor heating register right beside a terracotta pot. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-54.mp4",
+    "106-54-2.mp4"
+   ]
+  },
+  {
+   "id": "106-55",
+   "t": "V",
+   "a": "A few feet of distance costs you nothing.",
+   "show": "tay đẩy chậu ra xa miệng sưởi",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring sliding a potted lemon tree on its saucer away from a metal floor heating register. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "spot",
+   "claim": "C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-55.mp4"
+   ]
+  },
+  {
+   "id": "106-56",
+   "t": "V",
+   "a": "And while you've got the pot in your hands,",
+   "show": "tay kê chậu lên hai viên gạch",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring lowering a terracotta pot onto two red bricks on a wooden floor, a clear gap under the pot. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-56.mp4"
+   ]
+  },
+  {
+   "id": "106-57",
+   "t": "V",
+   "a": "Set it on pot feet, boards or bricks,",
+   "show": "đáy chậu cách sàn trên chân kê",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Extreme close-up of the base of a terracotta pot resting on small terracotta pot feet, a clear gap of daylight underneath. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-57.mp4"
+   ]
+  },
+  {
+   "id": "106-58",
+   "t": "V",
+   "a": "Next up is light.",
+   "show": "nắng đông xuyên tán lá chanh",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Low winter sunlight passing through the glossy leaves of a dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, the leaves glowing. 85mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "light",
+   "claim": "C23",
+   "set": "SET_KITCHEN",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-58.mp4"
+   ]
+  },
+  {
+   "id": "106-59",
+   "t": "V",
+   "a": "A spot that looks bright to you",
+   "show": "chanh ở góc phòng sáng vừa, xa cửa sổ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A potted lemon tree in a pleasantly lit room corner several steps from the window, flat soft light. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "light",
+   "claim": "C23",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-59.mp4"
+   ]
+  },
+  {
+   "id": "106-60",
+   "t": "G",
+   "a": "Here's where the university pages split.",
+   "show": "bảng bất đồng: ít nhất 6 giờ · ít nhất 8 giờ nắng",
+   "card": {
+    "kind": "vs",
+    "left": "AT LEAST 6 HRS",
+    "right": "AT LEAST 8 HRS",
+    "mid": "VS"
+   },
+   "claim": "C07 C08",
+   "hold": 10,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-61",
+   "t": "V",
+   "a": "So give it the brightest window you've got.",
+   "show": "tay đặt chậu trước cửa sổ nắng nhất",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring setting a small potted lemon tree on a stand in front of a bright sunny south-facing window, winter sun pouring in. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "light",
+   "claim": "C07",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-61.mp4"
+   ]
+  },
+  {
+   "id": "106-62",
+   "t": "V",
+   "a": "Then watch that window on a clear day,",
+   "show": "vệt nắng dịch trên lá và bậu cửa",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A patch of direct sun slowly moving across lemon leaves and a white windowsill on a clear winter day. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "light",
+   "claim": "C07 C08",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-62.mp4",
+    "106-62-2.mp4"
+   ]
+  },
+  {
+   "id": "106-63",
+   "t": "V",
+   "a": "While you're counting, here's a piece of good news",
+   "show": "cây trụi lá nhưng cành còn xanh",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of a nearly leafless potted lemon tree whose twigs are still green, bright window behind. 85mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C26",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-63.mp4",
+    "106-63-2.mp4"
+   ]
+  },
+  {
+   "id": "106-64",
+   "t": "V",
+   "a": "So a bare tree isn't automatically a dead one.",
+   "show": "cây trụi lá đứng trong nắng đông nhạt",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A bare-twigged potted lemon tree standing quietly in pale winter sun, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C26",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-64.mp4"
+   ]
+  },
+  {
+   "id": "106-65",
+   "t": "V",
+   "a": "If you're coming up short,",
+   "show": "đèn LED trồng cây trên chậu ở góc tối",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A simple unbranded LED grow light on an adjustable arm glowing warm white above a potted lemon tree in a dim room corner. 35mm lens, f/5.6, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "light",
+   "claim": "C08",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-65.mp4",
+    "106-65-2.mp4"
+   ]
+  },
+  {
+   "id": "106-66",
+   "t": "G",
+   "a": "With an LED, start twelve to eighteen inches",
+   "show": "thẻ: LED cách lá gần nhất 12–18 inch",
+   "card": {
+    "kind": "notice",
+    "title": "LED GROW LIGHT",
+    "big": "12–18 INCHES",
+    "small": "from the nearest leaf or branch"
+   },
+   "claim": "C22",
+   "hold": 6,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-67",
+   "t": "V",
+   "a": "You can ease it closer a little at a time.",
+   "show": "tay hạ cần đèn một chút",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring lowering the adjustable arm of a plain unbranded LED grow light a short way above a potted lemon tree, a wide gap remaining. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "light",
+   "claim": "C22",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-67.mp4"
+   ]
+  },
+  {
+   "id": "106-68",
+   "t": "V",
+   "a": "Check those top leaves every few days",
+   "show": "lá ngọn dưới đèn, một mảng cháy nâu (minh hoạ)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Extreme close-up of the top leaves of a lemon tree under a grow light, one leaf with a dry brown scorched patch. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "light",
+   "claim": "C22",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "note": "lá cháy = minh hoạ",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-68.mp4"
+   ]
+  },
+  {
+   "id": "106-69",
+   "t": "V",
+   "a": "When a tree looks rough,",
+   "show": "tay đặt kéo và xẻng xuống bàn",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring setting down closed pruning shears and a small trowel on a butcher-block counter beside a thin-leaved potted lemon tree. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-69.mp4"
+   ]
+  },
+  {
+   "id": "106-70",
+   "t": "V",
+   "a": "The first is feeding.",
+   "show": "hộp phân không nhãn cạnh chậu",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A plain unlabeled cardboard box of plant food and a metal scoop on a counter beside a potted lemon tree. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C06",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-70.mp4"
+   ]
+  },
+  {
+   "id": "106-71",
+   "t": "G",
+   "a": "Your indoor lemon doesn't need fertilizer in winter.",
+   "show": "thẻ: mùa đông không bón",
+   "card": {
+    "kind": "notice",
+    "title": "WINTER FEEDING",
+    "big": "SKIP IT",
+    "small": "pick it back up in spring"
+   },
+   "claim": "C06",
+   "hold": 3,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-72",
+   "t": "V",
+   "a": "So that box can sit up on a high shelf,",
+   "show": "tay cất hộp phân lên kệ cao",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a plain unlabeled box up on a high wooden kitchen shelf. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C06",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-72.mp4"
+   ]
+  },
+  {
+   "id": "106-73",
+   "t": "V",
+   "a": "If leaves are dropping, check the water",
+   "show": "ngón tay kiểm đất, lá rụng trên mặt chậu",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing a finger into the soil of a potted lemon tree, two fallen leaves resting on the soil surface. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C01",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-73.mp4",
+    "106-73-2.mp4"
+   ]
+  },
+  {
+   "id": "106-74",
+   "t": "V",
+   "a": "The second is repotting.",
+   "show": "chậu lớn rỗng và bao đất chờ trên bàn ươm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. An empty larger terracotta pot and a closed unmarked sack of potting mix waiting on an old wooden potting bench, soft light. 50mm lens, f/4, slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C20",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-74.mp4"
+   ]
+  },
+  {
+   "id": "106-75",
+   "t": "V",
+   "a": "A tree that's already struggling",
+   "show": "tay đẩy chậu lớn rỗng sang bên",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing an empty larger terracotta pot aside on a potting bench next to a small potted lemon tree. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C20",
+   "set": "SET_SHED",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "WAIT FOR SPRING",
+   "foley": [
+    "pot"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-75.mp4",
+    "106-75-2.mp4"
+   ]
+  },
+  {
+   "id": "106-76",
+   "t": "V",
+   "a": "Back to those fallen leaves for a second,",
+   "show": "mèo ngủ trên ghế xa cây, sàn sạch",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A gray cat curled asleep on a wooden chair across the room, a clean swept floor, no plants anywhere near. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pets",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-76.mp4"
+   ]
+  },
+  {
+   "id": "106-77",
+   "t": "G",
+   "a": "The ASPCA lists lemon as toxic",
+   "show": "thẻ ASPCA: độc với chó, mèo, ngựa",
+   "card": {
+    "kind": "notice",
+    "title": "ASPCA",
+    "big": "TOXIC TO PETS",
+    "small": "dogs, cats & horses · peels and plant"
+   },
+   "claim": "C14",
+   "hold": 9,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-78",
+   "t": "G",
+   "a": "It can bring on vomiting,",
+   "show": "thẻ: nghi ăn phải thì gọi bác sĩ thú y",
+   "card": {
+    "kind": "notice",
+    "title": "PET CHEWED SOME?",
+    "big": "CALL YOUR VET",
+    "small": "or ASPCA Poison Control"
+   },
+   "claim": "C14",
+   "hold": 8,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-79",
+   "t": "V",
+   "a": "Now let's ask that branch.",
+   "show": "hai ngón tay giữ một cành trụi",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently holding one bare thin twig of a potted lemon tree between two fingers. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-79.mp4"
+   ]
+  },
+  {
+   "id": "106-80",
+   "t": "V",
+   "a": "Scrape a tiny patch of bark with your thumbnail.",
+   "show": "móng cái cạo một chấm vỏ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring scraping a tiny patch of bark off a thin lemon twig with the thumbnail. 100mm macro lens, f/11, locked camera, very slow motion. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-80.mp4",
+    "106-80-2.mp4"
+   ]
+  },
+  {
+   "id": "106-81",
+   "t": "V",
+   "a": "If it's green and moist,",
+   "show": "vết cạo lộ mô xanh ẩm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme macro of a thin twig held by an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring, a rice-grain-sized scrape showing bright moist green tissue under the bark. 100mm macro lens, f/11, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-81.mp4"
+   ]
+  },
+  {
+   "id": "106-82",
+   "t": "G",
+   "a": "If your nail gets down to the wood,",
+   "show": "thẻ: gỗ sống trắng ngà · gỗ chết sẫm",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "LIVE WOOD",
+      "WHITISH-YELLOW"
+     ],
+     [
+      "DEAD WOOD",
+      "DARKER"
+     ]
+    ]
+   },
+   "claim": "C15 C16",
+   "hold": 9,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-83",
+   "t": "V",
+   "a": "If it's brown and dry,",
+   "show": "vết cạo nâu khô, ngón cái chuyển xuống thấp",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme macro of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a thin twig with a scrape showing dry brown tissue, the thumb then moving lower toward the trunk. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-83.mp4"
+   ]
+  },
+  {
+   "id": "106-84",
+   "t": "V",
+   "a": "Keep working down until you find green,",
+   "show": "cạo gần thân thấy xanh",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme macro of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring making a tiny scrape near the base of a lemon branch by the trunk, green tissue showing. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-84.mp4"
+   ]
+  },
+  {
+   "id": "106-85",
+   "t": "V",
+   "a": "There's a second check for the thin twigs.",
+   "show": "uốn nhẹ cành nhỏ còn dẻo",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring bending a very thin lemon twig gently, the twig flexing without breaking. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-85.mp4"
+   ]
+  },
+  {
+   "id": "106-86",
+   "t": "V",
+   "a": "Dead wood snaps clean",
+   "show": "cành khô gãy gọn giữa hai tay",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring snapping a small dry brown twig cleanly in two. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-86.mp4",
+    "106-86-2.mp4"
+   ]
+  },
+  {
+   "id": "106-87",
+   "t": "V",
+   "a": "Say you find green.",
+   "show": "chanh thưa lá chờ trên đôn bên cửa sổ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A sparse potted lemon tree waiting quietly on a stand by the window, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "tree",
+   "claim": "C26",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-87.mp4"
+   ]
+  },
+  {
+   "id": "106-88",
+   "t": "G",
+   "a": "Keep checking with your finger,",
+   "show": "thẻ chờ: ngón tay · đĩa trống · ánh sáng",
+   "card": {
+    "kind": "table",
+    "title": "FOUND GREEN? WAIT",
+    "rows": [
+     [
+      "FINGER",
+      "check before you pour"
+     ],
+     [
+      "SAUCER",
+      "keep it empty"
+     ],
+     [
+      "LIGHT",
+      "keep it coming"
+     ]
+    ]
+   },
+   "claim": "C04 C09 C07",
+   "hold": 7,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "106-89",
+   "t": "V",
+   "a": "Say you find a stretch that's brown all the way.",
+   "show": "tay đặt cưa tỉa (gập) xuống, chưa cắt",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring laying a small closed folding pruning saw down on a counter beside a potted lemon tree with one brown branch. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C15",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-89.mp4",
+    "106-89-2.mp4"
+   ]
+  },
+  {
+   "id": "106-90",
+   "t": "V",
+   "a": "Come spring, the tree will show you where it's alive.",
+   "show": "một chồi lá nhỏ trong nắng xuân (minh hoạ)",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Extreme close-up of one tiny fresh green leaf bud on a thin lemon twig in warm spring window light. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C15 C28",
+   "set": "SET_KITCHEN",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "note": "chồi = minh hoạ",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-90.mp4"
+   ]
+  },
+  {
+   "id": "106-91",
+   "t": "V",
+   "a": "And if the whole thing's brown,",
+   "show": "cây khô nâu toàn bộ, ánh xám",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A completely brown dry leafless potted lemon tree beside a gray winter window, subdued light. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-91.mp4",
+    "106-91-2.mp4"
+   ]
+  },
+  {
+   "id": "106-92",
+   "t": "V",
+   "a": "Scratch near the base before you decide, though.",
+   "show": "móng tay cạo vỏ sát gốc",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Extreme close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring scraping a tiny patch of bark near the base of a lemon trunk just above the soil. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "branch",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-92.mp4"
+   ]
+  },
+  {
+   "id": "106-93",
+   "t": "V",
+   "a": "So tonight, before the watering can comes out,",
+   "show": "tối: ngón tay cắm vào đất (gọi lại mẹo)",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Evening: an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring pushing one finger into the soil of a terracotta pot holding a lemon tree, a galvanized watering can waiting beside it, warm lamp light. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "water",
+   "claim": "C04",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "106-93.mp4"
+   ]
+  },
+  {
+   "id": "106-94",
+   "t": "V",
+   "a": "Then peek in the saucer.",
+   "show": "đĩa lót khô sạch dưới chậu",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of a dry empty terracotta saucer under a potted lemon tree, warm lamp light. 100mm macro lens, f/8, slow lateral slide. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "pot",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-94.mp4"
+   ]
+  },
+  {
+   "id": "106-95",
+   "t": "V",
+   "a": "If you check before you pour,",
+   "show": "chanh khoẻ trong nắng sớm",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A dwarf potted Meyer lemon tree with glossy oval pointed leaves growing singly on thin green-brown twigs from one slender woody trunk, in a terracotta pot, healthy and glossy, glowing in early morning winter sun, in a Midwest farmhouse room in winter beside a tall paned window, soft daylight, snow softly blurred outside. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "tree",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-95.mp4",
+    "106-95-2.mp4"
+   ]
+  },
+  {
+   "id": "106-96",
+   "t": "V",
+   "a": "There's more lemon tree help right here on your screen.",
+   "show": "cây lệch trái, tường trống bên phải cho màn hình kết",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A potted lemon tree placed in the left third of the frame beside a window, the right two thirds a calm plain white shiplap wall. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, soft lifted shadows, documentary realism, one slow simple motion, no text, no numbers, no logo.",
+   "topic": "tree",
+   "claim": "-",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "106-96.mp4"
+   ]
+  }
+ ]
+}

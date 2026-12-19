@@ -7,12 +7,13 @@ Usage:
 
 plan: khớp câu mở với voice.srt, chia shot theo hợp đồng nhịp, gán clip của chính cảnh trước, ghi footage/shotlist.csv.
 Hết clip của cảnh thì mượn theo nhóm chủ đề; cột fallback: 0 đúng cảnh · 1 cùng chủ đề · 2 chủ đề gần · 3 chưa có hình.
-Hợp đồng: 0–1′ shot ≤3,0s (TB ≤2,2) · 1–3′ ≤4,0s (TB ≤3,0) · sau 3′ ≤4,0s (TB ≤3,5); một file ≤3 lần, không lặp trong 60s.
+Hợp đồng: 0–1′ shot ≤3,0s (TB ≤2,2) · 1–3′ ≤4,0s (TB ≤3,0) · sau 3′ ≤4,0s (TB ≤3,5); một file ≤2 lần toàn video, không lặp trong 60s.
 Chữ: Impact vàng (từ khóa), thẻ nguồn nền tối ở trên giữa, mỗi chữ có woosh. Giọng chuẩn -14 LUFS. Nhạc nền trộn sau bằng tools/garden_music.py.
 Nâng cấp 30/11/2026 (references/garden-doc-visual-bible.md): có voice/voice.words.json (tools/eleven_voice.py) thì dùng mốc thật từng từ thay vì chia đều trong câu SRT;
 áp look màu theo trường "look" của cảnh (mặc định "look" ở đầu map, bộ lọc trong tools/garden_look.py); trộn tiếng nền "amb" và foley "foley" từ _LIBRARY/sfx.
 """
 import argparse
+import concurrent.futures
 import csv
 import difflib
 import json
@@ -25,6 +26,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import garden_cards
+import garden_remotion
 from garden_look import LOOKS
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -173,16 +175,18 @@ def cmd_plan(a):
         last[f] = t
         return round(off, 2)
 
-    max_uses = int(m.get("rules", {}).get("max_uses_per_clip", 3))
+    max_uses = min(2, int(m.get("rules", {}).get("max_uses_per_clip", 2)))
 
     def ok(f, t):
+        if uses.get(f, 0) >= max_uses:
+            return False
         if m.get("rules", {}).get("no_repeat"):
             if f not in durs:
                 durs[f] = probe(f)
             lo_, hi_ = trim.get(f, (0.0, durs[f]))
             if hi_ - pos.get(f, lo_ + 0.2) < 1.2:  # clip đã dùng hết đoạn mới → không mượn nữa
                 return False
-        return uses.get(f, 0) < max_uses and t - last.get(f, -999) >= 60
+        return t - last.get(f, -999) >= 60
 
     # Clip mượn không được dùng trước cảnh của chính nó dưới 60 giây; clip AI chỉ mượn sau cảnh của nó (tránh lộ hình trước lời đọc).
     home = {}
@@ -198,6 +202,7 @@ def cmd_plan(a):
         return ok(f, t) and (t >= st or (kind != "V" and st - t >= 60)) and not any(k in f for k in no_borrow)
 
     busy = 0.0  # thẻ có "hold" dài hơn cảnh của nó giữ màn hình sang cảnh sau; cảnh sau bắt đầu từ đây để không chồng shot (lệch tiếng).
+    prev_file = ""  # chống lặp liên tiếp cùng 1 clip/góc máy (round-robin A-B-C)
     for s in m["scenes"]:
         t = max(s["start"], busy)
         if t >= s["end"] - 0.01:
@@ -207,6 +212,7 @@ def cmd_plan(a):
             ge = min(ge, total_end)
             shots.append({"scene": s["id"], "start": t, "end": ge, "type": "G", "file": "", "in": 0, "fallback": 0})
             t = busy = ge
+            prev_file = ""
         inner = [c for c in cuts if s["start"] + 1.2 < c < s["end"] - 1.0]
         while t < s["end"] - 0.01:
             avg, mx = limits(t)
@@ -216,15 +222,17 @@ def cmd_plan(a):
                 e = s["end"] if s["end"] - t <= mx else (t + s["end"]) / 2
             own = [f for f in pool.get(s["id"], []) if ok(f, t)]
             if m.get("rules", {}).get("no_repeat"):
-                # Không lặp hình: phát tiếp đoạn chưa dùng của clip trong cảnh (đoạn nối nhau, không quay lại đầu clip).
+                # Không lặp hình, không lặp liền kề & tuyệt đối không vượt quá max_uses (≤2 lần/toàn video).
                 def left(f):
                     if f not in durs:
                         durs[f] = probe(f)
                     lo_, hi_ = trim.get(f, (0.0, durs[f]))
                     return hi_ - pos.get(f, lo_ + 0.2)
-                own = [f for f in pool.get(s["id"], []) if left(f) >= min(e - t, 1.2)]
+                own = [f for f in pool.get(s["id"], []) if f != prev_file and uses.get(f, 0) < max_uses and left(f) >= min(e - t, 1.2)]
             fb = 0
             if own:
+                # Ưu tiên footage thật trên cảnh S + đảo góc máy A-B-C, ít dùng nhất trước.
+                own.sort(key=lambda x: (x == prev_file, (s["t"] == "S" and x.startswith(str(ai))), uses.get(x, 0), last.get(x, -999)))
                 f = own[0]
                 if f in trim:
                     e = min(e, t + trim[f][1] - trim[f][0] - 0.2)
@@ -235,7 +243,10 @@ def cmd_plan(a):
                 tp = s.get("topic") or topic_of.get(s["id"], last_resort[0])
                 for lvl, k in enumerate([tp] + fb_order.get(tp, []) + [x for x in last_resort if x in by_topic]):
                     # Clip đã trim chỉ nhận shot ngắn hơn đoạn dùng được, để không chạy lố sang đoạn đã bỏ.
-                    nb = sorted([x for x in by_topic.get(k, []) if borrow_ok(x, t) and (x not in trim or trim[x][1] - trim[x][0] - 0.2 >= e - t)], key=lambda x: uses.get(x, 0))
+                    nb = sorted(
+                        [x for x in by_topic.get(k, []) if x != prev_file and borrow_ok(x, t) and (x not in trim or trim[x][1] - trim[x][0] - 0.2 >= e - t)],
+                        key=lambda x: (x.startswith(str(ai)), uses.get(x, 0), last.get(x, -999)),
+                    )
                     if nb:
                         f, fb = nb[0], 1 if lvl == 0 else 2
                         break
@@ -244,6 +255,7 @@ def cmd_plan(a):
             # Loại shot tính theo file thật đang dùng, không theo loại của cảnh, để tỉ lệ stock/AI đúng hợp đồng.
             kind = "V" if f.startswith(str(ai)) else "S"
             shots.append({"scene": s["id"], "start": round(t, 2), "end": round(e, 2), "type": kind, "file": f, "in": take(f, t, e - t) if f else 0, "fallback": fb})
+            prev_file = f
             t = e
     # Shot < 0,12 s (thường do thẻ đồ hoạ dài hơn cảnh vài centigiây) ở 24 fps làm tròn về 0 khung → part rỗng → concat gãy, video ngắn hơn tiếng (video 105, 02/12/2026). Gộp vào shot trước.
     merged = []
@@ -260,6 +272,7 @@ def cmd_plan(a):
         w.writeheader()
         w.writerows(shots)
     json.dump({s["id"]: {"start": s["start"], "end": s["end"], "text": s.get("text", ""), "t": s["t"], "show": s["show"], "card": s.get("card"),
+                         "overlay": s.get("overlay"), "chapter": s.get("chapter"),
                          "look": s.get("look") or m.get("look"), "amb": s.get("amb"), "foley": s.get("foley") or []} for s in m["scenes"]},
               open(p.parent / "footage" / "scenes-timed.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     total = cues[-1][1]
@@ -268,7 +281,18 @@ def cmd_plan(a):
     for lo, hi in ((0, 60), (60, 180), (180, total)):
         d = [x["end"] - x["start"] for x in shots if lo <= x["start"] < hi and x["type"] != "G"]
         print(f"  {lo}-{hi:.0f}s: {len(d)} shot, TB {sum(d) / max(len(d), 1):.2f}s, dài nhất {max(d, default=0):.2f}s")
-    print(f"  file dùng: {len(uses)}/{len({f for v in pool.values() for f in v})} · đúng cảnh {sum(x['fallback'] == 0 and x['type'] != 'G' for x in shots)} · cùng chủ đề {sum(x['fallback'] == 1 for x in shots)} · chủ đề gần {sum(x['fallback'] == 2 for x in shots)} · chưa có hình {missing} {need}")
+    consec = sum(1 for a_, b_ in zip(shots, shots[1:]) if a_["type"] != "G" and b_["type"] != "G" and a_["file"] and a_["file"] == b_["file"])
+    # Đếm lặp clip trong cùng 1 cảnh (chỉ số chống nhàm bối cảnh)
+    by_sc = {}
+    for x in shots:
+        if x["type"] != "G" and x["file"]:
+            by_sc.setdefault(x["scene"], []).append(x["file"])
+    in_sc_reuse = sum(len(v) - len(set(v)) for v in by_sc.values())
+    long_sc = [sid for sid, v in by_sc.items() if len(v) >= 4]
+    over_max = [(pathlib.Path(f).name, n) for f, n in uses.items() if n > max_uses]
+    print(f"  file dùng: {len(uses)}/{len({f for v in pool.values() for f in v})} · đúng cảnh {sum(x['fallback'] == 0 and x['type'] != 'G' for x in shots)} · cùng chủ đề {sum(x['fallback'] == 1 for x in shots)} · chủ đề gần {sum(x['fallback'] == 2 for x in shots)} · lặp liền kề {consec} · lặp trong cảnh {in_sc_reuse} · cảnh ≥4 shot {len(long_sc)} · vượt >{max_uses} lần {len(over_max)} · chưa có hình {missing} {need}")
+    if over_max:
+        print("  🔴 CẢNH BÁO VƯỢT QUÁ GIỚI HẠN LẦN DÙNG:", over_max[:10])
     print("  đồ họa dài nhất: " + ", ".join(f"{x['scene']} {x['end'] - x['start']:.0f}s" for x in sorted([x for x in shots if x['type'] == 'G'], key=lambda x: x['start'] - x['end'])[:4]))
 
 
@@ -298,8 +322,20 @@ def text_png(text, path):
     im.save(path)
 
 
-def card_clip(card, d, out):
-    """Dựng thẻ đồ họa thành clip; thẻ nhiều PNG hiện dần theo card.at. Trả các giây có đổi hình (để gắn woosh)."""
+def card_clip(card, d, out, cache_dir=None, frames=None):
+    """Dựng thẻ đồ họa thành clip: ưu tiên Remotion 24fps nếu card thuộc Garden Studio, chuẩn hóa time_base khớp 100% concat -c copy."""
+    if garden_remotion.is_remotion_card(card):
+        raw_out = out.with_name(out.stem + "_remotion_raw.mp4")
+        garden_remotion.render_card(card, d, raw_out, cache_dir=cache_dir)
+        n_frames = frames if frames is not None else max(1, round(d * FPS))
+        run([
+            "ffmpeg", "-y", "-v", "error", "-i", str(raw_out),
+            "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},tpad=stop_mode=clone:stop_duration=1,fps={FPS},format=yuv420p",
+            "-frames:v", str(n_frames),
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(out),
+        ])
+        raw_out.unlink(missing_ok=True)
+        return [0.0]
     pngs = garden_cards.render(card, str(out.with_suffix("")))
     at = card.get("at") or [i / len(pngs) for i in range(len(pngs))]
     marks = [x * d for x in at]
@@ -333,7 +369,7 @@ def cmd_render(a):
         sys.exit(f"còn shot chưa có hình: {missing}")
     # crop trong map: [x, y, w, h] theo tỉ lệ khung, áp cho mọi lượt dùng clip đó (cắt chữ, logo lọt vào hình).
     crops = {s.get("file") or s["id"] + ".mp4": s["crop"] for s in json.loads(p.read_text(encoding="utf-8"))["scenes"] if s.get("crop")}
-    parts, woosh_at, spans = [], [], []
+    jobs = []
     for i, s in enumerate(sel):
         st, en = max(float(s["start"]), t0), min(float(s["end"]), t1)
         # Làm tròn theo mốc tuyệt đối để sai số từng shot không cộng dồn thành lệch tiếng.
@@ -343,45 +379,114 @@ def cmd_render(a):
             continue
         d = frames / FPS
         out = build / "parts" / f"{i:04d}.mp4"
-        spans.append((round((st - t0) * FPS) / FPS, round((en - t0) * FPS) / FPS))
+        span = (round((st - t0) * FPS) / FPS, round((en - t0) * FPS) / FPS)
+        jobs.append((i, s, st, d, frames, out, span))
+
+    def _render_job(job):
+        i, s, st, d, frames, out, span = job
+        resume = getattr(a, "resume", False)
+        if resume and out.is_file() and out.stat().st_size > 4096:
+            marks = [0.0] if s["type"] == "G" else []
+            return (i, out, span, s["type"], [st - t0 + x for x in marks])
+        tmp = out.with_suffix(".tmp.mp4")
         if s["type"] == "G":
-            marks = card_clip(scenes[s["scene"]]["card"], d, out)
-            woosh_at += [st - t0 + x for x in marks]
+            marks = card_clip(scenes[s["scene"]]["card"], d, tmp, cache_dir=build / "remotion", frames=frames)
+            tmp.replace(out)
+            return (i, out, span, "G", [st - t0 + x for x in marks])
+        cr = crops.get(pathlib.Path(s["file"]).name)
+        pre = f"crop=iw*{cr[2]}:ih*{cr[3]}:iw*{cr[0]}:ih*{cr[1]}," if cr else ""
+        lk = LOOKS.get((scenes.get(s["scene"]) or {}).get("look") or "", "")
+        if KENBURNS:
+            dirx = "(iw-ow)*t/%.3f" % d if i % 2 else "(iw-ow)*(1-t/%.3f)" % d
+            fit = (f"scale={int(W * 1.06)}:{int(H * 1.06)}:force_original_aspect_ratio=increase,crop={int(W * 1.06)}:{int(H * 1.06)},"
+                   f"tpad=stop_mode=clone:stop_duration=5,crop={W}:{H}:'{dirx}':'(ih-oh)/2'")
         else:
-            cr = crops.get(pathlib.Path(s["file"]).name)
-            pre = f"crop=iw*{cr[2]}:ih*{cr[3]}:iw*{cr[0]}:ih*{cr[1]}," if cr else ""
-            lk = LOOKS.get((scenes.get(s["scene"]) or {}).get("look") or "", "")
-            if KENBURNS:
-                dirx = "(iw-ow)*t/%.3f" % d if i % 2 else "(iw-ow)*(1-t/%.3f)" % d
-                fit = (f"scale={int(W * 1.06)}:{int(H * 1.06)}:force_original_aspect_ratio=increase,crop={int(W * 1.06)}:{int(H * 1.06)},"
-                       f"tpad=stop_mode=clone:stop_duration=5,crop={W}:{H}:'{dirx}':'(ih-oh)/2'")
-            else:
-                fit = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},tpad=stop_mode=clone:stop_duration=5"
-            vf = f"{pre}{fit},{lk + ',' if lk else ''}fps={FPS},format=yuv420p"
-            run(["ffmpeg", "-y", "-v", "error", "-ss", s["in"], "-i", s["file"], "-frames:v", str(frames), "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(out)])
-        parts.append(out)
+            fit = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},tpad=stop_mode=clone:stop_duration=5"
+        vf = f"{pre}{fit},{lk + ',' if lk else ''}fps={FPS},format=yuv420p"
+        run(["ffmpeg", "-y", "-v", "error", "-ss", s["in"], "-i", s["file"], "-frames:v", str(frames), "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(tmp)])
+        tmp.replace(out)
+        return (i, out, span, s["type"], [])
+
+    workers = max(1, int(getattr(a, "workers", 4) or 4))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+        results = list(ex.map(_render_job, jobs))
+    parts = [r[1] for r in results]
+    spans = [r[2] for r in results]
+    part_types = [r[3] for r in results]
+    woosh_at = [w for r in results for w in r[4]]
     texts = []
+    alpha_overlays = []
+    remotion_cache = build / "remotion"
+    # Tìm mốc bắt đầu thẻ G kế tiếp để chỉ cắt ngắn Alpha trước thẻ G (cho phép Alpha trượt mượt qua các cú cắt micro-beat sống).
+    g_starts = sorted(sc["start"] for sc in scenes.values() if sc["t"] == "G")
     for k, sc in scenes.items():
-        if sc["text"] and sc["t"] != "G" and t0 <= sc["start"] < t1:
+        if sc["t"] == "G" or not (t0 <= sc["start"] < t1):
+            continue
+        if sc.get("text"):
             png = build / "parts" / f"text_{k}.png"
             text_png(sc["text"], png)
             texts.append((sc["start"] - t0, min(sc["start"] - t0 + max(2.5, min(4.0, sc["end"] - sc["start"])), t1 - t0), png))
-    # Chữ đốt thẳng vào từng shot nó đè lên: một lệnh overlay gộp cả video từng làm mất chữ, rồi treo giữa chừng ở bản dài.
-    for i, (st, en) in enumerate(spans):
-        hit = [x for x in texts if x[0] < en and x[1] > st]
-        if not hit:
-            continue
-        cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(parts[i])]
+        for ov_field, default_comp, default_dur in (("chapter", "GardenChapterBadge", 4.0), ("overlay", "GardenStatOverlay", 4.2)):
+            ov = sc.get(ov_field)
+            if not isinstance(ov, dict):
+                continue
+            ov_offset = float(ov.get("offset", 0.0))
+            ov_req = float(ov.get("duration_s", ov.get("durationSec", default_dur)))
+            ov_abs_start = sc["start"] + ov_offset
+            nxt_g = next((gs for gs in g_starts if gs > ov_abs_start + 0.1), total)
+            avail = max(0.0, nxt_g - ov_abs_start - 0.12)
+            ov_dur = min(ov_req, avail) if avail >= 1.5 else ov_req
+            ov_start = ov_abs_start - t0
+            ov_end = min(ov_start + ov_dur, t1 - t0)
+            if ov_end <= ov_start + 0.5:
+                continue
+            mov = build / "parts" / f"{ov_field}_{k}.mov"
+            ov_spec = dict(ov)
+            ov_spec.setdefault("comp", default_comp)
+            garden_remotion.render_overlay(ov_spec, ov_dur, mov, cache_dir=remotion_cache)
+            alpha_overlays.append((ov_start, ov_end, mov))
+    # Chữ PNG + lớp phủ Alpha ProRes 4444 (.mov) đốt thẳng vào từng shot nó đè lên (đồng bộ PTS mượt qua nhiều lần cắt shot).
+    # KHÔNG BAO GIỜ chồng Alpha lên thẻ G toàn màn hình.
+    def _burn_one(idx):
+        st, en = spans[idx]
+        if idx < len(part_types) and part_types[idx] == "G":
+            return parts[idx]
+        hit_png = [x for x in texts if x[0] < en and x[1] > st]
+        hit_mov = [x for x in alpha_overlays if x[0] < en and x[1] > st]
+        if not hit_png and not hit_mov:
+            return parts[idx]
+        cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(parts[idx])]
         fc, cur = [], "[0:v]"
-        for k, (a_, b_, png) in enumerate(hit):
+        in_idx = 1
+        for a_, b_, png in hit_png:
             cmd += ["-framerate", str(FPS), "-loop", "1", "-i", str(png)]
-            fc.append(f"{cur}[{k + 1}:v]overlay=enable='between(t,{a_ - st:.3f},{b_ - st:.3f})':shortest=1[v{k}]")
-            cur = f"[v{k}]"
-        out = parts[i].with_name(parts[i].stem + "_t.mp4")
-        run(cmd + ["-filter_complex", ";".join(fc) + f";{cur}format=yuv420p[vout]", "-map", "[vout]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(out)])
-        parts[i] = out
+            fc.append(f"{cur}[{in_idx}:v]overlay=enable='between(t,{max(0.0, a_ - st):.3f},{min(en - st, b_ - st):.3f})':shortest=1[v{in_idx}]")
+            cur = f"[v{in_idx}]"
+            in_idx += 1
+        for a_, b_, mov in hit_mov:
+            trim_in = max(0.0, st - a_)
+            delay = max(0.0, a_ - st)
+            vis_end = min(en - st, b_ - st)
+            if trim_in > 0.001:
+                cmd += ["-ss", f"{trim_in:.4f}", "-i", str(mov)]
+                fc.append(f"[{in_idx}:v]format=yuva444p10le,setpts=PTS-STARTPTS[ov{in_idx}]")
+            else:
+                cmd += ["-i", str(mov)]
+                fc.append(f"[{in_idx}:v]format=yuva444p10le,setpts=PTS-STARTPTS+{delay:.4f}/TB[ov{in_idx}]")
+            fc.append(f"{cur}[ov{in_idx}]overlay=enable='between(t,{delay:.3f},{vis_end:.3f})':eof_action=pass:shortest=0[v{in_idx}]")
+            cur = f"[v{in_idx}]"
+            in_idx += 1
+        out_t = parts[idx].with_name(parts[idx].stem + "_t.mp4")
+        tmp_t = out_t.with_suffix(".tmp.mp4")
+        run(cmd + ["-filter_complex", ";".join(fc) + f";{cur}format=yuv420p[vout]", "-map", "[vout]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-an", str(tmp_t)])
+        tmp_t.replace(out_t)
+        return out_t
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+        parts = list(ex.map(_burn_one, range(len(spans))))
     lst = build / "parts" / "list.txt"
     lst.write_text("\n".join(f"file '{x.as_posix()}'" for x in parts), encoding="utf-8")
+    # Chỉ phát hiệu ứng chuyển cảnh thật êm cho thẻ G toàn màn hình + chữ PNG cũ (KHÔNG bắn woosh lên lớp phủ Alpha).
     woosh_at += [x[0] for x in texts]
     aud = build / "parts" / "audio.m4a"
     cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", str(p.parent / "voice" / "voice.mp3")]
@@ -391,22 +496,23 @@ def cmd_render(a):
     labels = "[voice]"
     for k, a_ in enumerate(woosh_at):
         ms = int(a_ * 1000)
-        amix.append(f"[{1 + k}:a]volume=0.5,adelay={ms}|{ms}[s{k}]")
+        amix.append(f"[{1 + k}:a]lowpass=f=1500,volume=0.10,adelay={ms}|{ms}[s{k}]")
         labels += f"[s{k}]"
-    # Tiếng nền (gộp cảnh liền nhau cùng amb) + foley đầu cảnh — bible mục 11; thiếu tệp thì bỏ qua và báo.
+    # Tiếng nền (gộp cảnh liền nhau cùng amb) + foley đầu cảnh — cắt sạch nếu bật --no-amb / --no-foley; lọc âm dịu chuẩn phát thanh.
     beds, hits, miss, cur = [], [], set(), None
     for k, sc in sorted(scenes.items(), key=lambda kv: kv[1]["start"]):
         if sc["end"] <= t0 or sc["start"] >= t1:
             continue
-        am = sc.get("amb")
+        am = None if getattr(a, "no_amb", False) else sc.get("amb")
         if cur and am == cur[0] and abs(sc["start"] - cur[2]) < 0.3:
             cur[2] = sc["end"]
         else:
             if cur:
                 beds.append(cur)
             cur = [am, sc["start"], sc["end"]] if am else None
-        for j, f in enumerate(sc.get("foley") or []):
-            hits.append((f, sc["start"] + 0.15 + 0.6 * j))
+        if not getattr(a, "no_foley", False):
+            for j, f in enumerate(sc.get("foley") or []):
+                hits.append((f, sc["start"] + 0.15 + 0.6 * j))
     if cur:
         beds.append(cur)
     n_in = len(woosh_at) + 1
@@ -418,7 +524,7 @@ def cmd_render(a):
         a0, a1 = max(b0, t0) - t0, min(b1, t1) - t0
         cmd += ["-stream_loop", "-1", "-i", str(f)]
         ms = int(a0 * 1000)
-        amix.append(f"[{n_in}:a]atrim=0:{a1 - a0:.3f},afade=t=in:d=0.8,afade=t=out:st={max(a1 - a0 - 0.8, 0):.3f}:d=0.8,volume=0.12,adelay={ms}|{ms}[b{n_in}]")
+        amix.append(f"[{n_in}:a]atrim=0:{a1 - a0:.3f},highpass=f=120,lowpass=f=1600,afade=t=in:d=0.8,afade=t=out:st={max(a1 - a0 - 0.8, 0):.3f}:d=0.8,volume=0.025,adelay={ms}|{ms}[b{n_in}]")
         labels += f"[b{n_in}]"
         n_in += 1
     for key, at in hits:
@@ -430,12 +536,15 @@ def cmd_render(a):
             continue
         cmd += ["-i", str(f)]
         ms = int((at - t0) * 1000)
-        amix.append(f"[{n_in}:a]volume=0.45,adelay={ms}|{ms}[f{n_in}]")
+        amix.append(f"[{n_in}:a]lowpass=f=3500,volume=0.14,adelay={ms}|{ms}[f{n_in}]")
         labels += f"[f{n_in}]"
         n_in += 1
     if miss:
         print("THIẾU tệp tiếng nền/foley trong _LIBRARY/sfx (đã bỏ qua): " + ", ".join(sorted(miss)))
-    amix.append(f"{labels}amix=inputs={n_in}:duration=first:normalize=0[a]")
+    if n_in > 1:
+        amix.append(f"{labels}amix=inputs={n_in}:duration=first:normalize=0[a]")
+    else:
+        amix.append("[voice]acopy[a]")
     run(cmd + ["-filter_complex", ";".join(amix), "-map", "[a]", "-c:a", "aac", "-b:a", "192k", str(aud)])
     out = build / ("preview.mp4" if a.to or a.start else "final.mp4")
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(aud), "-map", "0:v", "-map", "1:a", "-c", "copy", "-movflags", "+faststart", str(out)])
@@ -460,5 +569,9 @@ if __name__ == "__main__":
     ap.add_argument("--ai-dir")
     ap.add_argument("--from", dest="start", type=float, default=0.0)
     ap.add_argument("--to", type=float)
+    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--resume", action="store_true")
+    ap.add_argument("--no-amb", action="store_true")
+    ap.add_argument("--no-foley", action="store_true")
     a = ap.parse_args()
     {"plan": cmd_plan, "render": cmd_render}[a.cmd](a)

@@ -1,0 +1,17 @@
+{
+ "allowed": [1, 2, 3, 6, 8, 10, 12, 18, 30, 55, 65, 75],
+ "_ghi_chu": {
+  "1": "one tree / one dead tip / half an inch (C17)",
+  "2": "two to three inches (C04) · second knuckle · two big jobs",
+  "3": "two to three inches (C04) · three spots (phép đo tự làm của kênh)",
+  "6": "six hours direct sun (C07)",
+  "8": "eight hours (C08)",
+  "10": "ten seconds (thao tác cạo vỏ, không phải dữ kiện)",
+  "12": "twelve to eighteen inches LED (C22)",
+  "18": "twelve to eighteen inches (C22)",
+  "30": "thirty-second job (thao tác, không phải dữ kiện)",
+  "55": "night 55-65 F (C05)",
+  "65": "day 65-75 F · night 55-65 F (C05)",
+  "75": "day 75 F (C05)"
+ }
+}

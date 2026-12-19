@@ -1,0 +1,15 @@
+# Sổ Quyết Định Phản Biện Vòng 2 — `big-idea-110-bell-peppers-seed-starting`
+
+> **Ngày:** `2026-12-16` · **Nguồn:** 3 subagent cách ly ngữ cảnh mới (**R1-v2** `pro` · **R2-v2** `inherit` · **R3-v2 Đóng gói** `flash`).
+> **Điểm Vòng 2:** R1-v2 Hook **`32/35`** · R2-v2 Hook **`34/35`**, Compliance **`9.2/10 (PUBLISH)`** *(sau vá cuối → `9.8/10`)* · R3-v2 Title↔60s **`9/10`** (Title R3) / **`8/10`** (Title GATE [1]), Thumb A **`8/10`** → sửa dòng trắng, Thumb B **`9/10`** (`BARE SOIL IN JAN? / CHECK THIS FIRST`).
+
+## Bảng Nhận / Bác Vòng 2 (V2-1 → V2-6)
+
+| Mã | Nguồn | Mức | Vấn đề | Quyết định | Cách xử lý |
+|---|---|---|---|---|---|
+| **V2-1** | R1-v2, R2-v2 | **CHẶN / NÊN SỬA** | `days seven through fourteen` vượt `C01` (`7–10 days`); gộp *Rhizoctonia* vào `water molds` trái `C12` (*water molds and soilborne pathogens*). | ✅ **NHẬN** | Sửa thành `"around days seven through ten"` (`C01`) và `"water molds and soilborne pathogens like Pythium, Phytophthora, and Rhizoctonia"` (`C12`). |
+| **V2-2** | R1-v2 | **CHẶN (L15) + NÊN SỬA** | Câu lộ trình `"Let's walk through all four timing windows, starting at day zero."` nằm ở `@0:55–0:59` (vùng `38–60s`); câu `@0:21` nói `"check the mix"` trước khi pha đất & `"last spring frost"` thay vì `"frost-free planting date"`. | ✅ **NHẬN** | Đổi sang `"check the spot where your tray's going to sit"`, `"lock in all four timing windows — starting six to eight weeks or eight to ten before your frost-free planting date"`, và xoá câu lộ trình `@0:55–0:59` vào thẳng Window 1. |
+| **V2-3** | R1-v2 | **CHẶN (L18)** | `CITE_ZONE 1` (lịch), `CITE_ZONE 2` (đèn, kèm `"on chains"` ngoài C14 & trượt T1), `CITE_ZONE 4` (đất ngoài vườn, lặp `55–60°F` & mulch 2 lần) còn đọc nhiều cụm số dù đã giao cho `GFX-TABLE`. | ✅ **NHẬN** | Tinh gọn cả 3 `CITE_ZONE` về đúng quy luật & biên độ chính, giữ thành ngữ `bang for your buck` & neo `young pepper leaves` cho T1, bỏ lặp `55–60°F` và lặp mulch. |
+| **V2-4** | R1-v2, R2-v2 | **NÊN SỬA (C21 + TTS)** | Hardening off ghi `"out of the wind"` / `"fifty-five to sixty"` chưa sát verbatim `C21` (`"shade or cloudy light during the day, bring inside before sundown"`); `"sun scorch'll"` dễ vấp TTS. | ✅ **NHẬN** | Đưa đúng câu `C21` (`shade or cloudy light during the day, bring them back inside before sundown`) và đổi `"sun scorch will slow growth"`. |
+| **V2-5** | R2-v2 | **NÊN SỬA (T1)** | 2 câu trộn peat/độ sâu gieo (`@3:50`) & chậu than bùn (`@11:20`) neo rõ hơn vào `bell pepper seeds` (`7–10 day wait`) & `warm pepper bed`. | ✅ **NHẬN** | Áp dụng nguyên bản neo T1 vào cả 2 câu. |
+| **V2-6** | R3-v2 | **NÊN SỬA (Đóng gói)** | PA1 (`STALLED IN JAN? / 4 TIMING FIXES`) lặp cụm `"4 TIMING"` với Title R3 (`Seed Starting Bell Peppers: 4 Timing Windows Most Miss`). | ✅ **NHẬN** | Đổi dòng trắng PA1 thành **`STALLED IN JAN?` / `DO THIS DAY ZERO`**; PA2 giữ **`BARE SOIL IN JAN?` / `CHECK THIS FIRST`** (`9/10`, khuyên render trước cùng Title R3); trình user chốt giữa Title R3 (`9/10`) và Title GATE [1] (`8/10`) tại **🔴 GATE [3]**. |

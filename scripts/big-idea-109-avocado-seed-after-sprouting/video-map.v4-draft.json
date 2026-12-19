@@ -1,0 +1,2555 @@
+{
+  "topics": {
+    "109-01a": [
+      "109-01a"
+    ],
+    "109-01b": [
+      "109-01b"
+    ],
+    "109-01c": [
+      "109-01c"
+    ],
+    "109-01d": [
+      "109-01d"
+    ],
+    "109-01e": [
+      "109-01e"
+    ],
+    "109-01f": [
+      "109-01f"
+    ],
+    "109-03a": [
+      "109-03a"
+    ],
+    "109-03b": [
+      "109-03b"
+    ],
+    "109-05a": [
+      "109-05a"
+    ],
+    "109-05b": [
+      "109-05b"
+    ],
+    "109-05c": [
+      "109-05c"
+    ],
+    "109-06a": [
+      "109-06a"
+    ],
+    "109-06b": [
+      "109-06b"
+    ],
+    "109-06c": [
+      "109-06c"
+    ],
+    "109-07a": [
+      "109-07a"
+    ],
+    "109-07b": [
+      "109-07b"
+    ],
+    "109-07c": [
+      "109-07c"
+    ],
+    "109-09a": [
+      "109-09a"
+    ],
+    "109-09b": [
+      "109-09b"
+    ],
+    "109-10a": [
+      "109-10a"
+    ],
+    "109-10b": [
+      "109-10b"
+    ],
+    "109-10c": [
+      "109-10c"
+    ],
+    "109-11a": [
+      "109-11a"
+    ],
+    "109-11b": [
+      "109-11b"
+    ],
+    "109-11c": [
+      "109-11c"
+    ],
+    "drain_pot": [
+      "109-12"
+    ],
+    "109-13a": [
+      "109-13a"
+    ],
+    "109-13b": [
+      "109-13b"
+    ],
+    "109-13c": [
+      "109-13c"
+    ],
+    "109-13d": [
+      "109-13d"
+    ],
+    "109-14a": [
+      "109-14a"
+    ],
+    "109-14b": [
+      "109-14b"
+    ],
+    "109-14c": [
+      "109-14c"
+    ],
+    "109-14d": [
+      "109-14d"
+    ],
+    "109-15a": [
+      "109-15a"
+    ],
+    "109-15b": [
+      "109-15b"
+    ],
+    "109-17a": [
+      "109-17a"
+    ],
+    "109-17b": [
+      "109-17b"
+    ],
+    "109-17c": [
+      "109-17c"
+    ],
+    "109-17d": [
+      "109-17d"
+    ],
+    "109-18a": [
+      "109-18a"
+    ],
+    "109-18b": [
+      "109-18b"
+    ],
+    "109-18c": [
+      "109-18c"
+    ],
+    "109-18d": [
+      "109-18d"
+    ],
+    "109-18e": [
+      "109-18e"
+    ],
+    "109-18f": [
+      "109-18f"
+    ],
+    "sink_water": [
+      "109-19"
+    ],
+    "dump_saucer": [
+      "109-20"
+    ],
+    "109-21a": [
+      "109-21a"
+    ],
+    "109-21b": [
+      "109-21b"
+    ],
+    "109-21c": [
+      "109-21c"
+    ],
+    "109-23a": [
+      "109-23a"
+    ],
+    "109-23b": [
+      "109-23b"
+    ],
+    "109-23c": [
+      "109-23c"
+    ],
+    "109-23d": [
+      "109-23d"
+    ],
+    "109-24a": [
+      "109-24a"
+    ],
+    "109-24b": [
+      "109-24b"
+    ],
+    "109-24c": [
+      "109-24c"
+    ],
+    "109-26a": [
+      "109-26a"
+    ],
+    "109-26b": [
+      "109-26b"
+    ],
+    "109-27a": [
+      "109-27a"
+    ],
+    "109-27b": [
+      "109-27b"
+    ],
+    "109-27c": [
+      "109-27c"
+    ],
+    "109-29a": [
+      "109-29a"
+    ],
+    "109-29b": [
+      "109-29b"
+    ],
+    "leggy": [
+      "109-30"
+    ],
+    "109-31a": [
+      "109-31a"
+    ],
+    "109-31b": [
+      "109-31b"
+    ],
+    "frost_win": [
+      "109-33"
+    ],
+    "109-34a": [
+      "109-34a"
+    ],
+    "109-34b": [
+      "109-34b"
+    ],
+    "109-34c": [
+      "109-34c"
+    ],
+    "109-36a": [
+      "109-36a"
+    ],
+    "109-36b": [
+      "109-36b"
+    ],
+    "109-37a": [
+      "109-37a"
+    ],
+    "109-37b": [
+      "109-37b"
+    ],
+    "109-37c": [
+      "109-37c"
+    ],
+    "109-38a": [
+      "109-38a"
+    ],
+    "109-38b": [
+      "109-38b"
+    ],
+    "109-38c": [
+      "109-38c"
+    ],
+    "109-38d": [
+      "109-38d"
+    ],
+    "109-40a": [
+      "109-40a"
+    ],
+    "109-40b": [
+      "109-40b"
+    ],
+    "bird_safe": [
+      "109-42"
+    ],
+    "109-42a": [
+      "109-42a"
+    ],
+    "109-42b": [
+      "109-42b"
+    ],
+    "109-42c": [
+      "109-42c"
+    ],
+    "dog_cat": [
+      "109-43"
+    ],
+    "109-46a": [
+      "109-46a"
+    ],
+    "109-46b": [
+      "109-46b"
+    ],
+    "109-46c": [
+      "109-46c"
+    ],
+    "evening_check": [
+      "109-47"
+    ],
+    "109-48a": [
+      "109-48a"
+    ],
+    "109-48b": [
+      "109-48b"
+    ]
+  },
+  "topic_fallback": {},
+  "topic_last": [
+    "109-01a",
+    "109-01b",
+    "109-01c",
+    "109-01d",
+    "109-01e",
+    "109-01f",
+    "109-03a",
+    "109-03b",
+    "109-05a",
+    "109-05b",
+    "109-05c",
+    "109-06a",
+    "109-06b",
+    "109-06c",
+    "109-07a",
+    "109-07b",
+    "109-07c",
+    "109-09a",
+    "109-09b",
+    "109-10a",
+    "109-10b",
+    "109-10c",
+    "109-11a",
+    "109-11b",
+    "109-11c",
+    "drain_pot",
+    "109-13a",
+    "109-13b",
+    "109-13c",
+    "109-13d",
+    "109-14a",
+    "109-14b",
+    "109-14c",
+    "109-14d",
+    "109-15a",
+    "109-15b",
+    "109-17a",
+    "109-17b",
+    "109-17c",
+    "109-17d",
+    "109-18a",
+    "109-18b",
+    "109-18c",
+    "109-18d",
+    "109-18e",
+    "109-18f",
+    "sink_water",
+    "dump_saucer",
+    "109-21a",
+    "109-21b",
+    "109-21c",
+    "109-23a",
+    "109-23b",
+    "109-23c",
+    "109-23d",
+    "109-24a",
+    "109-24b",
+    "109-24c",
+    "109-26a",
+    "109-26b",
+    "109-27a",
+    "109-27b",
+    "109-27c",
+    "109-29a",
+    "109-29b",
+    "leggy",
+    "109-31a",
+    "109-31b",
+    "frost_win",
+    "109-34a",
+    "109-34b",
+    "109-34c",
+    "109-36a",
+    "109-36b",
+    "109-37a",
+    "109-37b",
+    "109-37c",
+    "109-40a",
+    "109-40b",
+    "bird_safe",
+    "dog_cat",
+    "109-46a",
+    "109-46b",
+    "109-46c",
+    "evening_check"
+  ],
+  "video": "big-idea-109-avocado-seed-after-sprouting",
+  "script": "script.md",
+  "wpm": 145.1,
+  "bible": "garden-doc-v1",
+  "look": "GD-Day-Natural",
+  "style": "Photorealistic American home-garden documentary. Midwest American farmhouse kitchen and bright living room windowsill: butcher-block counter, white porcelain sink, terracotta pots, airy perlite potting mix, tall paned windows with soft indirect daylight, white shiplap wall. When hands appear: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring. Young indoor avocado saplings strictly have NO fruit. Full-frame cinema camera look, natural color science, true-to-life greens, clean whites, soft lifted shadows, slow steady camera.",
+  "negative": "text, captions, letters, numbers, watermark, logo, brand labels, faces, heads, reflections of faces, full body, avocado fruit on young indoor potted tree, plastic fake plants, neon oversaturated green, teal and orange grade, fisheye, extra fingers, deformed hands, fast motion, time-lapse growth, pets chewing plants",
+  "rules": {
+    "max_uses_per_clip": 2,
+    "no_repeat": true,
+    "ai_only_if_stock_missing": false,
+    "ai_label_on_screen": false,
+    "real_fallback": "V (Muse 16:9 24fps NatGeo/BBC Cinema Rigs — 1 distinct prompt per micro-beat) + S (Clean real stock) + G (Garden Studio Remotion V1 24fps) + Alpha (ProRes 4444 overlays)",
+    "voice": "Quentin ElevenLabs, voice/voice.words.json (145.1 wpm · 815.3s)",
+    "an_toan": "no_borrow locks outdoor fruiting orchard (109-38), birds (109-42), pets (109-43), and end-screen (109-48); Altered Content = YES (L34); en-US only (L28)"
+  },
+  "scenes": [
+    {
+      "id": "109-01a",
+      "t": "V",
+      "a": "Got an avocado pit to sprout",
+      "show": "Laowa probe: hạt bơ vừa nứt mầm xanh non sáng rực trong nắng mai",
+      "p": "Freshly sprouted brown avocado pit sitting half-buried in dark moist starter mix inside a small clay pot, a tender bright green shoot unfurling with tiny morning dew droplets catching warm sunlight on a rustic wooden sill. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-01a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-01a.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-01b",
+      "t": "V",
+      "a": "only to watch the leaf tips turn crispy brown?",
+      "show": "RED 100mm macro: đầu lá bơ khô nâu giòn ngược nắng",
+      "p": "Extreme close-up of a young indoor avocado leaf backlit by bright window daylight, highlighting crisp dry curling brown necrotic leaf tips and intricate translucent green veins. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-01b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-01b.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-01c",
+      "t": "V",
+      "a": "Folks, you aren't alone.",
+      "show": "ARRI 35mm wide: toàn cảnh góc cửa sổ nhà Mỹ nắng ấm đặt chậu cây",
+      "p": "Wide establishing shot of a calm Midwest American farmhouse living room bay window bathed in soft morning sunbeams, several terracotta houseplants and a young potted avocado sapling resting on a weathered wood bench. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-01c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-01c.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-01d",
+      "t": "V",
+      "a": "Viewers under our last avocado video kept asking",
+      "show": "VENICE overhead: nhìn từ trên xuống miệng chậu đất nung đóng vảy muối trắng",
+      "p": "Top-down flat-lay view of a 6-inch terracotta pot holding a young avocado sapling on a warm butcher-block counter, showing a distinct chalky white mineral salt crust ringing the clay edge beside a brass watering can. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on weathered wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no logos.",
+      "rig": "VENICE_TOP",
+      "topic": "109-01d",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-01d.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-01e",
+      "t": "V",
+      "a": "why their seed-grown trees get just so big",
+      "show": "ARRI 35mm wide: cây bơ con thân cao gầy vươn về cửa sổ tối",
+      "p": "Medium-wide shot of a tall spindly indoor avocado seedling with a bare lower stem and sparse pale leaves stretching sideways toward a dim winter window in a quiet paneled room. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-01e",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-01e.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-01f",
+      "t": "V",
+      "a": "and quit on them.",
+      "show": "RED 100mm macro: lá bơ rũ sụp trên nền đất đen ướt sũng",
+      "p": "Close-up of limp drooping young avocado leaves hanging heavily over glistening saturated black potting mud inside a dark damp terracotta pot sitting in a water-filled saucer. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-01f",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-01f.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-02",
+      "t": "G",
+      "a": "Here's the catch when growing avocado from seed:",
+      "show": "thẻ bằng chứng L6: cây trong nhà chịu muối kém hơn nhà kính 10 lần",
+      "card": {
+        "kind": "source_spotlight",
+        "skin": "parchment",
+        "kicker": "UNIVERSITY EXTENSION VERIFIED",
+        "title": "Why Indoor Avocados Burn From Salt So Fast",
+        "subtitle": "Direct indoor vs. greenhouse salinity tolerance finding",
+        "badgeRight": "UMD EXTENSION · .EDU",
+        "source": "University of Maryland Extension · Soluble Salts in Houseplants",
+        "institution": "University of Maryland Extension",
+        "docCode": "Indoor Container Salinity Guidance",
+        "excerptBefore": "Low light and closed indoor pots dramatically narrow a houseplant's margin for dissolved minerals.",
+        "highlightedQuote": "A houseplant indoors tolerates salt levels ten times lower than one in a bright greenhouse with great drainage.",
+        "excerptAfter": "When water evaporates from the pot, dissolved salts from tap water and fertilizer stay behind.",
+        "takeawayLabel": "WHY THIS MATTERS TODAY",
+        "takeawayHeadline": "10× Narrower Margin Indoors",
+        "takeawayPoints": [
+          "Indoor light is far weaker than greenhouse glass.",
+          "Shallow water sips concentrate minerals at the roots.",
+          "Checking moisture & flushing at the sink stops tip burn."
+        ]
+      },
+      "claim": "C01",
+      "hold": 5.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-03a",
+      "t": "V",
+      "a": "So here's your first move before you pour another drop.",
+      "show": "Phantom slow-mo: tay dừng vòi bình tưới đồng ngay trên chậu bơ",
+      "p": "Hands and wrists ONLY (older woman's hands, cream cable-knit cuff) pausing a brushed brass watering can spout mid-air right above a potted young avocado sapling, a single glistening water bead hanging at the spout tip before pulling back. Shot on Phantom Flex4K slow-motion at 120fps played back smoothly at 24fps, crisp suspended water droplets and mineral particles, natural morning window backlight, National Geographic natural history cinematography. Strictly no faces, no heads, no text, no watermarks.",
+      "rig": "PHANTOM_SLOMO",
+      "topic": "109-03a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-03a.mp4"
+      ],
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "stat",
+        "kicker": "FIRST CHECK",
+        "heroText": "2 INCHES",
+        "countFrom": 0,
+        "countTo": 2,
+        "countSuffix": " INCHES",
+        "subText": "Push finger down before watering",
+        "accent": "green",
+        "icon": "drop",
+        "position": "top-right",
+        "duration_s": 4.2
+      },
+      "claim": "C09"
+    },
+    {
+      "id": "109-03b",
+      "t": "V",
+      "a": "Push your finger two inches down into that pot.",
+      "show": "bàn tay ấn ngón trỏ sâu 2 inch xuống đất chậu",
+      "p": " Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-03b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-03.mp4"
+      ],
+      "claim": "C09"
+    },
+    {
+      "id": "109-04",
+      "t": "G",
+      "a": "If you can't press in two inches,",
+      "show": "thẻ kiểm tra độ ẩm 2 inch và nghịch lý úng nước",
+      "card": {
+        "kind": "gauge",
+        "skin": "parchment",
+        "kicker": "FIRST MOVE BEFORE WATERING",
+        "title": "The 2-Inch Finger Check Before Another Drop",
+        "subtitle": "Test where shallow avocado feeder roots actually breathe",
+        "badgeRight": "QUICK ROOT CHECK",
+        "source": "UC Riverside Avocado FAQ · Colorado State Extension",
+        "metrics": [
+          {
+            "kind": "scale",
+            "label": "Moisture Test Depth",
+            "unit": "\"",
+            "min": 0,
+            "max": 6,
+            "optimalMin": 1.8,
+            "optimalMax": 2.3,
+            "currentValue": 2.0,
+            "currentLabel": "2 INCHES DOWN",
+            "lowLabel": "0\" Surface Crust",
+            "midLabel": "Check Here (2\")",
+            "highLabel": "6\" Feeder Zone",
+            "note": "Dry top dust hides soggy, airless mix two inches underneath."
+          },
+          {
+            "kind": "dial",
+            "label": "What Your Finger Tells You",
+            "value": 2,
+            "max": 6,
+            "displayValue": "2\" Deep",
+            "statusLabel": "FEEL BEFORE YOU POUR",
+            "accent": "warm",
+            "note": "Cold, soggy, or hard-packed at 2 inches? Hold water — roots need air."
+          }
+        ],
+        "takeaway": "Rule #1: If you cannot press two inches into the mix, it is too dense or root-bound."
+      },
+      "claim": "C04 C09",
+      "hold": 5.0,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-05a",
+      "t": "V",
+      "a": "Even stranger — a drooping avocado can actually be drowning, not thirsty.",
+      "show": "Laowa probe: đĩa hứng đất nung ngập nước dưới tán lá bơ rũ",
+      "p": "Ground-level probe glide right along a wooden windowsill past a terracotta saucer overflowing with dark standing runoff water beneath the drooping limp leaves of a young avocado sapling. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-05a",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-05a.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-05b",
+      "t": "V",
+      "a": "Let's unpack the four mistakes that trip up sprouted pits indoors,",
+      "show": "VENICE overhead: bày biện bàn trộn đất gồm chậu đất nung, perlite, kéo cắt, thìa",
+      "p": "Clean overhead flat-lay on a sunlit cedar potting bench: an empty breathable terracotta pot with drainage hole, a scoop of loose dark potting mix with white perlite, a small metal spoon, and garden snips neatly arranged. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on weathered wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no logos.",
+      "rig": "VENICE_TOP",
+      "topic": "109-05b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-05b.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-05c",
+      "t": "V",
+      "a": "starting right at the roots.",
+      "show": "RED 100mm macro: bộ rễ trắng mảnh khỏe của cây bơ non",
+      "p": "Intimate macro portrait of delicate cream-white healthy avocado seedling feeder roots glistening faintly with moisture as they rest softly on a clean beige linen cloth on a sunlit wooden table. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-05c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-05c.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-06a",
+      "t": "V",
+      "a": "Mistake number one starts the day that pit leaves the water glass.",
+      "show": "ARRI hands: nhấc nhẹ hạt bơ nảy mầm rễ trắng khỏi ly thủy tinh",
+      "p": "Close-up of hands gently lifting a sprouted brown avocado pit with long trailing pale-white water roots out of a sunlit clear glass jar on a bright farmhouse windowsill. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-06a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-06a.mp4"
+      ],
+      "chapter": {
+        "comp": "GardenChapterBadge",
+        "badge": "MISTAKE #1",
+        "title": "The Water-Glass Shock",
+        "subtitle": "Moving sprouted roots into heavy soil",
+        "accent": "warm",
+        "duration_s": 4.0
+      },
+      "claim": "C02 C28"
+    },
+    {
+      "id": "109-06b",
+      "t": "V",
+      "a": "Under our first video on skipping toothpicks, one viewer wrote",
+      "show": "ARRI wide: bậu cửa sổ có ly thủy tinh hạt bơ đặt cạnh chậu đất nung trống",
+      "p": "Warm sunlit American kitchen windowsill displaying a glass jar holding a sprouted avocado seed next to an empty breathable terracotta pot and a small trowel of potting mix. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-06b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-06b.mp4"
+      ],
+      "claim": "C02 C28"
+    },
+    {
+      "id": "109-06c",
+      "t": "V",
+      "a": "they'd started in water, moved into soil, and finally saw what happened.",
+      "show": "RED macro: rễ mọc trong nước trắng mỏng đặt cạnh cục đất vườn đặc nặng",
+      "p": "Close-up contrast on a wooden potting tray showing fragile smooth water-grown white roots lying right next to dense dark wet clumpy soil. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-06c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-06c.mp4"
+      ],
+      "claim": "C02 C28"
+    },
+    {
+      "id": "109-07a",
+      "t": "V",
+      "a": "Starting a pit straight in porous potting mix gives faster results than water,",
+      "show": "Phantom slow-mo: đổ hỗn hợp đất tơi trộn đá perlite trắng vào chậu",
+      "p": "Loose dark organic potting soil flecked with bright white perlite granules cascading gently from cupped hands into a warm terracotta pot in crisp backlit morning window light. Shot on Phantom Flex4K slow-motion at 120fps played back smoothly at 24fps, crisp suspended water droplets and mineral particles, natural morning window backlight, National Geographic natural history cinematography. Strictly no faces, no heads, no text, no watermarks.",
+      "rig": "PHANTOM_SLOMO",
+      "topic": "109-07a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-07a.mp4"
+      ],
+      "claim": "C02 C03"
+    },
+    {
+      "id": "109-07b",
+      "t": "V",
+      "a": "and getting a young tree established in soil early supports steadier root and trunk stability.",
+      "show": "Laowa probe: gốc thân cây bơ non đứng vững chắc trên nền đất perlite thoáng",
+      "p": "Low soil-level glide toward the sturdy woody-green base of a healthy young avocado stem anchored straight in airy perlite-flecked potting mix inside a clean clay pot. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-07b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-07b.mp4"
+      ],
+      "claim": "C02 C03"
+    },
+    {
+      "id": "109-07c",
+      "t": "V",
+      "a": "Once an avocado grows roots in plain water, moving it into heavy dirt's a rough shock.",
+      "show": "RED macro: đất sét ướt nén đặc dính bết quanh chùm rễ trắng mảnh",
+      "p": "Macro view of heavy, wet, compacted dark mud clumping tightly around tender pale-white avocado roots on a wooden potting bench, showing zero air pockets. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-07c",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-07c.mp4"
+      ],
+      "claim": "C02 C03"
+    },
+    {
+      "id": "109-08",
+      "t": "G",
+      "a": "Avocados are shallow-rooted trees,",
+      "show": "thẻ rễ nông top 6 inch và pH đất 6.0–6.5",
+      "card": {
+        "kind": "gauge",
+        "skin": "parchment",
+        "kicker": "AVOCADO ROOT-ZONE BIOLOGY",
+        "title": "Shallow Feeder Roots Need Air & Slightly Acidic Soil",
+        "subtitle": "Key root-zone parameters for potted seed-grown avocado saplings",
+        "badgeRight": "SOIL & ROOT SPECS",
+        "source": "University of California Riverside Avocado FAQ",
+        "metrics": [
+          {
+            "kind": "scale",
+            "label": "Target Soil pH",
+            "min": 4.0,
+            "max": 9.0,
+            "optimalMin": 6.0,
+            "optimalMax": 6.5,
+            "currentValue": 6.25,
+            "currentLabel": "6.0–6.5 pH",
+            "lowLabel": "4.0 Acidic",
+            "midLabel": "Slightly Acidic Ideal",
+            "highLabel": "9.0 Alkaline",
+            "note": "Well-drained, slightly acidic houseplant mix keeps tender roots active."
+          },
+          {
+            "kind": "dial",
+            "label": "Active Feeder Root Depth",
+            "value": 6,
+            "max": 12,
+            "displayValue": "Top 6\"",
+            "statusLabel": "OXYGEN-HUNGRY ZONE",
+            "accent": "green",
+            "note": "Most fine feeder roots sit in the top 6 inches and snap easily when yanked."
+          }
+        ],
+        "takeaway": "Use porous potting mix in a pot with real drainage holes — ease roots in gently."
+      },
+      "claim": "C04",
+      "hold": 5.8,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-09a",
+      "t": "V",
+      "a": "On top of that, an avocado root system's unusually touchy.",
+      "show": "RED macro: mạng lưới rễ tơ mỏng mảnh như sợi chỉ của cây bơ",
+      "p": "Ultra-sharp macro shot of gossamer-thin pale avocado feeder roots radiating outward from a young brown pit, softly backlit against dark linen. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-09a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-09a.mp4"
+      ],
+      "claim": "C05"
+    },
+    {
+      "id": "109-09b",
+      "t": "V",
+      "a": "Drop the root ball into a pot or yank off clinging soil,",
+      "show": "ARRI hands: đôi tay nâng niu bầu rễ đặt êm vào chậu",
+      "p": " Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-09b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-09.mp4"
+      ],
+      "claim": "C05"
+    },
+    {
+      "id": "109-10a",
+      "t": "V",
+      "a": "If you've already sprouted your pit in a jar of water, don't panic.",
+      "show": "ARRI wide: bàn bếp sáng ấm có ly hạt bơ nảy mầm và chậu đất nung sẵn sàng sang chậu",
+      "p": "Calm bright kitchen counter scene with a glass jar containing a freshly sprouted avocado pit resting beside a clean 6-inch terracotta pot and a linen cloth in gentle morning light. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-10a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-10a.mp4"
+      ],
+      "claim": "C06"
+    },
+    {
+      "id": "109-10b",
+      "t": "V",
+      "a": "Move it into a well-drained houseplant mix as soon as the main stem pushes out the top",
+      "show": "Laowa probe: chồi thân chính xanh mướt vừa nhú vươn lên từ hạt bơ tách đôi",
+      "p": "Low-angle wide macro gliding past a split brown avocado seed as a crisp emerald-green main stem pushes straight upward out of the cleft in sunlit porous potting mix. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-10b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-10b.mp4"
+      ],
+      "claim": "C06"
+    },
+    {
+      "id": "109-10c",
+      "t": "V",
+      "a": "don't leave it sitting in water for months.",
+      "show": "RED macro: bộ rễ rối đặc trong lọ nước đục lâu ngày",
+      "p": "Close-up through glass of an overgrown tangled mass of browned, cramped avocado roots coiled tightly inside a cloudy glass jar with mineral residue rings. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-10c",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-10c.mp4"
+      ],
+      "claim": "C06"
+    },
+    {
+      "id": "109-11a",
+      "t": "V",
+      "a": "Set the broad, flat end down so the pointed tip's poking about half an inch to one inch",
+      "show": "hạt bơ đặt đầu bằng xuống đất, đầu nhọn nhô 0.5-1 inch",
+      "p": " Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-11a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-11.mp4"
+      ],
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "stat",
+        "kicker": "PLANTING DEPTH",
+        "heroText": "½–1 INCH",
+        "subText": "Leave pointed tip above the mix",
+        "accent": "green",
+        "icon": "leaf",
+        "position": "top-right",
+        "duration_s": 4.2
+      },
+      "claim": "C07 C08"
+    },
+    {
+      "id": "109-11b",
+      "t": "V",
+      "a": "And fair warning: if that pit splits open as the root emerges,",
+      "show": "RED macro: vết nứt tự nhiên dọc hạt bơ để lộ rễ cọc trắng",
+      "p": "Macro close-up of a healthy brown avocado pit naturally splitting lengthwise down the center seam as a strong cream-white taproot emerges cleanly downward into airy soil. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-11b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-11b.mp4"
+      ],
+      "claim": "C07 C08"
+    },
+    {
+      "id": "109-11c",
+      "t": "V",
+      "a": "don't crack the two halves apart, because a broken pit won't grow.",
+      "show": "VENICE overhead: đặt cạnh hạt nguyên đang nứt với hai mảnh hạt vỡ hỏng",
+      "p": "Overhead documentary comparison on a rustic wooden potting board: on the left an intact split pit nestled in soil with a green sprout, on the right two separated broken dry pit halves that failed to sprout. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on weathered wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no logos.",
+      "rig": "VENICE_TOP",
+      "topic": "109-11c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-11c.mp4"
+      ],
+      "claim": "C07 C08"
+    },
+    {
+      "id": "109-12",
+      "t": "S",
+      "a": "Pick a pot with real drainage holes,",
+      "show": "đáy chậu đất nung có lỗ thoát nước và đất tơi",
+      "q": [
+        "potting soil mix perlite terracotta pot",
+        "repotting indoor plant terracotta pot soil"
+      ],
+      "alt": "109-07",
+      "topic": "drain_pot",
+      "claim": "C14",
+      "set": "SET_KITCHEN",
+      "look": "GD-Day-Natural",
+      "who": "none"
+    },
+    {
+      "id": "109-13a",
+      "t": "V",
+      "a": "That brings us to mistake number two — watering by the calendar",
+      "show": "VENICE overhead: cuốn lịch giấy mở bên cạnh bình tưới đầy nước",
+      "p": "Overhead shot on a bright kitchen wood table showing an open paper desk calendar (blank decorative grid with no readable words) and pencil sitting right beside a full olive-green metal watering can. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on weathered wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no logos.",
+      "rig": "VENICE_TOP",
+      "topic": "109-13a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-13a.mp4"
+      ],
+      "chapter": {
+        "comp": "GardenChapterBadge",
+        "badge": "MISTAKE #2",
+        "title": "Watering by the Calendar",
+        "subtitle": "Why wet roots still make leaves wilt",
+        "accent": "warm",
+        "duration_s": 4.0
+      },
+      "claim": "C09"
+    },
+    {
+      "id": "109-13b",
+      "t": "V",
+      "a": "instead of testing those shallow avocado roots.",
+      "show": "Laowa probe: cận sát bề mặt đất tối ướt sũng trong miệng chậu",
+      "p": "Soil-level wide macro creeping along the rim of a terracotta pot revealing dark glossy water-saturated potting mix pooling around the stem base. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-13b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-13b.mp4"
+      ],
+      "claim": "C09"
+    },
+    {
+      "id": "109-13c",
+      "t": "V",
+      "a": "Since most feeder roots sit in the top six inches and need oxygen,",
+      "show": "RED macro: cấu trúc hạt đất tơi xốp có túi khí và hạt đá perlite trắng",
+      "p": "Extreme macro cross-view of loose crumbly dark potting mix filled with porous white perlite nuggets and visible open air pockets catching warm side sunlight. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-13c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-13c.mp4"
+      ],
+      "claim": "C09"
+    },
+    {
+      "id": "109-13d",
+      "t": "V",
+      "a": "you'll suffocate them fast if you water every Wednesday and Sunday without checking.",
+      "show": "Phantom slow-mo: dòng nước dội mạnh ngập lênh láng lên mặt đất vốn đã ướt đen",
+      "p": "Heavy splashing stream of water pouring from a watering can spout onto already dark, puddled, saturated potting soil inside a terracotta pot, flooding the rim. Shot on Phantom Flex4K slow-motion at 120fps played back smoothly at 24fps, crisp suspended water droplets and mineral particles, natural morning window backlight, National Geographic natural history cinematography. Strictly no faces, no heads, no text, no watermarks.",
+      "rig": "PHANTOM_SLOMO",
+      "topic": "109-13d",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-13d.mp4"
+      ],
+      "claim": "C09"
+    },
+    {
+      "id": "109-14a",
+      "t": "V",
+      "a": "Remember that two-inch finger check? Pair it with a dirt-cheap trick: lift the whole pot",
+      "show": "nhấc chậu cảm nhận trọng lượng",
+      "p": " Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-14a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-14.mp4"
+      ],
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "stat",
+        "kicker": "NO-COST CHECK",
+        "heroText": "LIFT THE POT",
+        "subText": "Dry mix feels plainly lighter",
+        "accent": "warm",
+        "icon": "leaf",
+        "position": "top-right",
+        "duration_s": 4.2
+      },
+      "claim": "C10"
+    },
+    {
+      "id": "109-14b",
+      "t": "V",
+      "a": "A dry pot feels plain as day lighter than a soaked one, and you'll feel the difference fast.",
+      "show": "ARRI wide: 2 chậu đất nung đặt cạnh nhau — chậu khô màu cam nhạt vs chậu ướt sẫm màu",
+      "p": "Clean medium-wide documentary shot of two identical terracotta pots side by side on a sunlit butcher-block counter: the left pot is pale dry salmon-orange terracotta, while the right pot is dark heavy wet soaked clay. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-14b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-14b.mp4"
+      ],
+      "claim": "C10"
+    },
+    {
+      "id": "109-14c",
+      "t": "V",
+      "a": "If your finger hits packed soil before it reaches two inches down,",
+      "show": "RED macro: lớp đất than bùn nén cứng nứt tách khỏi thành chậu",
+      "p": "Macro close-up of hard, dense, brick-like compacted dark peat soil pulling away from the inner terracotta pot wall with dry surface cracks. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-14c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-14c.mp4"
+      ],
+      "claim": "C10"
+    },
+    {
+      "id": "109-14d",
+      "t": "V",
+      "a": "that's a sign the mix is too dense or the plant's getting root-bound.",
+      "show": "ARRI hands: nhấc nhẹ bầu cây rễ quấn chặt thành vòng quanh đất cũ",
+      "p": "Hands gently easing a young avocado sapling out of a small pot over a tray, revealing crowded pale roots circling tightly around a dense compacted root ball. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-14d",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-14d.mp4"
+      ],
+      "claim": "C10"
+    },
+    {
+      "id": "109-15a",
+      "t": "V",
+      "a": "Before we get to the wilting trap, how tall is your avocado plant right now,",
+      "show": "ARRI wide: cây bơ con cao khỏe đứng cạnh cửa sổ lớn tràn ngập nắng sớm",
+      "p": "Warm sunlit wide view of a bright Midwest living room bay window featuring a thriving waist-high potted indoor avocado sapling with glossy emerald leaves (strictly no fruit). Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-15a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-15a.mp4"
+      ],
+      "claim": "L22"
+    },
+    {
+      "id": "109-15b",
+      "t": "V",
+      "a": "and what kind of window is it sitting in? Tell me in the comments.",
+      "show": "ARRI wide: góc cửa sổ gỗ nhìn ra khu vườn xanh yên bình ngoài trời",
+      "p": "Serene documentary shot past leafy potted houseplants on a painted white wooden windowsill looking out toward soft sunlit green American backyard trees. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-15b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-15b.mp4"
+      ],
+      "claim": "L22"
+    },
+    {
+      "id": "109-16",
+      "t": "G",
+      "a": "Now, here's why an avocado wilts when the potting mix is still wet.",
+      "show": "thẻ đối chiếu úng nước vs thiếu nước theo CSU & UNL",
+      "card": {
+        "kind": "split_wipe",
+        "layout": "side-by-side",
+        "headerKicker": "WILTING DIAGNOSTIC",
+        "headerTitle": "Overwatered vs. Underwatered Avocado",
+        "left": {
+          "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/wet_wilt.jpg",
+          "badge": "OVERWATERED · WET MIX",
+          "title": "Curled Leaves & Soft Stems",
+          "tone": "bad",
+          "objectPosition": "44% center",
+          "bullets": [
+            "Soil stays dark and wet 2 inches down",
+            "Dying roots cannot pull water upward"
+          ]
+        },
+        "right": {
+          "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/dry_tips.jpg",
+          "badge": "UNDERWATERED · DRY MIX",
+          "title": "Crispy Dried Leaves Drop",
+          "tone": "neutral",
+          "objectPosition": "35% center",
+          "bullets": [
+            "Pot feels plainly light when lifted",
+            "Leaves dry crisp and shed off stems"
+          ]
+        },
+        "wipeStartPct": 24,
+        "wipeEndPct": 50,
+        "source": "Colorado State Extension · UNL Extension"
+      },
+      "claim": "C11",
+      "hold": 6.2,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-17a",
+      "t": "V",
+      "a": "That sounds simple — until a water-mold pathogen called Phytophthora cinnamomi moves in.",
+      "show": "Laowa probe: vũng nước đọng tối đục dưới đáy đĩa hứng đất nung",
+      "p": "Moody low-angle probe glide skimming millimeters over stagnant dark brown runoff water trapped inside a wet terracotta saucer on a dim wooden surface. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-17a",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-17a.mp4"
+      ],
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "glossary",
+        "kicker": "WATER-MOLD PATHOGEN",
+        "heroText": "Phytophthora",
+        "subText": "Destroys wet, airless feeder roots",
+        "source": "UC IPM",
+        "accent": "danger",
+        "icon": "alert",
+        "position": "top-right",
+        "duration_s": 4.6
+      },
+      "claim": "C12"
+    },
+    {
+      "id": "109-17b",
+      "t": "V",
+      "a": "It isn't even a true fungus, yet UC IPM calls it the most serious avocado disease worldwide.",
+      "show": "ARRI wide: bóng cây bơ suy yếu đặt ngược sáng bên cửa sổ u ám",
+      "p": "Atmospheric medium-wide shot of a stressed young indoor avocado tree with drooping silhouette beside an overcast window on a dark weathered wooden counter. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-17b",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-17b.mp4"
+      ],
+      "claim": "C12"
+    },
+    {
+      "id": "109-17c",
+      "t": "V",
+      "a": "It thrives wherever potting mix stays wet and airless,",
+      "show": "RED macro: bùn đất đen sũng nước bóng nhẫy không một khe thoáng",
+      "p": "Macro close-up of anaerobic glistening black waterlogged mud packed tightly inside a pot with beads of trapped stagnant water on the surface. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-17c",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-17c.mp4"
+      ],
+      "claim": "C12"
+    },
+    {
+      "id": "109-17d",
+      "t": "V",
+      "a": "darkening and destroying those fine feeder roots.",
+      "show": "rễ thối nâu đen trên khay đất ẩm",
+      "p": " Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-17d",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-17.mp4"
+      ],
+      "claim": "C12"
+    },
+    {
+      "id": "109-18a",
+      "t": "V",
+      "a": "Once those feeder roots die off, the tree can't pull water upward",
+      "show": "cây bơ rũ héo trên nền đất ướt bóng",
+      "p": " Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-18a",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-18.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-18b",
+      "t": "V",
+      "a": "so the foliage droops and gets brown tips even while the soil's soaking wet underneath.",
+      "show": "RED macro: cuống lá mềm gục xuống sát mặt đất ướt sũng",
+      "p": "Tight macro shot of soft limp green avocado petioles bending sharply downward with brown leaf margins, glistening wet black soil clearly visible below. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-18b",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-18b.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-18c",
+      "t": "V",
+      "a": "You see a wilted plant, figure it's dry, pour on another cup of water,",
+      "show": "ARRI hands: bình tưới lại tiếp tục rót thêm nước vào chậu đã ngập",
+      "p": "Hands pouring another cup of water from a small pitcher directly onto already flooded glistening wet soil inside a pot holding a visibly drooping avocado sapling. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-18c",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-18c.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-18d",
+      "t": "V",
+      "a": "and drown whatever healthy roots are left. That's the trap, plain and simple.",
+      "show": "Laowa probe: nước đục tràn lênh láng khỏi đĩa đất nung ra mặt bàn gỗ",
+      "p": "Low probe shot tracking cloudy muddy water spilling slowly over the rim of a flooded terracotta saucer onto a warm wooden kitchen counter. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-18d",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-18d.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-18e",
+      "t": "V",
+      "a": "The fix is nothing fancy, just slow and steady.",
+      "show": "ARRI wide: mặt bàn bếp sáng sạch gọn gàng với chậu đất nung khô ráo",
+      "p": "Clean sunlit reset shot of a tidy farmhouse kitchen counter with a healthy potted avocado sapling standing upright on a completely dry empty clay saucer. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-18e",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-18e.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-18f",
+      "t": "V",
+      "a": "Don't water soil that already feels wet two inches down.",
+      "show": "ARRI hands: bàn tay đặt bình tưới sang một bên, kiên nhẫn dừng lại",
+      "p": "Hands calmly setting a watering can down away from a terracotta pot on a wooden counter and resting gently beside the dry rim in soft morning light. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-18f",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-18f.mp4"
+      ],
+      "claim": "C13"
+    },
+    {
+      "id": "109-19",
+      "t": "S",
+      "a": "When it's actually dry at that depth, carry the pot to the sink and water slowly",
+      "show": "tưới nước chậm từ trên mặt chậu tại bồn rửa bếp cho nước chảy thoát đáy",
+      "q": [
+        "running tap water kitchen sink faucet",
+        "watering houseplant indoor terracotta pot"
+      ],
+      "alt": "109-14",
+      "topic": "sink_water",
+      "claim": "C14",
+      "set": "SET_KITCHEN",
+      "look": "GD-Day-Natural",
+      "who": "none"
+    },
+    {
+      "id": "109-20",
+      "t": "V",
+      "a": "Let it finish dripping, then dump every last drop out of the saucer",
+      "show": "đôi tay đổ sạch nước thừa từ đĩa đất nung vào bồn rửa bếp",
+      "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tipping a terracotta plant saucer to pour excess cloudy runoff water completely out into a white porcelain sink, at a white porcelain farmhouse kitchen sink with a brushed nickel faucet in soft natural morning window light. 50mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+      "topic": "dump_saucer",
+      "claim": "C14",
+      "set": "SET_KITCHEN",
+      "look": "GD-Day-Natural",
+      "who": "T1 @TAY_A",
+      "lock": "REAL",
+      "files": [
+        "109-20.mp4",
+        "109-20-2.mp4"
+      ],
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "stat",
+        "kicker": "DRAINAGE RULE",
+        "heroText": "EMPTY SAUCER",
+        "subText": "Never let roots sit in runoff",
+        "accent": "water",
+        "icon": "drop",
+        "position": "top-right",
+        "duration_s": 4.0
+      }
+    },
+    {
+      "id": "109-21a",
+      "t": "V",
+      "a": "Yet even when you nail that watering rhythm, brown leaf tips can still creep in",
+      "show": "cận cảnh đầu lá bơ khô nâu giòn",
+      "p": " Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-21a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-21.mp4"
+      ],
+      "chapter": {
+        "comp": "GardenChapterBadge",
+        "badge": "MISTAKE #3",
+        "title": "Brown Tips & Salt Buildup",
+        "subtitle": "Why tiny tap-water sips burn leaves faster",
+        "accent": "danger",
+        "duration_s": 4.0
+      },
+      "claim": "C16"
+    },
+    {
+      "id": "109-21b",
+      "t": "V",
+      "a": "Folks spot brown edges and start giving the pot tiny sips of tap water every couple days,",
+      "show": "ARRI hands: rót một chút nước tí hon từ ly nhỏ lên mặt đất khô",
+      "p": "Hands tipping a small clear drinking glass to splash just a shallow tiny trickle of tap water onto the top soil around a young avocado stem, leaving the bottom pot bone dry. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-21b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-21b.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-21c",
+      "t": "V",
+      "a": "or adding extra liquid plant food to perk it up.",
+      "show": "RED macro: ống nhỏ giọt nhỏ dung dịch phân bón xanh lam vào bình nước",
+      "p": "Backlit macro close-up of a glass pipette squeezing concentrated turquoise liquid fertilizer droplets into a clear glass pitcher of water, swirling plumes spreading cleanly. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-21c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-21c.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-22",
+      "t": "G",
+      "a": "Here's the surprise: those shallow sips actually burn the leaf tips faster.",
+      "show": "thẻ đối chiếu tưới nhấp nháp vs xả muối bồn rửa (đúng vùng phút 4–6 bible 12.2)",
+      "card": {
+        "kind": "cross_section",
+        "skin": "parchment",
+        "kicker": "BELOW THE SOIL LINE",
+        "title": "Why Shallow Tap-Water Sips Burn Leaf Tips Faster",
+        "subtitle": "Evaporation leaves dissolved minerals trapped inside the root zone",
+        "badgeRight": "X-RAY CUTAWAY",
+        "source": "University of Maryland Extension · UC IPM",
+        "leftPot": {
+          "label": "Shallow Sips · Trapped Salts",
+          "badge": "AVOID",
+          "status": "bad",
+          "hasDrainHole": false,
+          "waterPoolPct": 34,
+          "saltCrust": true,
+          "showFlushArrows": false,
+          "metricPill": "SALT BUILDUP",
+          "rootLabel": "Moisture pulled outward",
+          "soilLabel": "Mineral Crust + Runoff",
+          "callouts": [
+            {
+              "yPct": 0.2,
+              "title": "Chalky White Rim Crust",
+              "detail": "Evaporating sips leave tap & fertilizer salts behind."
+            },
+            {
+              "yPct": 0.55,
+              "title": "Moisture Pulled From Roots",
+              "detail": "Soluble salts draw water out of tender root tips."
+            },
+            {
+              "yPct": 0.82,
+              "title": "Standing Runoff Trap",
+              "detail": "Trapped salts never exit — tips burn crisp brown."
+            }
+          ]
+        },
+        "rightPot": {
+          "label": "Deep Sink Flush · Clean Drain",
+          "badge": "DO THIS",
+          "status": "good",
+          "hasDrainHole": true,
+          "waterPoolPct": 0,
+          "saltCrust": false,
+          "showFlushArrows": true,
+          "metricPill": "2× POT FLUSH",
+          "rootLabel": "Clean oxygenated roots",
+          "soilLabel": "Porous Mix + Drain Holes",
+          "callouts": [
+            {
+              "yPct": 0.2,
+              "title": "Scrape Surface Crust First",
+              "detail": "Lift white crust off the soil with a spoon."
+            },
+            {
+              "yPct": 0.55,
+              "title": "Slow Clear Water Pour",
+              "detail": "Run at least 2× the pot volume through slowly."
+            },
+            {
+              "yPct": 0.82,
+              "title": "Dump Every Saucer Drop",
+              "detail": "Dissolved salts flush straight down the drain."
+            }
+          ]
+        },
+        "bottomSummary": "Key Shift: Stop tiny daily sips — water thoroughly at the sink only when dry 2 inches down."
+      },
+      "claim": "C16 C18",
+      "hold": 5.8,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-23a",
+      "t": "V",
+      "a": "Every time water evaporates out of a pot, those dissolved minerals stay right behind.",
+      "show": "Laowa probe: ánh nắng chiều rọi qua mép chậu đất nung khô dần để lại tinh thể muối trắng",
+      "p": "Low sun-drenched probe shot skimming over drying potting mix and a warm terracotta rim where faint pale chalky mineral crystals glint in morning window light. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-23a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-23a.mp4"
+      ],
+      "claim": "C15 C16"
+    },
+    {
+      "id": "109-23b",
+      "t": "V",
+      "a": "Tap water carries minerals, and liquid fertilizer leaves mineral salts behind too.",
+      "show": "Phantom slow-mo: dòng nước máy chảy từ vòi bếp vào bình gốm dưới nắng sớm",
+      "p": "Sparkling stream of clear tap water pouring in smooth slow-motion from a brushed nickel farmhouse kitchen faucet into a white ceramic pitcher lit by warm window sun. Shot on Phantom Flex4K slow-motion at 120fps played back smoothly at 24fps, crisp suspended water droplets and mineral particles, natural morning window backlight, National Geographic natural history cinematography. Strictly no faces, no heads, no text, no watermarks.",
+      "rig": "PHANTOM_SLOMO",
+      "topic": "109-23b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-23b.mp4"
+      ],
+      "claim": "C15 C16"
+    },
+    {
+      "id": "109-23c",
+      "t": "V",
+      "a": "Worse yet, if your house runs a water softener, softened tap water's loaded with extra sodium",
+      "show": "VENICE overhead: tinh thể muối làm mềm nước trắng xóa bên cạnh ly nước trong",
+      "p": "Crisp overhead documentary still life on dark slate: a neat pile of coarse white water-softener salt crystals resting beside a clear glass of tap water in natural daylight. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on weathered wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no logos.",
+      "rig": "VENICE_TOP",
+      "topic": "109-23c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-23c.mp4"
+      ],
+      "claim": "C15 C16"
+    },
+    {
+      "id": "109-23d",
+      "t": "V",
+      "a": "As soluble salts build up, they'll actually pull moisture outward from tender root tips.",
+      "show": "RED macro: hạt muối trắng bám dọc rễ non khô teo sậm màu",
+      "p": "Ultra-tight macro shot of crusty pale-white mineral granules coating dark soil right against shriveled, dehydrated brown-tipped fine feeder roots. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-23d",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-23d.mp4"
+      ],
+      "claim": "C15 C16"
+    },
+    {
+      "id": "109-24a",
+      "t": "V",
+      "a": "You'll spot the clues right on the pot: a chalky white crust ringing the soil line,",
+      "show": "vệt muối trắng phấn quanh mép đất chậu",
+      "p": " Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-24a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-24.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-24b",
+      "t": "V",
+      "a": "crusting around the drainage hole, or showing up on the outside of a clay pot.",
+      "show": "RED macro: mảng muối trắng loang trên mặt ngoài thành chậu đất nung cam",
+      "p": "Macro detail of powdery chalky white salt efflorescence blooming across the rough orange clay exterior wall and bottom drainage rim of a well-used terracotta pot. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-24b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-24b.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-24c",
+      "t": "V",
+      "a": "Meanwhile, the plant slows down, drops lower leaves, and develops sharp brown tips.",
+      "show": "ARRI wide: vài chiếc lá bơ rụng khô mép nâu nằm trên mặt bàn gỗ quanh gốc chậu",
+      "p": "Medium shot of two shed avocado leaves with sharp brown dried tips lying quietly on a warm wooden tabletop beside the base of a terracotta pot in soft afternoon light. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-24c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-24c.mp4"
+      ],
+      "claim": "C16"
+    },
+    {
+      "id": "109-25",
+      "t": "G",
+      "a": "Here's why that hits indoor avocados especially hard.",
+      "show": "thẻ đối chiếu ngưỡng chịu muối 10X nhà kính vs nhà ở + muối kích Phytophthora",
+      "card": {
+        "kind": "data_table",
+        "skin": "greenhouse",
+        "kicker": "SALINITY & ROOT ROT CASCADE",
+        "title": "Why Indoor Avocados Take the Hardest Hit",
+        "subtitle": "How dissolved tap minerals escalate from brown tips to root collapse",
+        "badgeRight": "3-STAGE RISK",
+        "source": "University of Maryland Extension · UC IPM",
+        "activeRow": -1,
+        "rows": [
+          {
+            "label": "Indoor vs. Bright Greenhouse Tolerance",
+            "detail": "Lower indoor light & closed containers shrink safety margins",
+            "value": "10× LOWER",
+            "status": "warn",
+            "takeaway": "UMD Extension: A bright greenhouse handles 10× higher salt levels than your living room."
+          },
+          {
+            "label": "Softened Tap Water & Extra Fertilizer",
+            "detail": "Water softeners add extra sodium; excess plant food stacks salts",
+            "value": "AVOID SODIUM",
+            "status": "danger",
+            "takeaway": "Skip softened tap water completely — catch rainwater or clean dehumidifier drain water instead."
+          },
+          {
+            "label": "High Salinity + Weakened Feeder Roots",
+            "detail": "Salt-stressed avocado roots lose resistance to water mold",
+            "value": "PHYTOPHTHORA",
+            "status": "danger",
+            "takeaway": "UC IPM: High salinity doesn't just scorch leaf tips — it opens the door to Phytophthora root rot."
+          }
+        ]
+      },
+      "claim": "C01 C17",
+      "hold": 9.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-26a",
+      "t": "V",
+      "a": "A stitch in time at the kitchen sink fixes this for zero dollars. Every four to six months,",
+      "show": "ARRI wide: đôi tay bưng chậu cây bơ đặt nhẹ vào bồn rửa sứ trắng sáng nắng",
+      "p": "Medium shot of hands carrying a 6-inch terracotta avocado sapling across a sunny farmhouse kitchen and setting it steadily inside a bright white porcelain sink beneath the faucet. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-26a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-26a.mp4"
+      ],
+      "claim": "C18"
+    },
+    {
+      "id": "109-26b",
+      "t": "V",
+      "a": "Scrape off any white salt crust sitting on the soil surface with a spoon.",
+      "show": "thìa nhỏ gạt lớp muối trắng mặt đất",
+      "p": " Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-26b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-26.mp4"
+      ],
+      "claim": "C18"
+    },
+    {
+      "id": "109-27a",
+      "t": "V",
+      "a": "Then slowly pour clear water through the potting mix — at least twice the volume of the pot",
+      "show": "rót nước xả sạch qua mặt đất trong bồn rửa",
+      "p": " Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-27a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-27.mp4"
+      ],
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "stat",
+        "kicker": "SINK SALT FLUSH",
+        "heroText": "2× VOLUME",
+        "countFrom": 0,
+        "countTo": 2,
+        "countSuffix": "× VOLUME",
+        "subText": "Flush clean every 4–6 months",
+        "source": "UMD Extension",
+        "accent": "water",
+        "icon": "drop",
+        "position": "top-right",
+        "duration_s": 4.4
+      },
+      "claim": "C18"
+    },
+    {
+      "id": "109-27b",
+      "t": "V",
+      "a": "so it streams straight out the bottom drainage holes.",
+      "show": "Phantom slow-mo: dòng nước sạch thoát mạnh qua lỗ đáy chậu đất nung xuống bồn sứ",
+      "p": "Backlit slow-motion close-up beneath a terracotta pot propped slightly above a white porcelain sink as clear flushing water streams briskly out the bottom drainage hole into glistening droplets. Shot on Phantom Flex4K slow-motion at 120fps played back smoothly at 24fps, crisp suspended water droplets and mineral particles, natural morning window backlight, National Geographic natural history cinematography. Strictly no faces, no heads, no text, no watermarks.",
+      "rig": "PHANTOM_SLOMO",
+      "topic": "109-27b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-27b.mp4"
+      ],
+      "claim": "C18"
+    },
+    {
+      "id": "109-27c",
+      "t": "V",
+      "a": "If you've got a half-gallon pot, run a full gallon through slowly so it dissolves",
+      "show": "ARRI hands: bình thủy tinh lớn dung tích 1 gallon rót dòng nước trong đều khắp chậu",
+      "p": "Side-angle medium shot of hands lifting a large clear glass pitcher of fresh water and pouring a slow steady ring around a young avocado sapling resting in a sunlit white kitchen sink. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-27c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-27c.mp4"
+      ],
+      "claim": "C18"
+    },
+    {
+      "id": "109-28",
+      "t": "G",
+      "a": "Do that flush before you fertilize, not after,",
+      "show": "thẻ lịch xả muối 4–6 tháng & bón phân nhẹ 3 tháng/lần",
+      "card": {
+        "kind": "timeline_cycle",
+        "skin": "harvest",
+        "kicker": "ZERO-DOLLAR KITCHEN SINK FIX",
+        "title": "Salt Flush & Light Feeding Rhythm",
+        "subtitle": "Flush soluble minerals BEFORE feeding so you never wash fresh nutrients away",
+        "badgeRight": "4-STEP SCHEDULE",
+        "source": "University of Maryland Extension · Colorado State Extension",
+        "steps": [
+          {
+            "tag": "STEP 1",
+            "heading": "Scrape Crust",
+            "metric": "Top Soil Line",
+            "detail": "Use a clean spoon to lift chalky white salt crust off the potting surface.",
+            "accent": "warm"
+          },
+          {
+            "tag": "STEP 2",
+            "heading": "Flush 2× Volume",
+            "metric": "Every 4–6 Months",
+            "detail": "Run slow clear water — e.g. 1 full gallon through a half-gallon pot.",
+            "accent": "water"
+          },
+          {
+            "tag": "STEP 3",
+            "heading": "Drain Complete",
+            "metric": "Empty Saucer",
+            "detail": "Let runoff stream freely down the sink; never leave the pot sitting in it.",
+            "accent": "danger"
+          },
+          {
+            "tag": "STEP 4",
+            "heading": "Light Feed After",
+            "metric": "Every 3 Months",
+            "detail": "One small dose of standard houseplant fertilizer after flushing is plenty.",
+            "accent": "green"
+          }
+        ],
+        "loopBackLabel": "Use rainwater or clean dehumidifier water if your tap is hard or softened"
+      },
+      "claim": "C18 C19",
+      "hold": 10.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-29a",
+      "t": "V",
+      "a": "And if your tap water's hard or softened, catch rainwater in a bucket",
+      "show": "Phantom slow-mo: giọt mưa bạc rơi lấp lánh vào xô kẽm ngoài hiên vườn",
+      "p": "Fresh silver raindrops falling in slow-motion and creating delicate concentric ripples inside a rustic galvanized metal garden bucket sitting on a wet cedar backyard porch. Shot on Phantom Flex4K slow-motion at 120fps played back smoothly at 24fps, crisp suspended water droplets and mineral particles, natural morning window backlight, National Geographic natural history cinematography. Strictly no faces, no heads, no text, no watermarks.",
+      "rig": "PHANTOM_SLOMO",
+      "topic": "109-29a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-29a.mp4"
+      ],
+      "claim": "C20"
+    },
+    {
+      "id": "109-29b",
+      "t": "V",
+      "a": "or use clean drain water from a dehumidifier — both keep mineral buildup way down.",
+      "show": "ARRI hands: rót dòng nước mưa trong vắt từ bình thủy tinh vào chậu đất nung sáng nắng",
+      "p": "Hands pouring crystal-clear collected rainwater from a clean glass carafe gently into an aerated terracotta avocado pot on a sunlit counter. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-29b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-29b.mp4"
+      ],
+      "claim": "C20"
+    },
+    {
+      "id": "109-30",
+      "t": "V",
+      "a": "Now let's tackle mistake number four",
+      "show": "cây bơ con thân gầy cao lêu nghêu trụi lá dưới, chỉ còn chùm lá nhỏ trên ngọn trong góc phòng tối",
+      "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). A tall, spindly, leggy young indoor avocado stem with bare lower trunk and only a small tuft of pale leaves at the very top, stretching sideways toward distant dim light in a warm indoor corner. 50mm lens, f/5.6. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+      "topic": "leggy",
+      "claim": "C22",
+      "set": "SET_KITCHEN",
+      "look": "GD-Holiday-Interior",
+      "who": "none",
+      "lock": "REAL",
+      "files": [
+        "109-30.mp4",
+        "109-30-2.mp4"
+      ],
+      "chapter": {
+        "comp": "GardenChapterBadge",
+        "badge": "MISTAKE #4",
+        "title": "Leggy Stems & Winter Heat",
+        "subtitle": "Balancing bright light, cool rooms, and pinching",
+        "accent": "green",
+        "duration_s": 4.0
+      }
+    },
+    {
+      "id": "109-31a",
+      "t": "V",
+      "a": "Here's where the indoor window advice splits.",
+      "show": "ARRI wide: phòng khách rộng có cửa sổ đón nắng dịu bên trái và góc tường tối bên phải",
+      "p": "Architectural wide interior shot of a cozy American living room showing the sharp contrast between a bright sunny paned window bay and a dim shaded interior corner. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-31a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-31a.mp4"
+      ],
+      "claim": "C21 D1"
+    },
+    {
+      "id": "109-31b",
+      "t": "V",
+      "a": "Colorado State and Nebraska Extension tell you to set an avocado in a sunny window",
+      "show": "RED macro: ánh nắng sớm dịu xuyên qua rèm voan trắng rọi lên mặt lá bơ xanh mướt",
+      "p": "Close-up of soft diffused morning sunlight filtering through sheer white linen curtains onto healthy glossy emerald avocado leaves swaying gently. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-31b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-31b.mp4"
+      ],
+      "claim": "C21 D1"
+    },
+    {
+      "id": "109-32",
+      "t": "G",
+      "a": "The University of Washington Horticultural Library goes further:",
+      "show": "thẻ bảng bất đồng nguồn CITE_ZONE ánh sáng & nhiệt độ mùa đông (D1)",
+      "card": {
+        "kind": "data_table",
+        "skin": "parchment",
+        "kicker": "UNIVERSITY EXTENSION SPLIT",
+        "title": "Winter Window Light & Temperature Split",
+        "subtitle": "How four university horticulture guides align for indoor winter care",
+        "badgeRight": "4 .EDU SOURCES",
+        "source": "CSU · UNL · UW Horticultural Library · UC Riverside · UC IPM",
+        "activeRow": -1,
+        "rows": [
+          {
+            "label": "Colorado State & Nebraska Extension",
+            "detail": "Indoor placement baseline for steady foliage growth",
+            "value": "BRIGHT INDIRECT",
+            "status": "good",
+            "takeaway": "Start with a sunny window delivering good, bright indirect daylight."
+          },
+          {
+            "label": "UW Horticultural Library",
+            "detail": "Warm air + dim winter light stretches weak, bare stems",
+            "value": "COOL BRIGHT ROOM",
+            "status": "good",
+            "takeaway": "Choose the brightest window in a cooler room to prevent leggy stretching."
+          },
+          {
+            "label": "UC Riverside Avocado FAQ",
+            "detail": "Avoid scorching direct southern glass & hot dry air",
+            "value": "UNDER 80°F",
+            "status": "warn",
+            "takeaway": "Keep freshly indoor trees out of scorching south glass and below 80°F."
+          },
+          {
+            "label": "UC IPM Cold Injury Thresholds",
+            "detail": "Guatemalan: 27–30°F · Mexican varieties: 24–26°F",
+            "value": "24–30°F INJURY",
+            "status": "danger",
+            "takeaway": "Set the pot a few inches back so leaves never touch freezing winter glass."
+          }
+        ]
+      },
+      "claim": "C21 C22 C23 C24",
+      "hold": 11.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-33",
+      "t": "S",
+      "a": "Put those pieces together for winter, and the rule of thumb's clear:",
+      "show": "cửa sổ kính mùa đông có sương lạnh ngoài trời, cây xanh đặt cách xa mặt kính",
+      "q": [
+        "frost window winter indoor houseplant",
+        "houseplants sunny window indoor morning light"
+      ],
+      "alt": "109-29",
+      "topic": "frost_win",
+      "claim": "C23 C24",
+      "set": "SET_KITCHEN",
+      "look": "GD-Day-Natural",
+      "who": "none"
+    },
+    {
+      "id": "109-34a",
+      "t": "V",
+      "a": "pick your brightest indirect window in a cooler room,",
+      "show": "cây bơ xanh đặt cách kính cửa sổ sáng trong phòng thoáng mát",
+      "p": " Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-34a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-34.mp4"
+      ],
+      "claim": "C22 C23"
+    },
+    {
+      "id": "109-34b",
+      "t": "V",
+      "a": "keep the room under eighty degrees Fahrenheit,",
+      "show": "ARRI wide: hiên kính sáng thoáng mát mùa đông đặt chậu cây gọn gàng xa lò sưởi",
+      "p": "Bright airy cool sunroom interior with white-framed windows, natural overcast daylight, a healthy potted avocado sapling sitting comfortably on a wood table well away from heating vents. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-34b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-34b.mp4"
+      ],
+      "claim": "C22 C23"
+    },
+    {
+      "id": "109-34c",
+      "t": "V",
+      "a": "and keep the foliage off freezing glass — Guatemalan avocados take cold injury",
+      "show": "RED macro: hoa băng lạnh bám trên mặt kính cửa sổ mùa đông, lá bơ đặt lùi an toàn vài inch",
+      "p": "Crisp macro shot of delicate winter frost crystals etched across cold exterior window glass in the foreground while a healthy green avocado leaf sits safely several inches back inside. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-34c",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-34c.mp4"
+      ],
+      "claim": "C22 C23"
+    },
+    {
+      "id": "109-35",
+      "t": "G",
+      "a": "Pruning advice splits a bit too.",
+      "show": "thẻ đối chiếu bấm ngọn trong nhà (UW) vs ngoài trời (UC IPM) (D2)",
+      "card": {
+        "kind": "split_wipe",
+        "layout": "side-by-side",
+        "headerKicker": "PRUNING GUIDE",
+        "headerTitle": "Indoor Pinching vs. Outdoor Pruning",
+        "left": {
+          "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/indoor_pinch.jpg",
+          "badge": "INDOORS · UW HORT LIBRARY",
+          "title": "Pinch Soft Growing Tip",
+          "tone": "good",
+          "objectPosition": "46% center",
+          "bullets": [
+            "Pinch soft top tip in ~15 seconds",
+            "Wakes dormant side buds for compact foliage"
+          ]
+        },
+        "right": {
+          "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/outdoor_tree.jpg",
+          "badge": "OUTDOORS · UC IPM",
+          "title": "Wait Until Year Two",
+          "tone": "neutral",
+          "objectPosition": "40% center",
+          "bullets": [
+            "Wait until 2nd growing season to pinch",
+            "Prune sparingly — keep green canopy intact"
+          ]
+        },
+        "wipeStartPct": 24,
+        "wipeEndPct": 50,
+        "source": "UW Horticultural Library · UC IPM"
+      },
+      "claim": "C22 C25",
+      "hold": 9.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-36a",
+      "t": "V",
+      "a": "Either way, don't whack the plant in half — just pinch off the soft top tip",
+      "show": "ngắt nhẹ chồi ngọn mềm bằng hai đầu ngón tay",
+      "p": " Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-36a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-36.mp4"
+      ],
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "stat",
+        "kicker": "INDOOR SHAPING",
+        "heroText": "15 SEC",
+        "countFrom": 0,
+        "countTo": 15,
+        "countSuffix": " SEC",
+        "subText": "Pinch only the soft top tip",
+        "source": "UW Hort Library",
+        "accent": "green",
+        "icon": "leaf",
+        "position": "top-right",
+        "duration_s": 4.2
+      },
+      "claim": "C22 C25"
+    },
+    {
+      "id": "109-36b",
+      "t": "V",
+      "a": "and don't strip the green canopy it needs to grow.",
+      "show": "Laowa probe: tán lá xanh dày bóng phía dưới thân cây bơ non khỏe mạnh",
+      "p": "Low upward-angled wide macro gliding through a full lush canopy of broad glossy green lower avocado leaves illuminated by bright natural window daylight. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-36b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-36b.mp4"
+      ],
+      "claim": "C22 C25"
+    },
+    {
+      "id": "109-37a",
+      "t": "V",
+      "a": "One quick note before you prune or sweep up dropped leaves: don't let them sit on the floor,",
+      "show": "nhặt lá bơ rụng trên sàn gỗ",
+      "p": " Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-37a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-37.mp4"
+      ],
+      "claim": "C27"
+    },
+    {
+      "id": "109-37b",
+      "t": "V",
+      "a": "because every part of this indoor tree — especially those leaves — carries a toxin",
+      "show": "RED macro: chiếc lá bơ rụng nằm đơn lẻ trên nền sàn gỗ nắng sớm",
+      "p": "Close-up of a single fallen glossy green avocado leaf lying sharply in focus on warm oak hardwood floorboards beside the shadow of a clay pot. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-37b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-37b.mp4"
+      ],
+      "claim": "C27"
+    },
+    {
+      "id": "109-37c",
+      "t": "V",
+      "a": "that can be fatal to small birds in forty-eight hours. We'll lay out the full pet-safety breakdown",
+      "show": "ARRI hands: bỏ gọn lá bơ vào thùng rác đậy nắp kín an toàn",
+      "p": "Hands neatly dropping two pruned avocado leaves into a clean brushed-steel lidded kitchen compost crock and closing the lid securely on a tidy farmhouse counter. Hands and wrists ONLY in frame (older woman's hands, cream cable-knit sweater cuff, short clean nails, one plain band ring); never show face, head, or torso. Shot on ARRI ALEXA Mini LF, 50mm Zeiss Supreme Prime at T2.8, natural overcast window daylight, crisp tactile soil and clay texture, authentic documentary cinematography, 24fps. Strictly no text, no logos.",
+      "rig": "ARRI_HANDS",
+      "topic": "109-37c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-37c.mp4"
+      ],
+      "claim": "C27"
+    },
+    {
+      "id": "109-38a",
+      "t": "V",
+      "a": "Now let's answer that fruit question viewers keep leaving under our first avocado video.",
+      "show": "ARRI wide: tán cây bơ trưởng thành ngoài trời có trái xanh",
+      "p": "Sunlit outdoor mature avocado tree branch swaying softly in a warm California orchard breeze, healthy green avocados hanging among broad sun-dappled leaves. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-38a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-38a.mp4"
+      ],
+      "chapter": {
+        "comp": "GardenChapterBadge",
+        "badge": "VIEWER Q&A",
+        "title": "Will It Ever Grow Fruit?",
+        "subtitle": "Seedling timelines vs. grafted nursery trees",
+        "accent": "gold",
+        "duration_s": 4.0
+      },
+      "claim": "C26 C28"
+    },
+    {
+      "id": "109-38b",
+      "t": "V",
+      "a": "One viewer wrote that their tree's five to six feet tall with no fruit; another asked",
+      "show": "ARRI wide: cây bơ trồng chậu trong nhà cao 1.5m rất xanh tốt nhưng hoàn toàn không có trái",
+      "p": "Full-height interior shot of a tall five-foot leafy indoor potted avocado tree standing proudly in a large terracotta floor planter beside a sunlit living room window, lush green leaves and strictly zero fruit. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-38b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-38b.mp4"
+      ],
+      "claim": "C26 C28"
+    },
+    {
+      "id": "109-38c",
+      "t": "V",
+      "a": "Let's be straight about this. A grocery store pit doesn't grow true to the parent fruit",
+      "show": "VENICE overhead: quả bơ siêu thị cắt đôi cùng hạt nâu đặt cạnh chậu cây non",
+      "p": "Overhead editorial still life on a walnut cutting board: a freshly halved ripe store-bought avocado showing its large brown pit resting neatly next to a small potted avocado sapling. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on weathered wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no logos.",
+      "rig": "VENICE_TOP",
+      "topic": "109-38c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-38c.mp4"
+      ],
+      "claim": "C26 C28"
+    },
+    {
+      "id": "109-38d",
+      "t": "V",
+      "a": "breeders only select roughly zero point two percent of seedlings for good fruit quality.",
+      "show": "ARRI wide: góc rộng vườn bơ thương mại nắng vàng ươm vùng khí hậu ấm",
+      "p": "Sweeping golden-hour documentary view along sunlit rows of thriving mature grafted avocado trees in a lush hillside California grove. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-38d",
+      "look": "GD-Golden-Hour",
+      "lock": "REAL",
+      "files": [
+        "109-38d.mp4"
+      ],
+      "claim": "C26 C28"
+    },
+    {
+      "id": "109-39",
+      "t": "G",
+      "a": "Even outdoors in mild zones nine through eleven,",
+      "show": "thẻ đối chiếu mốc ra trái từ hạt vs cây ghép theo 4 trường đại học (D3)",
+      "card": {
+        "kind": "data_table",
+        "skin": "harvest",
+        "kicker": "FRUITING TIMELINE",
+        "title": "How Long Until an Avocado Tree Bears Fruit?",
+        "subtitle": "Mild outdoor USDA Zones 9–11 vs. indoor potted seed-grown trees",
+        "badgeRight": "4 .EDU TIMELINES",
+        "source": "UC Nursery · UF/IFAS · UC Riverside · Colorado State Extension",
+        "activeRow": -1,
+        "rows": [
+          {
+            "label": "Grafted Nursery Tree (Outdoors)",
+            "detail": "Bears in 3–4 years · hits full crop around year 4–5",
+            "value": "3–5 YEARS",
+            "status": "good",
+            "takeaway": "Want real homegrown fruit? Start with a grafted nursery tree in Zones 9–11."
+          },
+          {
+            "label": "Florida Outdoor From Seed (UF/IFAS)",
+            "detail": "Mild outdoor climate · does not grow true to grocery parent",
+            "value": "~7 YEARS",
+            "status": "neutral",
+            "takeaway": "Breeders select only about 0.2% of seed-grown trees for good fruit quality."
+          },
+          {
+            "label": "California Outdoor From Seed (UC Riverside)",
+            "detail": "Wide genetic variation even in ideal outdoor soil & sun",
+            "value": "5–13 YEARS",
+            "status": "warn",
+            "takeaway": "Seed-grown trees vary widely in vigor, timing, and fruit flavor."
+          },
+          {
+            "label": "Indoor Potted Seedling (Colorado State)",
+            "detail": "Most indoor pit trees never set fruit — enjoy glossy foliage",
+            "value": "20+ YRS / NEVER",
+            "status": "danger",
+            "takeaway": "Enjoy the tropical foliage indoors — start a fresh pit every 3–4 years if it outgrows the room."
+          }
+        ]
+      },
+      "claim": "C26",
+      "hold": 11.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-40a",
+      "t": "V",
+      "a": "Otherwise, enjoy your pit tree for its glossy tropical leaves",
+      "show": "cây bơ cảnh lá xanh bóng rậm tán bên cửa sổ",
+      "p": " Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-40a",
+      "look": "GD-Golden-Hour",
+      "lock": "REAL",
+      "files": [
+        "109-40.mp4"
+      ],
+      "claim": "C26"
+    },
+    {
+      "id": "109-40b",
+      "t": "V",
+      "a": "and if it outgrows your living room, you can always start a fresh pit every three to four years.",
+      "show": "Laowa probe: mầm bơ mới xanh non đầy sức sống nhú từ chậu đất nung mới trong nắng chiều vàng",
+      "p": "Warm golden-hour ground-level macro glide toward a brand-new sprouting green avocado shoot rising energetically from fresh perlite mix in a small starter terracotta pot. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and pot rim, crisp soil granules and glistening moisture, natural morning rim light, National Geographic Tiny World documentary style, 24fps. Strictly no text, no watermarks.",
+      "rig": "LAOWA_PROBE",
+      "topic": "109-40b",
+      "look": "GD-Golden-Hour",
+      "lock": "REAL",
+      "files": [
+        "109-40b.mp4"
+      ],
+      "claim": "C26"
+    },
+    {
+      "id": "109-41",
+      "t": "G",
+      "a": "Let's settle that pet-safety warning clearly.",
+      "show": "thẻ cảnh báo YMYL độc tính persin ASPCA & Merck Veterinary Manual (CR5)",
+      "card": {
+        "kind": "source_spotlight",
+        "skin": "greenhouse",
+        "kicker": "PET SAFETY ALERT",
+        "title": "Persin Toxicity: Why Dropped Leaves Matter",
+        "subtitle": "Every part of the plant carries persin — leaves carry the highest risk",
+        "badgeRight": "MERCK & ASPCA",
+        "source": "Merck Veterinary Manual · ASPCA Animal Poison Control",
+        "institution": "Merck Veterinary Manual · ASPCA",
+        "docCode": "Avocado (Persea americana) Persin Toxicity",
+        "docSubtitle": "Veterinary Toxicology Record Excerpt",
+        "stampLabel": "VERIFIED VETERINARY RECORD",
+        "excerptBefore": "All parts of the avocado plant — leaves, bark, pit, and fruit — contain the fungicidal compound persin, with the leaves flagged as the most toxic part.",
+        "highlightedQuote": "Fatal toxicity in budgerigars has been documented from 8.7 grams within 48 hours; birds can suffer severe respiratory distress and cardiovascular damage.",
+        "excerptAfter": "Caged birds, horses, and livestock are severely sensitive.",
+        "takeawayLabel": "HOUSEHOLD SAFETY RULES",
+        "takeawayHeadline": "Zero Exposure for Caged Birds",
+        "takeawayPoints": [
+          "Keep avocado plants completely out of any room with pet birds.",
+          "Sweep dropped or pruned leaves off the floor right away.",
+          "Dogs & cats: prevent chewing (GI upset) and pit swallowing (choking)."
+        ],
+        "rightFooter": "When in doubt, consult your veterinarian or ASPCA Animal Poison Control."
+      },
+      "claim": "C27",
+      "hold": 6.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-42",
+      "t": "S",
+      "a": "Caged birds like budgies, canaries, and cockatiels,",
+      "show": "chim yến phụng cảnh trong lồng sạch ở phòng riêng biệt không có cây bơ",
+      "q": [
+        "pet budgie parakeet parrot cage indoors"
+      ],
+      "alt": "109-42b",
+      "topic": "bird_safe",
+      "look": "GD-Day-Natural",
+      "overlay": {
+        "comp": "GardenStatOverlay",
+        "mode": "stat",
+        "kicker": "BIRD TOXICITY · MERCK",
+        "heroText": "48 HRS",
+        "countFrom": 0,
+        "countTo": 48,
+        "countSuffix": " HRS",
+        "subText": "Fatal risk — keep plants out of room",
+        "source": "Merck & ASPCA",
+        "accent": "danger",
+        "icon": "alert",
+        "position": "top-right",
+        "duration_s": 4.4
+      },
+      "claim": "C27"
+    },
+    {
+      "id": "109-42a",
+      "t": "V",
+      "a": "along with horses and livestock, are severely sensitive.",
+      "show": "ARRI wide: đàn ngựa gặm cỏ yên bình trên đồng cỏ nắng sớm cách xa vườn nhà",
+      "p": "Peaceful wide pastoral shot of two chestnut horses standing calmly behind a weathered white wooden pasture fence in soft golden morning mist. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-42a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-42a.mp4"
+      ],
+      "claim": "C27"
+    },
+    {
+      "id": "109-42b",
+      "t": "V",
+      "a": "The Merck Veterinary Manual documents fatal toxicity in budgerigars from just eight point seven grams",
+      "show": "ARRI wide: cánh cửa phòng gỗ khép kín tách riêng phòng đặt cây bơ với khu vực nuôi chim",
+      "p": "Clean interior documentary view of a bright sunlit home hallway with a closed white paneled wooden door cleanly separating a sunny plant room from the rest of the home. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-42b",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-42b.mp4"
+      ],
+      "claim": "C27"
+    },
+    {
+      "id": "109-42c",
+      "t": "V",
+      "a": "and the ASPCA warns birds can suffer respiratory distress and cardiovascular damage.",
+      "show": "ARRI wide: kệ gỗ treo cao sát cửa sổ đặt chậu cây an toàn tuyệt đối ngoài tầm với",
+      "p": "Calm sunlit living room shot looking upward at a high wall-mounted natural oak shelf holding a potted green avocado sapling completely out of reach, serene warm light. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-42c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-42c.mp4"
+      ],
+      "claim": "C27"
+    },
+    {
+      "id": "109-43",
+      "t": "S",
+      "a": "Dogs and cats are relatively resistant to persin itself,",
+      "show": "chó mèo nằm nghỉ yên bình trong phòng khách cách xa kệ cây trên cao",
+      "q": [
+        "dog cat resting indoor living room home"
+      ],
+      "alt": "109-33",
+      "topic": "dog_cat",
+      "claim": "C27",
+      "set": "SET_KITCHEN",
+      "look": "GD-Day-Natural",
+      "who": "none"
+    },
+    {
+      "id": "109-44",
+      "t": "G",
+      "a": "If you've got pet birds, keep an avocado plant out of that room altogether.",
+      "show": "thẻ tổng đài ASPCA Animal Poison Control & bác sĩ thú y",
+      "card": {
+        "kind": "data_table",
+        "skin": "greenhouse",
+        "kicker": "PET SAFETY ACTION PLAN",
+        "title": "Household Risk by Animal & Emergency Step",
+        "subtitle": "Clear separation rules based on veterinary toxicology records",
+        "badgeRight": "VET GUIDANCE",
+        "source": "ASPCA Animal Poison Control Center · Merck Veterinary Manual",
+        "activeRow": -2,
+        "rows": [
+          {
+            "label": "Caged Birds (Budgies, Canaries, Cockatiels)",
+            "detail": "Severely sensitive to persin — respiratory & heart risk within 48h",
+            "value": "SEPARATE ROOM",
+            "status": "danger"
+          },
+          {
+            "label": "Horses & Livestock",
+            "detail": "High fatal sensitivity to avocado leaves, bark, and fruit",
+            "value": "HIGH FATAL RISK",
+            "status": "danger"
+          },
+          {
+            "label": "Dogs & Cats",
+            "detail": "Relatively resistant to persin, but chewing causes vomiting/diarrhea; pit = blockage",
+            "value": "OUT OF REACH",
+            "status": "warn"
+          }
+        ],
+        "footerCallout": "If a pet chews leaves or swallows a pit: Call your veterinarian or ASPCA Animal Poison Control immediately."
+      },
+      "claim": "C27",
+      "hold": 5.8,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-45",
+      "t": "G",
+      "a": "Before you head over to your windowsill, here's the quick three-clue check",
+      "show": "thẻ bảng chẩn đoán 3 triệu chứng lá Editorial Signature (L13/L18)",
+      "card": {
+        "kind": "data_table",
+        "skin": "parchment",
+        "kicker": "QUICK WINDOW DIAGNOSTIC",
+        "title": "The 3-Clue Avocado Leaf Diagnostic",
+        "subtitle": "Match what your leaves show right now to fix the right problem first",
+        "badgeRight": "3-CLUE GUIDE",
+        "source": "UC IPM · UMD Extension · UW Horticultural Library · CSU",
+        "activeRow": -1,
+        "rows": [
+          {
+            "label": "Curled Leaves + Soft Stems (Wet Mix)",
+            "detail": "Drooping while potting mix feels soggy 2 inches down",
+            "value": "SUFFOCATED ROOTS",
+            "status": "danger",
+            "takeaway": "Fix #1: Stop watering, verify real drainage holes, and always empty the saucer."
+          },
+          {
+            "label": "Crisp Brown Tips + White Rim Crust",
+            "detail": "Chalky mineral line along terracotta rim or soil surface",
+            "value": "SALT BUILDUP",
+            "status": "warn",
+            "takeaway": "Fix #2: Scrape the crust and flush 2× pot volume slowly at the kitchen sink."
+          },
+          {
+            "label": "Tall Bare Stem Dropping Lower Leaves",
+            "detail": "Weak stretched trunk leaning in warm, dim indoor air",
+            "value": "TOO WARM / DIM",
+            "status": "neutral",
+            "takeaway": "Fix #3: Move to a bright, cooler window (<80°F) and pinch only the soft top tip."
+          }
+        ]
+      },
+      "claim": "C11 C13 C16 C18 C22",
+      "hold": 11.5,
+      "topic": "109-46c"
+    },
+    {
+      "id": "109-46a",
+      "t": "V",
+      "a": "Crisp brown tips with a chalky white crust on the rim means salt buildup that's ready for a sink flush.",
+      "show": "RED macro: đầu lá bơ khô nâu cùng vệt muối trắng phấn quanh thành chậu",
+      "p": "Crisp documentary close-up pairing a brown-tipped indoor avocado leaf above a terracotta rim dusted with white mineral salt crust in soft morning light. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural backlit daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no watermarks.",
+      "rig": "RED_MACRO",
+      "topic": "109-46a",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-46a.mp4"
+      ],
+      "claim": "C16 C22"
+    },
+    {
+      "id": "109-46b",
+      "t": "V",
+      "a": "A tall, bare stem dropping lower leaves means the room's too warm and too dim.",
+      "show": "ARRI wide: thân cây bơ cao khẳng khiu thưa lá trong góc phòng mờ tối",
+      "p": "Clean medium-wide view of a tall bare-stemmed indoor avocado sapling reaching weakly sideways in a dim cozy corner. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-46b",
+      "look": "GD-Holiday-Interior",
+      "lock": "REAL",
+      "files": [
+        "109-46b.mp4"
+      ],
+      "claim": "C16 C22"
+    },
+    {
+      "id": "109-46c",
+      "t": "V",
+      "a": "Match what your leaves are showing, and you'll fix the right problem first.",
+      "show": "ARRI wide: cây bơ con khỏe đẹp lá xanh mướt bên cửa sổ nắng dịu",
+      "p": "Uplifting sunny view of a thriving compact indoor avocado sapling with vibrant glossy green leaves glowing beside a clean sunlit farmhouse window. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-46c",
+      "look": "GD-Day-Natural",
+      "lock": "REAL",
+      "files": [
+        "109-46c.mp4"
+      ],
+      "claim": "C16 C22"
+    },
+    {
+      "id": "109-47",
+      "t": "V",
+      "a": "Before you pour another drop tonight, push your finger two inches down into that pot",
+      "show": "buổi tối ấm áp: bàn tay chạm nhẹ mặt đất chậu kiểm ẩm 2 inch và soi mép chậu gốm",
+      "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Warm evening lamp light: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring resting gently on a clean terracotta pot rim beside a healthy young avocado sapling, testing potting mix moisture two inches down, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/4, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+      "topic": "evening_check",
+      "claim": "C09 C16",
+      "set": "SET_KITCHEN",
+      "look": "GD-Holiday-Interior",
+      "who": "T1 @TAY_A",
+      "lock": "REAL",
+      "files": [
+        "109-47.mp4",
+        "109-47-2.mp4"
+      ]
+    },
+    {
+      "id": "109-48a",
+      "t": "V",
+      "a": "Want to start a fresh pit straight in soil without toothpicks?",
+      "show": "End screen trái 1/3 cây bơ xanh, phải 2/3 tường trắng",
+      "p": " Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-48a",
+      "look": "GD-Golden-Hour",
+      "lock": "REAL",
+      "files": [
+        "109-48.mp4"
+      ],
+      "claim": "C02 C26"
+    },
+    {
+      "id": "109-48b",
+      "t": "V",
+      "a": "Watch our first avocado guide right here on screen, and tell me which fix yours needs first",
+      "show": "ARRI wide End Screen 2: ánh nắng chiều ấm áp chiếu nhẹ lên cây bơ ở 1/3 trái, tường ván trắng trống sạch ở 2/3 phải",
+      "p": "Warm golden-hour end-screen composition: a thriving glossy green young potted avocado sapling (strictly no fruit) framed cleanly in the LEFT third on a butcher-block counter in terracotta pot, while the entire RIGHT two-thirds is a calm uncluttered sunlit cream shiplap wall for YouTube end-screen cards. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused morning window daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no watermarks, no avocado fruit on young indoor potted saplings.",
+      "rig": "ARRI_WIDE",
+      "topic": "109-48b",
+      "look": "GD-Golden-Hour",
+      "lock": "REAL",
+      "files": [
+        "109-48b.mp4"
+      ],
+      "claim": "C02 C26"
+    }
+  ],
+  "no_borrow": [
+    "109-38a",
+    "109-38d",
+    "109-42a",
+    "109-42b",
+    "109-48",
+    "109-48a",
+    "109-48b",
+    "pexels_14615296",
+    "pexels_28214825",
+    "pexels_36524865",
+    "pexels_36846237",
+    "pexels_38994127",
+    "pexels_38994131",
+    "pexels_40392387",
+    "pexels_40392401",
+    "pexels_40710576",
+    "pixabay_138178",
+    "pixabay_39009"
+  ]
+}

@@ -113,6 +113,33 @@ def srt(words):
     return "\n".join(f"{i}\n{ts(c[0]['s'])} --> {ts(c[-1]['e'])}\n{' '.join(x['w'] for x in c)}\n" for i, c in enumerate(cues, 1))
 
 
+def check_chunk_hum(mp3_path):
+    """Phát hiện lỗi ù trầm dạng organ/nhạc nền giả (thường xuất hiện ở đoạn TTS dài) để cảnh báo thu lại ngay."""
+    try:
+        import numpy as np
+        raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(mp3_path), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"])
+        y = np.frombuffer(raw, dtype=np.float32)
+        sr = 16000
+        win = int(0.1 * sr)
+        if len(y) < sr * 2:
+            return
+        frames = y[:len(y) // win * win].reshape(-1, win)
+        rms_db = 20 * np.log10(np.sqrt(np.mean(frames ** 2, axis=1) + 1e-12))
+        p20 = float(np.percentile(rms_db, 20))
+        spikes = 0
+        for s in range(len(y) // sr):
+            seg = y[s * sr:(s + 1) * sr]
+            fft = np.abs(np.fft.rfft(seg))
+            freqs = np.fft.rfftfreq(len(seg), 1 / sr)
+            band = (freqs >= 40) & (freqs <= 260)
+            if float(np.max(fft[band]) / (np.median(fft[band]) + 1e-9)) > 22:
+                spikes += 1
+        if p20 > -52.0 or spikes >= 3:
+            print(f"  ⚠️ CẢNH BÁO TIẾNG Ù/NỀN GIẢ ở {mp3_path.name}: floor p20={p20:.1f}dB · tonal_spikes={spikes} — NÊN XÓA CACHE ĐOẠN NÀY VÀ THU LẠI!")
+    except Exception:
+        pass
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("script")
@@ -120,7 +147,7 @@ def main():
     ap.add_argument("--voice-id")
     ap.add_argument("--model")
     ap.add_argument("--pause", type=float, default=0.7)
-    ap.add_argument("--max-chars", type=int, default=2400)
+    ap.add_argument("--max-chars", type=int, default=1350)
     ap.add_argument("--stability", type=float, default=0.5)
     ap.add_argument("--similarity", type=float, default=0.75)
     ap.add_argument("--env", default=str(ROOT / ".env"))
@@ -155,6 +182,7 @@ def main():
             print(f"  đoạn {i + 1}/{len(parts)} thu xong ({len(text)} ký tự)")
         else:
             print(f"  đoạn {i + 1}/{len(parts)} dùng cache")
+        check_chunk_hum(mp3)
         words += words_of(json.loads(aj.read_text(encoding="utf-8")), off)
         files.append(mp3)
         off += probe(mp3)

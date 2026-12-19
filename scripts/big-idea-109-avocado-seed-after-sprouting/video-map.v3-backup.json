@@ -1,0 +1,1758 @@
+{
+ "topics": {
+  "tips": [
+   "109-01"
+  ],
+  "finger": [
+   "109-03"
+  ],
+  "wilt": [
+   "109-05"
+  ],
+  "water_pit": [
+   "109-06"
+  ],
+  "soil_mix": [
+   "109-07"
+  ],
+  "roots": [
+   "109-09"
+  ],
+  "repot": [
+   "109-10"
+  ],
+  "pit_depth": [
+   "109-11"
+  ],
+  "drain_pot": [
+   "109-12"
+  ],
+  "watering": [
+   "109-13"
+  ],
+  "lift_pot": [
+   "109-14"
+  ],
+  "window_q": [
+   "109-15"
+  ],
+  "phyto": [
+   "109-17"
+  ],
+  "wet_wilt": [
+   "109-18"
+  ],
+  "sink_water": [
+   "109-19"
+  ],
+  "dump_saucer": [
+   "109-20"
+  ],
+  "brown_tips": [
+   "109-21"
+  ],
+  "tap_water": [
+   "109-23"
+  ],
+  "salt_crust": [
+   "109-24"
+  ],
+  "scrape_salt": [
+   "109-26"
+  ],
+  "sink_flush": [
+   "109-27"
+  ],
+  "rainwater": [
+   "109-29"
+  ],
+  "leggy": [
+   "109-30"
+  ],
+  "sunny_win": [
+   "109-31"
+  ],
+  "frost_win": [
+   "109-33"
+  ],
+  "cool_win": [
+   "109-34"
+  ],
+  "pinch_tip": [
+   "109-36"
+  ],
+  "sweep_leaf": [
+   "109-37"
+  ],
+  "orchard": [
+   "109-38"
+  ],
+  "foliage_joy": [
+   "109-40"
+  ],
+  "bird_safe": [
+   "109-42"
+  ],
+  "dog_cat": [
+   "109-43"
+  ],
+  "leaf_check": [
+   "109-46"
+  ],
+  "evening_check": [
+   "109-47"
+  ],
+  "end_screen": [
+   "109-48"
+  ]
+ },
+ "topic_fallback": {
+  "tips": [
+   "window_q",
+   "leaf_check",
+   "sunny_win",
+   "droop"
+  ],
+  "finger_test": [
+   "tips",
+   "drain_pot",
+   "watering",
+   "repot"
+  ],
+  "droop": [
+   "tips",
+   "wet_mud",
+   "root_rot",
+   "window_q"
+  ],
+  "water_pit": [
+   "repot",
+   "pit_depth",
+   "drain_pot"
+  ],
+  "soil_mix": [
+   "drain_pot",
+   "repot",
+   "pit_depth"
+  ],
+  "seedling": [
+   "repot",
+   "soil_mix",
+   "pit_depth"
+  ],
+  "repot": [
+   "drain_pot",
+   "soil_mix",
+   "watering"
+  ],
+  "pit_depth": [
+   "soil_mix",
+   "drain_pot",
+   "repot"
+  ],
+  "drain_pot": [
+   "repot",
+   "soil_mix",
+   "watering"
+  ],
+  "watering": [
+   "pot_lift",
+   "sink_water",
+   "drain_pot",
+   "window_q"
+  ],
+  "pot_lift": [
+   "watering",
+   "drain_pot",
+   "tips"
+  ],
+  "window_q": [
+   "sunny_win",
+   "leaf_check",
+   "cool_win"
+  ],
+  "root_rot": [
+   "wet_mud",
+   "droop",
+   "drain_pot"
+  ],
+  "wet_mud": [
+   "droop",
+   "root_rot",
+   "tips"
+  ],
+  "sink_water": [
+   "tap_water",
+   "sink_flush",
+   "watering"
+  ],
+  "pour_saucer": [
+   "sink_water",
+   "sink_flush",
+   "watering"
+  ],
+  "salt_tips": [
+   "salt_crust",
+   "tips",
+   "tap_water",
+   "leaf_check"
+  ],
+  "tap_water": [
+   "sink_water",
+   "rainwater",
+   "watering"
+  ],
+  "salt_crust": [
+   "salt_tips",
+   "scrape_salt",
+   "sink_flush",
+   "tips"
+  ],
+  "scrape_salt": [
+   "salt_crust",
+   "sink_flush",
+   "sink_water"
+  ],
+  "sink_flush": [
+   "sink_water",
+   "tap_water",
+   "rainwater",
+   "scrape_salt"
+  ],
+  "rainwater": [
+   "sink_water",
+   "tap_water",
+   "leaf_check"
+  ],
+  "leggy": [
+   "window_q",
+   "sunny_win",
+   "cool_win",
+   "leaf_check"
+  ],
+  "sunny_win": [
+   "window_q",
+   "cool_win",
+   "leaf_check",
+   "foliage_joy"
+  ],
+  "frost_win": [
+   "cool_win",
+   "sunny_win",
+   "window_q"
+  ],
+  "cool_win": [
+   "sunny_win",
+   "window_q",
+   "foliage_joy",
+   "leaf_check"
+  ],
+  "pinch_tip": [
+   "cool_win",
+   "foliage_joy",
+   "leaf_check",
+   "leggy"
+  ],
+  "sweep_leaf": [
+   "foliage_joy",
+   "leaf_check",
+   "cool_win",
+   "window_q"
+  ],
+  "orchard": [
+   "foliage_joy",
+   "leaf_check",
+   "sunny_win",
+   "cool_win"
+  ],
+  "foliage_joy": [
+   "cool_win",
+   "leaf_check",
+   "sunny_win",
+   "window_q"
+  ],
+  "bird_safe": [
+   "sweep_leaf",
+   "foliage_joy",
+   "window_q"
+  ],
+  "dog_cat": [
+   "sweep_leaf",
+   "foliage_joy",
+   "window_q"
+  ],
+  "leaf_check": [
+   "foliage_joy",
+   "cool_win",
+   "sunny_win",
+   "window_q"
+  ],
+  "evening_check": [
+   "finger_test",
+   "pot_lift",
+   "foliage_joy",
+   "cool_win"
+  ],
+  "end_screen": [
+   "foliage_joy",
+   "cool_win",
+   "leaf_check"
+  ]
+ },
+ "topic_last": [
+  "window_q",
+  "sunny_win",
+  "leaf_check",
+  "cool_win",
+  "foliage_joy",
+  "drain_pot",
+  "repot",
+  "soil_mix",
+  "pit_depth",
+  "watering",
+  "sink_water",
+  "tap_water",
+  "rainwater",
+  "sink_flush",
+  "scrape_salt",
+  "salt_crust",
+  "tips",
+  "leggy",
+  "frost_win",
+  "pinch_tip",
+  "sweep_leaf",
+  "evening_check",
+  "brown_tips",
+  "dump_saucer",
+  "finger",
+  "lift_pot",
+  "phyto",
+  "roots",
+  "water_pit",
+  "wet_wilt",
+  "wilt"
+ ],
+ "video": "big-idea-109-avocado-seed-after-sprouting",
+ "script": "script.md",
+ "wpm": 145.1,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "style": "Photorealistic American home-garden documentary. Midwest American farmhouse kitchen and bright living room windowsill: butcher-block counter, white porcelain sink, terracotta pots, airy perlite potting mix, tall paned windows with soft indirect daylight, white shiplap wall. When hands appear: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring. Young indoor avocado saplings strictly have NO fruit. Full-frame cinema camera look, natural color science, true-to-life greens, clean whites, soft lifted shadows, slow steady camera.",
+ "negative": "text, captions, letters, numbers, watermark, logo, brand labels, faces, heads, reflections of faces, full body, avocado fruit on young indoor potted tree, plastic fake plants, neon oversaturated green, teal and orange grade, fisheye, extra fingers, deformed hands, fast motion, time-lapse growth, pets chewing plants",
+ "rules": {
+  "max_uses_per_clip": 3,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (Muse 16:9 24fps AI video) + S (Pexels/Pixabay real stock) + G (Garden Studio Remotion V1 24fps) + Alpha (ProRes 4444 overlays)",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (145.1 wpm · 815.3s)",
+  "an_toan": "no_borrow locks outdoor fruiting orchard (109-38), birds (109-42), pets (109-43), and end-screen (109-48); Altered Content = YES (L34); en-US only (L28)"
+ },
+ "scenes": [
+  {
+   "id": "109-01",
+   "t": "V",
+   "a": "Got an avocado pit to sprout",
+   "show": "cây bơ con trong chậu đất nung trên bàn bếp Mỹ với đầu lá khô nâu giòn cạnh cửa sổ sáng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). Sitting in a terracotta pot on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind, showing crisp dry brown leaf tips and slightly drooping lower leaves. 50mm lens, f/5.6. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "tips",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-01.mp4",
+    "109-01-2.mp4",
+    "109-01-3.mp4"
+   ]
+  },
+  {
+   "id": "109-02",
+   "t": "G",
+   "a": "Here's the catch when growing avocado from seed:",
+   "show": "thẻ bằng chứng L6: cây trong nhà chịu muối kém hơn nhà kính 10 lần",
+   "card": {
+    "kind": "source_spotlight",
+    "skin": "parchment",
+    "kicker": "UNIVERSITY EXTENSION VERIFIED",
+    "title": "Why Indoor Avocados Burn From Salt So Fast",
+    "subtitle": "Direct indoor vs. greenhouse salinity tolerance finding",
+    "badgeRight": "UMD EXTENSION · .EDU",
+    "source": "University of Maryland Extension · Soluble Salts in Houseplants",
+    "institution": "University of Maryland Extension",
+    "docCode": "Indoor Container Salinity Guidance",
+    "excerptBefore": "Low light and closed indoor pots dramatically narrow a houseplant's margin for dissolved minerals.",
+    "highlightedQuote": "A houseplant indoors tolerates salt levels ten times lower than one in a bright greenhouse with great drainage.",
+    "excerptAfter": "When water evaporates from the pot, dissolved salts from tap water and fertilizer stay behind.",
+    "takeawayLabel": "WHY THIS MATTERS TODAY",
+    "takeawayHeadline": "10× Narrower Margin Indoors",
+    "takeawayPoints": [
+     "Indoor light is far weaker than greenhouse glass.",
+     "Shallow water sips concentrate minerals at the roots.",
+     "Checking moisture & flushing at the sink stops tip burn."
+    ]
+   },
+   "claim": "C01",
+   "hold": 5.5,
+   "amb": "kitchen_winter",
+   "topic": "tips"
+  },
+  {
+   "id": "109-03",
+   "t": "V",
+   "a": "So here's your first move before you pour another drop.",
+   "show": "bàn tay ấn ngón trỏ sâu 2 inch xuống đất chậu kiểm tra độ ẩm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently pushing one index finger two inches down into dark potting soil inside a terracotta pot holding a young avocado sapling, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "finger",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-03.mp4",
+    "109-03-2.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "FIRST CHECK",
+    "heroText": "2 INCHES",
+    "countFrom": 0,
+    "countTo": 2,
+    "countSuffix": " INCHES",
+    "subText": "Push finger down before watering",
+    "accent": "green",
+    "icon": "drop",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "109-04",
+   "t": "G",
+   "a": "If you can't press in two inches,",
+   "show": "thẻ kiểm tra độ ẩm 2 inch và nghịch lý úng nước",
+   "card": {
+    "kind": "gauge",
+    "skin": "parchment",
+    "kicker": "FIRST MOVE BEFORE WATERING",
+    "title": "The 2-Inch Finger Check Before Another Drop",
+    "subtitle": "Test where shallow avocado feeder roots actually breathe",
+    "badgeRight": "QUICK ROOT CHECK",
+    "source": "UC Riverside Avocado FAQ · Colorado State Extension",
+    "metrics": [
+     {
+      "kind": "scale",
+      "label": "Moisture Test Depth",
+      "unit": "\"",
+      "min": 0,
+      "max": 6,
+      "optimalMin": 1.8,
+      "optimalMax": 2.3,
+      "currentValue": 2.0,
+      "currentLabel": "2 INCHES DOWN",
+      "lowLabel": "0\" Surface Crust",
+      "midLabel": "Check Here (2\")",
+      "highLabel": "6\" Feeder Zone",
+      "note": "Dry top dust hides soggy, airless mix two inches underneath."
+     },
+     {
+      "kind": "dial",
+      "label": "What Your Finger Tells You",
+      "value": 2,
+      "max": 6,
+      "displayValue": "2\" Deep",
+      "statusLabel": "FEEL BEFORE YOU POUR",
+      "accent": "warm",
+      "note": "Cold, soggy, or hard-packed at 2 inches? Hold water — roots need air."
+     }
+    ],
+    "takeaway": "Rule #1: If you cannot press two inches into the mix, it is too dense or root-bound."
+   },
+   "claim": "C04 C09",
+   "hold": 5.0,
+   "amb": "kitchen_winter",
+   "topic": "tips"
+  },
+  {
+   "id": "109-05",
+   "t": "V",
+   "a": "Even stranger — a drooping avocado can actually be drowning, not thirsty.",
+   "show": "cây bơ con lá rũ xuống trong đất tối ướt sũng và đĩa hứng đọng nước",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). Wilting and drooping curled green leaves in dark soggy wet potting soil inside a terracotta pot sitting in a saucer full of standing runoff water, on a bright wooden windowsill in a calm Midwest American living room beside a tall white-framed paned window with soft natural indirect daylight. 50mm lens, f/5.6. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "wilt",
+   "claim": "C13",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-05.mp4",
+    "109-05-2.mp4"
+   ]
+  },
+  {
+   "id": "109-06",
+   "t": "S",
+   "a": "Mistake number one starts the day that pit leaves the water glass.",
+   "show": "hạt bơ nảy mầm trong ly thủy tinh có rễ trắng đặt cạnh cửa sổ",
+   "q": [
+    "avocado seed sprouting water glass",
+    "avocado pit growing water"
+   ],
+   "alt": "109-01",
+   "topic": "water_pit",
+   "claim": "C02 C28",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "MISTAKE #1",
+    "title": "The Water-Glass Shock",
+    "subtitle": "Moving sprouted roots into heavy soil",
+    "accent": "warm",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "109-07",
+   "t": "V",
+   "a": "Starting a pit straight in porous potting mix gives faster results than water,",
+   "show": "đất trồng chậu tơi thoáng trộn đá perlite trắng đổ vào chậu đất nung",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring mixing loose dark potting soil with crisp white perlite granules inside a clean terracotta pot with drainage holes, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "soil_mix",
+   "claim": "C02 C03",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-07.mp4",
+    "109-07-2.mp4",
+    "109-07-3.mp4"
+   ]
+  },
+  {
+   "id": "109-08",
+   "t": "G",
+   "a": "Avocados are shallow-rooted trees,",
+   "show": "thẻ rễ nông top 6 inch và pH đất 6.0–6.5",
+   "card": {
+    "kind": "gauge",
+    "skin": "parchment",
+    "kicker": "AVOCADO ROOT-ZONE BIOLOGY",
+    "title": "Shallow Feeder Roots Need Air & Slightly Acidic Soil",
+    "subtitle": "Key root-zone parameters for potted seed-grown avocado saplings",
+    "badgeRight": "SOIL & ROOT SPECS",
+    "source": "University of California Riverside Avocado FAQ",
+    "metrics": [
+     {
+      "kind": "scale",
+      "label": "Target Soil pH",
+      "min": 4.0,
+      "max": 9.0,
+      "optimalMin": 6.0,
+      "optimalMax": 6.5,
+      "currentValue": 6.25,
+      "currentLabel": "6.0–6.5 pH",
+      "lowLabel": "4.0 Acidic",
+      "midLabel": "Slightly Acidic Ideal",
+      "highLabel": "9.0 Alkaline",
+      "note": "Well-drained, slightly acidic houseplant mix keeps tender roots active."
+     },
+     {
+      "kind": "dial",
+      "label": "Active Feeder Root Depth",
+      "value": 6,
+      "max": 12,
+      "displayValue": "Top 6\"",
+      "statusLabel": "OXYGEN-HUNGRY ZONE",
+      "accent": "green",
+      "note": "Most fine feeder roots sit in the top 6 inches and snap easily when yanked."
+     }
+    ],
+    "takeaway": "Use porous potting mix in a pot with real drainage holes — ease roots in gently."
+   },
+   "claim": "C04",
+   "hold": 5.8,
+   "amb": "kitchen_winter",
+   "topic": "soil_mix"
+  },
+  {
+   "id": "109-09",
+   "t": "V",
+   "a": "On top of that, an avocado root system's unusually touchy.",
+   "show": "đôi tay nâng nhẹ bầu rễ non tơ cây bơ đặt êm vào chậu đất tơi không làm gãy rễ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently cradling a delicate young avocado seedling root ball and easing it carefully into loose perlite potting mix inside a terracotta pot, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "roots",
+   "claim": "C05",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-09.mp4",
+    "109-09-2.mp4"
+   ]
+  },
+  {
+   "id": "109-10",
+   "t": "S",
+   "a": "If you've already sprouted your pit in a jar of water, don't panic.",
+   "show": "trồng cây non vào chậu đất nung có lỗ thoát nước",
+   "q": [
+    "repotting indoor plant terracotta pot soil",
+    "potting soil mix perlite terracotta pot"
+   ],
+   "alt": "109-07",
+   "topic": "repot",
+   "claim": "C06",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-11",
+   "t": "V",
+   "a": "Set the broad, flat end down so the pointed tip's poking about half an inch to one inch",
+   "show": "hạt bơ nảy mầm đặt đúng chiều đầu bằng xuống đất, chừa đầu nhọn nhô 0.5–1 inch trên mặt đất",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of a sprouted brown avocado pit planted flat-end-down in airy perlite potting mix with the pointed upper tip resting half an inch above the soil surface and a small green shoot rising, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pit_depth",
+   "claim": "C07 C08",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-11.mp4",
+    "109-11-2.mp4",
+    "109-11-3.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "PLANTING DEPTH",
+    "heroText": "½–1 INCH",
+    "subText": "Leave pointed tip above the mix",
+    "accent": "green",
+    "icon": "leaf",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "109-12",
+   "t": "S",
+   "a": "Pick a pot with real drainage holes,",
+   "show": "đáy chậu đất nung có lỗ thoát nước và đất tơi",
+   "q": [
+    "potting soil mix perlite terracotta pot",
+    "repotting indoor plant terracotta pot soil"
+   ],
+   "alt": "109-07",
+   "topic": "drain_pot",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-13",
+   "t": "S",
+   "a": "That brings us to mistake number two",
+   "show": "bình tưới tưới nước vào chậu cây trong nhà",
+   "q": [
+    "watering houseplant indoor terracotta pot",
+    "houseplants sunny window indoor morning light"
+   ],
+   "alt": "109-03",
+   "topic": "watering",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "MISTAKE #2",
+    "title": "Watering by the Calendar",
+    "subtitle": "Why wet roots still make leaves wilt",
+    "accent": "warm",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "109-14",
+   "t": "V",
+   "a": "Remember that two-inch finger check? Pair it with a dirt-cheap trick: lift the whole pot",
+   "show": "đôi tay nhấc cả chậu cây bơ lên khỏi bàn bếp cảm nhận độ nhẹ khô của đất",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Medium close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring lifting a 6-inch terracotta pot holding a healthy young avocado sapling cleanly off a wooden counter to feel its weight, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "lift_pot",
+   "claim": "C10",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-14.mp4",
+    "109-14-2.mp4",
+    "109-14-3.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "NO-COST CHECK",
+    "heroText": "LIFT THE POT",
+    "subText": "Dry mix feels plainly lighter",
+    "accent": "warm",
+    "icon": "leaf",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "109-15",
+   "t": "S",
+   "a": "Before we get to the wilting trap, how tall is your avocado plant right now,",
+   "show": "cây xanh đặt trên bệ cửa sổ phòng khách ánh sáng sáng dịu",
+   "q": [
+    "houseplants sunny window indoor morning light",
+    "green houseplant leaves close up sunlight"
+   ],
+   "alt": "109-01",
+   "topic": "window_q",
+   "claim": "L22",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-16",
+   "t": "G",
+   "a": "Now, here's why an avocado wilts when the potting mix is still wet.",
+   "show": "thẻ đối chiếu úng nước vs thiếu nước theo CSU & UNL",
+   "card": {
+    "kind": "split_wipe",
+    "layout": "side-by-side",
+    "headerKicker": "WILTING DIAGNOSTIC",
+    "headerTitle": "Overwatered vs. Underwatered Avocado",
+    "left": {
+     "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/wet_wilt.jpg",
+     "badge": "OVERWATERED · WET MIX",
+     "title": "Curled Leaves & Soft Stems",
+     "tone": "bad",
+     "objectPosition": "44% center",
+     "bullets": [
+      "Soil stays dark and wet 2 inches down",
+      "Dying roots cannot pull water upward"
+     ]
+    },
+    "right": {
+     "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/dry_tips.jpg",
+     "badge": "UNDERWATERED · DRY MIX",
+     "title": "Crispy Dried Leaves Drop",
+     "tone": "neutral",
+     "objectPosition": "35% center",
+     "bullets": [
+      "Pot feels plainly light when lifted",
+      "Leaves dry crisp and shed off stems"
+     ]
+    },
+    "wipeStartPct": 24,
+    "wipeEndPct": 50,
+    "source": "Colorado State Extension · UNL Extension"
+   },
+   "claim": "C11",
+   "hold": 6.2,
+   "amb": "kitchen_winter",
+   "topic": "watering"
+  },
+  {
+   "id": "109-17",
+   "t": "V",
+   "a": "That sounds simple — until a water-mold pathogen called Phytophthora cinnamomi moves in.",
+   "show": "cận cảnh rễ cây bơ bị thối nâu sẫm trong lớp đất ướt đen nặng bí khí",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro documentary still life of darkened brown damaged feeder roots exposed next to dark waterlogged dense soil on a potting tray, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "phyto",
+   "claim": "C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-17.mp4",
+    "109-17-2.mp4",
+    "109-17-3.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "glossary",
+    "kicker": "WATER-MOLD PATHOGEN",
+    "heroText": "Phytophthora",
+    "subText": "Destroys wet, airless feeder roots",
+    "source": "UC IPM",
+    "accent": "danger",
+    "icon": "alert",
+    "position": "top-right",
+    "duration_s": 4.6
+   }
+  },
+  {
+   "id": "109-18",
+   "t": "V",
+   "a": "Once those feeder roots die off, the tree can't pull water upward",
+   "show": "cây bơ con lá rũ héo đầu nâu dù mặt đất trong chậu vẫn sũng nước bóng ướt",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). Visibly drooping wilted leaves with brown necrotic tips rising from glistening dark saturated mud inside a terracotta pot, on a bright wooden windowsill in a calm Midwest American living room beside a tall white-framed paned window with soft natural indirect daylight. 50mm lens, f/5.6. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "wet_wilt",
+   "claim": "C13",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-18.mp4",
+    "109-18-2.mp4",
+    "109-18-3.mp4",
+    "109-18-4.mp4",
+    "109-18-5.mp4"
+   ]
+  },
+  {
+   "id": "109-19",
+   "t": "S",
+   "a": "When it's actually dry at that depth, carry the pot to the sink and water slowly",
+   "show": "tưới nước chậm từ trên mặt chậu tại bồn rửa bếp cho nước chảy thoát đáy",
+   "q": [
+    "running tap water kitchen sink faucet",
+    "watering houseplant indoor terracotta pot"
+   ],
+   "alt": "109-14",
+   "topic": "sink_water",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-20",
+   "t": "V",
+   "a": "Let it finish dripping, then dump every last drop out of the saucer",
+   "show": "đôi tay đổ sạch nước thừa từ đĩa đất nung vào bồn rửa bếp",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring tipping a terracotta plant saucer to pour excess cloudy runoff water completely out into a white porcelain sink, at a white porcelain farmhouse kitchen sink with a brushed nickel faucet in soft natural morning window light. 50mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "dump_saucer",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-20.mp4",
+    "109-20-2.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "DRAINAGE RULE",
+    "heroText": "EMPTY SAUCER",
+    "subText": "Never let roots sit in runoff",
+    "accent": "water",
+    "icon": "drop",
+    "position": "top-right",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "109-21",
+   "t": "V",
+   "a": "Yet even when you nail that watering rhythm, brown leaf tips can still creep in",
+   "show": "cận cảnh đầu lá cây bơ trong nhà khô nâu giòn sắc nét dưới ánh sáng cửa sổ",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up of young indoor avocado leaves showing distinct crisp brown dry necrosis right at the pointed leaf tips and outer margins, on a bright wooden windowsill in a calm Midwest American living room beside a tall white-framed paned window with soft natural indirect daylight. 100mm macro lens, f/8. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "brown_tips",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-21.mp4",
+    "109-21-2.mp4",
+    "109-21-3.mp4"
+   ],
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "MISTAKE #3",
+    "title": "Brown Tips & Salt Buildup",
+    "subtitle": "Why tiny tap-water sips burn leaves faster",
+    "accent": "danger",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "109-22",
+   "t": "G",
+   "a": "Here's the surprise: those shallow sips actually burn the leaf tips faster.",
+   "show": "thẻ đối chiếu tưới nhấp nháp vs xả muối bồn rửa (đúng vùng phút 4–6 bible 12.2)",
+   "card": {
+    "kind": "cross_section",
+    "skin": "parchment",
+    "kicker": "BELOW THE SOIL LINE",
+    "title": "Why Shallow Tap-Water Sips Burn Leaf Tips Faster",
+    "subtitle": "Evaporation leaves dissolved minerals trapped inside the root zone",
+    "badgeRight": "X-RAY CUTAWAY",
+    "source": "University of Maryland Extension · UC IPM",
+    "leftPot": {
+     "label": "Shallow Sips · Trapped Salts",
+     "badge": "AVOID",
+     "status": "bad",
+     "hasDrainHole": false,
+     "waterPoolPct": 34,
+     "saltCrust": true,
+     "showFlushArrows": false,
+     "metricPill": "SALT BUILDUP",
+     "rootLabel": "Moisture pulled outward",
+     "soilLabel": "Mineral Crust + Runoff",
+     "callouts": [
+      {
+       "yPct": 0.2,
+       "title": "Chalky White Rim Crust",
+       "detail": "Evaporating sips leave tap & fertilizer salts behind."
+      },
+      {
+       "yPct": 0.55,
+       "title": "Moisture Pulled From Roots",
+       "detail": "Soluble salts draw water out of tender root tips."
+      },
+      {
+       "yPct": 0.82,
+       "title": "Standing Runoff Trap",
+       "detail": "Trapped salts never exit — tips burn crisp brown."
+      }
+     ]
+    },
+    "rightPot": {
+     "label": "Deep Sink Flush · Clean Drain",
+     "badge": "DO THIS",
+     "status": "good",
+     "hasDrainHole": true,
+     "waterPoolPct": 0,
+     "saltCrust": false,
+     "showFlushArrows": true,
+     "metricPill": "2× POT FLUSH",
+     "rootLabel": "Clean oxygenated roots",
+     "soilLabel": "Porous Mix + Drain Holes",
+     "callouts": [
+      {
+       "yPct": 0.2,
+       "title": "Scrape Surface Crust First",
+       "detail": "Lift white crust off the soil with a spoon."
+      },
+      {
+       "yPct": 0.55,
+       "title": "Slow Clear Water Pour",
+       "detail": "Run at least 2× the pot volume through slowly."
+      },
+      {
+       "yPct": 0.82,
+       "title": "Dump Every Saucer Drop",
+       "detail": "Dissolved salts flush straight down the drain."
+      }
+     ]
+    },
+    "bottomSummary": "Key Shift: Stop tiny daily sips — water thoroughly at the sink only when dry 2 inches down."
+   },
+   "claim": "C16 C18",
+   "hold": 5.8,
+   "amb": "kitchen_winter",
+   "topic": "salt_crust"
+  },
+  {
+   "id": "109-23",
+   "t": "S",
+   "a": "Every time water evaporates out of a pot, those dissolved minerals stay right behind.",
+   "show": "nước máy chảy từ vòi bếp vào bình tưới",
+   "q": [
+    "running tap water kitchen sink faucet",
+    "watering houseplant indoor terracotta pot"
+   ],
+   "alt": "109-21",
+   "topic": "tap_water",
+   "claim": "C15 C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-24",
+   "t": "V",
+   "a": "You'll spot the clues right on the pot: a chalky white crust ringing the soil line,",
+   "show": "cận cảnh vệt muối trắng phấn đóng dọc mép chậu đất nung và mặt đất trồng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up of a terracotta pot rim and soil line showing a distinct chalky white mineral salt crust along the clay edge and potting mix surface beside a young avocado stem, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "salt_crust",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-24.mp4",
+    "109-24-2.mp4",
+    "109-24-3.mp4"
+   ]
+  },
+  {
+   "id": "109-25",
+   "t": "G",
+   "a": "Here's why that hits indoor avocados especially hard.",
+   "show": "thẻ đối chiếu ngưỡng chịu muối 10X nhà kính vs nhà ở + muối kích Phytophthora",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "SALINITY & ROOT ROT CASCADE",
+    "title": "Why Indoor Avocados Take the Hardest Hit",
+    "subtitle": "How dissolved tap minerals escalate from brown tips to root collapse",
+    "badgeRight": "3-STAGE RISK",
+    "source": "University of Maryland Extension · UC IPM",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Indoor vs. Bright Greenhouse Tolerance",
+      "detail": "Lower indoor light & closed containers shrink safety margins",
+      "value": "10× LOWER",
+      "status": "warn",
+      "takeaway": "UMD Extension: A bright greenhouse handles 10× higher salt levels than your living room."
+     },
+     {
+      "label": "Softened Tap Water & Extra Fertilizer",
+      "detail": "Water softeners add extra sodium; excess plant food stacks salts",
+      "value": "AVOID SODIUM",
+      "status": "danger",
+      "takeaway": "Skip softened tap water completely — catch rainwater or clean dehumidifier drain water instead."
+     },
+     {
+      "label": "High Salinity + Weakened Feeder Roots",
+      "detail": "Salt-stressed avocado roots lose resistance to water mold",
+      "value": "PHYTOPHTHORA",
+      "status": "danger",
+      "takeaway": "UC IPM: High salinity doesn't just scorch leaf tips — it opens the door to Phytophthora root rot."
+     }
+    ]
+   },
+   "claim": "C01 C17",
+   "hold": 9.5,
+   "amb": "kitchen_winter",
+   "topic": "salt_crust"
+  },
+  {
+   "id": "109-26",
+   "t": "V",
+   "a": "A stitch in time at the kitchen sink fixes this for zero dollars.",
+   "show": "đôi tay dùng thìa nhỏ gạt nhẹ lớp vảy muối trắng trên mặt đất chậu tại bồn rửa",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring using a clean metal teaspoon to gently scrape white mineral salt crust off the top surface of potting mix in a terracotta pot holding a young avocado sapling, at a white porcelain farmhouse kitchen sink with a brushed nickel faucet in soft natural morning window light. 85mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "scrape_salt",
+   "claim": "C18",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-26.mp4",
+    "109-26-2.mp4"
+   ]
+  },
+  {
+   "id": "109-27",
+   "t": "V",
+   "a": "Then slowly pour clear water through the potting mix — at least twice the volume of the pot",
+   "show": "đôi tay rót dòng nước sạch chảy đều qua mặt đất chậu cây bơ trong bồn rửa cho thoát mạnh dưới đáy",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring pouring a slow steady stream of clear water from a pitcher evenly across potting soil in a terracotta avocado pot resting in a white sink while clear runoff drains from the bottom holes, at a white porcelain farmhouse kitchen sink with a brushed nickel faucet in soft natural morning window light. 50mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "sink_flush",
+   "claim": "C18",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-27.mp4",
+    "109-27-2.mp4",
+    "109-27-3.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "SINK SALT FLUSH",
+    "heroText": "2× VOLUME",
+    "countFrom": 0,
+    "countTo": 2,
+    "countSuffix": "× VOLUME",
+    "subText": "Flush clean every 4–6 months",
+    "source": "UMD Extension",
+    "accent": "water",
+    "icon": "drop",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "109-28",
+   "t": "G",
+   "a": "Do that flush before you fertilize, not after,",
+   "show": "thẻ lịch xả muối 4–6 tháng & bón phân nhẹ 3 tháng/lần",
+   "card": {
+    "kind": "timeline_cycle",
+    "skin": "harvest",
+    "kicker": "ZERO-DOLLAR KITCHEN SINK FIX",
+    "title": "Salt Flush & Light Feeding Rhythm",
+    "subtitle": "Flush soluble minerals BEFORE feeding so you never wash fresh nutrients away",
+    "badgeRight": "4-STEP SCHEDULE",
+    "source": "University of Maryland Extension · Colorado State Extension",
+    "steps": [
+     {
+      "tag": "STEP 1",
+      "heading": "Scrape Crust",
+      "metric": "Top Soil Line",
+      "detail": "Use a clean spoon to lift chalky white salt crust off the potting surface.",
+      "accent": "warm"
+     },
+     {
+      "tag": "STEP 2",
+      "heading": "Flush 2× Volume",
+      "metric": "Every 4–6 Months",
+      "detail": "Run slow clear water — e.g. 1 full gallon through a half-gallon pot.",
+      "accent": "water"
+     },
+     {
+      "tag": "STEP 3",
+      "heading": "Drain Complete",
+      "metric": "Empty Saucer",
+      "detail": "Let runoff stream freely down the sink; never leave the pot sitting in it.",
+      "accent": "danger"
+     },
+     {
+      "tag": "STEP 4",
+      "heading": "Light Feed After",
+      "metric": "Every 3 Months",
+      "detail": "One small dose of standard houseplant fertilizer after flushing is plenty.",
+      "accent": "green"
+     }
+    ],
+    "loopBackLabel": "Use rainwater or clean dehumidifier water if your tap is hard or softened"
+   },
+   "claim": "C18 C19",
+   "hold": 10.5,
+   "amb": "kitchen_winter",
+   "topic": "sink_flush"
+  },
+  {
+   "id": "109-29",
+   "t": "S",
+   "a": "And if your tap water's hard or softened, catch rainwater in a bucket",
+   "show": "nước mưa rơi vào xô ngoài hiên lấy nước sạch ít khoáng tưới cây",
+   "q": [
+    "rain falling garden bucket water droplets",
+    "green houseplant leaves close up sunlight"
+   ],
+   "alt": "109-26",
+   "topic": "rainwater",
+   "claim": "C20",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-30",
+   "t": "V",
+   "a": "Now let's tackle mistake number four",
+   "show": "cây bơ con thân gầy cao lêu nghêu trụi lá dưới, chỉ còn chùm lá nhỏ trên ngọn trong góc phòng tối",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). A tall, spindly, leggy young indoor avocado stem with bare lower trunk and only a small tuft of pale leaves at the very top, stretching sideways toward distant dim light in a warm indoor corner. 50mm lens, f/5.6. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "leggy",
+   "claim": "C22",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-30.mp4",
+    "109-30-2.mp4"
+   ],
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "MISTAKE #4",
+    "title": "Leggy Stems & Winter Heat",
+    "subtitle": "Balancing bright light, cool rooms, and pinching",
+    "accent": "green",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "109-31",
+   "t": "S",
+   "a": "Here's where the indoor window advice splits.",
+   "show": "ánh nắng dịu buổi sáng rọi qua cửa sổ phòng đặt cây xanh trong nhà",
+   "q": [
+    "houseplants sunny window indoor morning light",
+    "green houseplant leaves close up sunlight"
+   ],
+   "alt": "109-29",
+   "topic": "sunny_win",
+   "claim": "C21 D1",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-32",
+   "t": "G",
+   "a": "The University of Washington Horticultural Library goes further:",
+   "show": "thẻ bảng bất đồng nguồn CITE_ZONE ánh sáng & nhiệt độ mùa đông (D1)",
+   "card": {
+    "kind": "data_table",
+    "skin": "parchment",
+    "kicker": "UNIVERSITY EXTENSION SPLIT",
+    "title": "Winter Window Light & Temperature Split",
+    "subtitle": "How four university horticulture guides align for indoor winter care",
+    "badgeRight": "4 .EDU SOURCES",
+    "source": "CSU · UNL · UW Horticultural Library · UC Riverside · UC IPM",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Colorado State & Nebraska Extension",
+      "detail": "Indoor placement baseline for steady foliage growth",
+      "value": "BRIGHT INDIRECT",
+      "status": "good",
+      "takeaway": "Start with a sunny window delivering good, bright indirect daylight."
+     },
+     {
+      "label": "UW Horticultural Library",
+      "detail": "Warm air + dim winter light stretches weak, bare stems",
+      "value": "COOL BRIGHT ROOM",
+      "status": "good",
+      "takeaway": "Choose the brightest window in a cooler room to prevent leggy stretching."
+     },
+     {
+      "label": "UC Riverside Avocado FAQ",
+      "detail": "Avoid scorching direct southern glass & hot dry air",
+      "value": "UNDER 80°F",
+      "status": "warn",
+      "takeaway": "Keep freshly indoor trees out of scorching south glass and below 80°F."
+     },
+     {
+      "label": "UC IPM Cold Injury Thresholds",
+      "detail": "Guatemalan: 27–30°F · Mexican varieties: 24–26°F",
+      "value": "24–30°F INJURY",
+      "status": "danger",
+      "takeaway": "Set the pot a few inches back so leaves never touch freezing winter glass."
+     }
+    ]
+   },
+   "claim": "C21 C22 C23 C24",
+   "hold": 11.5,
+   "amb": "kitchen_winter",
+   "topic": "sunny_win"
+  },
+  {
+   "id": "109-33",
+   "t": "S",
+   "a": "Put those pieces together for winter, and the rule of thumb's clear:",
+   "show": "cửa sổ kính mùa đông có sương lạnh ngoài trời, cây xanh đặt cách xa mặt kính",
+   "q": [
+    "frost window winter indoor houseplant",
+    "houseplants sunny window indoor morning light"
+   ],
+   "alt": "109-29",
+   "topic": "frost_win",
+   "claim": "C23 C24",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-34",
+   "t": "V",
+   "a": "pick your brightest indirect window in a cooler room,",
+   "show": "cây bơ con xanh bóng đặt cách kính cửa sổ sáng vài inch trong phòng thoáng mát",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). A healthy glossy-green indoor avocado sapling sitting on a wooden table set a few inches back from a bright white-framed winter window with soft indirect daylight, never touching the glass, on a bright wooden windowsill in a calm Midwest American living room beside a tall white-framed paned window with soft natural indirect daylight. 35mm lens, f/5.6. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "cool_win",
+   "claim": "C22 C23",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-34.mp4",
+    "109-34-2.mp4",
+    "109-34-3.mp4"
+   ]
+  },
+  {
+   "id": "109-35",
+   "t": "G",
+   "a": "Pruning advice splits a bit too.",
+   "show": "thẻ đối chiếu bấm ngọn trong nhà (UW) vs ngoài trời (UC IPM) (D2)",
+   "card": {
+    "kind": "split_wipe",
+    "layout": "side-by-side",
+    "headerKicker": "PRUNING GUIDE",
+    "headerTitle": "Indoor Pinching vs. Outdoor Pruning",
+    "left": {
+     "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/indoor_pinch.jpg",
+     "badge": "INDOORS · UW HORT LIBRARY",
+     "title": "Pinch Soft Growing Tip",
+     "tone": "good",
+     "objectPosition": "46% center",
+     "bullets": [
+      "Pinch soft top tip in ~15 seconds",
+      "Wakes dormant side buds for compact foliage"
+     ]
+    },
+    "right": {
+     "image": "scripts/big-idea-109-avocado-seed-after-sprouting/footage/remotion-stills/outdoor_tree.jpg",
+     "badge": "OUTDOORS · UC IPM",
+     "title": "Wait Until Year Two",
+     "tone": "neutral",
+     "objectPosition": "40% center",
+     "bullets": [
+      "Wait until 2nd growing season to pinch",
+      "Prune sparingly — keep green canopy intact"
+     ]
+    },
+    "wipeStartPct": 24,
+    "wipeEndPct": 50,
+    "source": "UW Horticultural Library · UC IPM"
+   },
+   "claim": "C22 C25",
+   "hold": 9.5,
+   "amb": "kitchen_winter",
+   "topic": "cool_win"
+  },
+  {
+   "id": "109-36",
+   "t": "V",
+   "a": "Either way, don't whack the plant in half — just pinch off the soft top tip between two fingers",
+   "show": "đôi tay ngắt nhẹ chồi ngọn mềm trên cùng của cây bơ con bằng hai đầu ngón tay",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Macro close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently pinching off only the tiny soft green terminal growing tip at the top of a young avocado sapling between thumb and forefinger, leaving all glossy green leaves below untouched, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pinch_tip",
+   "claim": "C22 C25",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "snap"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-36.mp4",
+    "109-36-2.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "INDOOR SHAPING",
+    "heroText": "15 SEC",
+    "countFrom": 0,
+    "countTo": 15,
+    "countSuffix": " SEC",
+    "subText": "Pinch only the soft top tip",
+    "source": "UW Hort Library",
+    "accent": "green",
+    "icon": "leaf",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "109-37",
+   "t": "V",
+   "a": "One quick note before you prune or sweep up dropped leaves:",
+   "show": "đôi tay nhặt sạch chiếc lá bơ rụng trên mặt bàn gỗ bỏ ngay vào thùng rác nhỏ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring promptly picking up two fallen green avocado leaves off a clean wooden floor beside a terracotta pot so no pet can reach them, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "sweep_leaf",
+   "claim": "C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-37.mp4",
+    "109-37-2.mp4",
+    "109-37-3.mp4"
+   ]
+  },
+  {
+   "id": "109-38",
+   "t": "S",
+   "a": "Now let's answer that fruit question viewers keep leaving under our first avocado video.",
+   "show": "vườn bơ ngoài trời trưởng thành có trái xanh dưới nắng ấm vùng khí hậu ôn hòa",
+   "q": [
+    "avocado tree outdoor fruit orchard",
+    "green houseplant leaves close up sunlight"
+   ],
+   "alt": "109-33",
+   "topic": "orchard",
+   "claim": "C26 C28",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "VIEWER Q&A",
+    "title": "Will It Ever Grow Fruit?",
+    "subtitle": "Seedling timelines vs. grafted nursery trees",
+    "accent": "gold",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "109-39",
+   "t": "G",
+   "a": "Even outdoors in mild zones nine through eleven,",
+   "show": "thẻ đối chiếu mốc ra trái từ hạt vs cây ghép theo 4 trường đại học (D3)",
+   "card": {
+    "kind": "data_table",
+    "skin": "harvest",
+    "kicker": "FRUITING TIMELINE",
+    "title": "How Long Until an Avocado Tree Bears Fruit?",
+    "subtitle": "Mild outdoor USDA Zones 9–11 vs. indoor potted seed-grown trees",
+    "badgeRight": "4 .EDU TIMELINES",
+    "source": "UC Nursery · UF/IFAS · UC Riverside · Colorado State Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Grafted Nursery Tree (Outdoors)",
+      "detail": "Bears in 3–4 years · hits full crop around year 4–5",
+      "value": "3–5 YEARS",
+      "status": "good",
+      "takeaway": "Want real homegrown fruit? Start with a grafted nursery tree in Zones 9–11."
+     },
+     {
+      "label": "Florida Outdoor From Seed (UF/IFAS)",
+      "detail": "Mild outdoor climate · does not grow true to grocery parent",
+      "value": "~7 YEARS",
+      "status": "neutral",
+      "takeaway": "Breeders select only about 0.2% of seed-grown trees for good fruit quality."
+     },
+     {
+      "label": "California Outdoor From Seed (UC Riverside)",
+      "detail": "Wide genetic variation even in ideal outdoor soil & sun",
+      "value": "5–13 YEARS",
+      "status": "warn",
+      "takeaway": "Seed-grown trees vary widely in vigor, timing, and fruit flavor."
+     },
+     {
+      "label": "Indoor Potted Seedling (Colorado State)",
+      "detail": "Most indoor pit trees never set fruit — enjoy glossy foliage",
+      "value": "20+ YRS / NEVER",
+      "status": "danger",
+      "takeaway": "Enjoy the tropical foliage indoors — start a fresh pit every 3–4 years if it outgrows the room."
+     }
+    ]
+   },
+   "claim": "C26",
+   "hold": 11.5,
+   "amb": "kitchen_winter",
+   "topic": "orchard"
+  },
+  {
+   "id": "109-40",
+   "t": "V",
+   "a": "Otherwise, enjoy your pit tree for its glossy tropical leaves",
+   "show": "cây bơ con lá xanh bóng rậm tán đẹp như cây cảnh nội thất đặt cạnh cửa sổ sáng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). A lush, compact, well-branched indoor avocado foliage plant with broad glossy dark-green leaves gleaming in soft morning light on a wooden stand beside a window, on a bright wooden windowsill in a calm Midwest American living room beside a tall white-framed paned window with soft natural indirect daylight. 35mm lens, f/5.6. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "foliage_joy",
+   "claim": "C26",
+   "set": "SET_KITCHEN",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-40.mp4",
+    "109-40-2.mp4"
+   ]
+  },
+  {
+   "id": "109-41",
+   "t": "G",
+   "a": "Let's settle that pet-safety warning clearly.",
+   "show": "thẻ cảnh báo YMYL độc tính persin ASPCA & Merck Veterinary Manual (CR5)",
+   "card": {
+    "kind": "source_spotlight",
+    "skin": "greenhouse",
+    "kicker": "PET SAFETY ALERT",
+    "title": "Persin Toxicity: Why Dropped Leaves Matter",
+    "subtitle": "Every part of the plant carries persin — leaves carry the highest risk",
+    "badgeRight": "MERCK & ASPCA",
+    "source": "Merck Veterinary Manual · ASPCA Animal Poison Control",
+    "institution": "Merck Veterinary Manual · ASPCA",
+    "docCode": "Avocado (Persea americana) Persin Toxicity",
+    "docSubtitle": "Veterinary Toxicology Record Excerpt",
+    "stampLabel": "VERIFIED VETERINARY RECORD",
+    "excerptBefore": "All parts of the avocado plant — leaves, bark, pit, and fruit — contain the fungicidal compound persin, with the leaves flagged as the most toxic part.",
+    "highlightedQuote": "Fatal toxicity in budgerigars has been documented from 8.7 grams within 48 hours; birds can suffer severe respiratory distress and cardiovascular damage.",
+    "excerptAfter": "Caged birds, horses, and livestock are severely sensitive.",
+    "takeawayLabel": "HOUSEHOLD SAFETY RULES",
+    "takeawayHeadline": "Zero Exposure for Caged Birds",
+    "takeawayPoints": [
+     "Keep avocado plants completely out of any room with pet birds.",
+     "Sweep dropped or pruned leaves off the floor right away.",
+     "Dogs & cats: prevent chewing (GI upset) and pit swallowing (choking)."
+    ],
+    "rightFooter": "When in doubt, consult your veterinarian or ASPCA Animal Poison Control."
+   },
+   "claim": "C27",
+   "hold": 6.5,
+   "amb": "kitchen_winter",
+   "topic": "sweep_leaf"
+  },
+  {
+   "id": "109-42",
+   "t": "S",
+   "a": "Caged birds like budgies, canaries, and cockatiels, along with horses and livestock,",
+   "show": "chim yến phụng cảnh trong lồng sạch ở phòng riêng biệt không có cây bơ",
+   "q": [
+    "pet budgie parakeet parrot cage indoors"
+   ],
+   "alt": "109-33",
+   "topic": "bird_safe",
+   "claim": "C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "BIRD TOXICITY · MERCK",
+    "heroText": "48 HRS",
+    "countFrom": 0,
+    "countTo": 48,
+    "countSuffix": " HRS",
+    "subText": "Fatal risk — keep plants out of room",
+    "source": "Merck & ASPCA",
+    "accent": "danger",
+    "icon": "alert",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "109-43",
+   "t": "S",
+   "a": "Dogs and cats are relatively resistant to persin itself,",
+   "show": "chó mèo nằm nghỉ yên bình trong phòng khách cách xa kệ cây trên cao",
+   "q": [
+    "dog cat resting indoor living room home"
+   ],
+   "alt": "109-33",
+   "topic": "dog_cat",
+   "claim": "C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-44",
+   "t": "G",
+   "a": "If you've got pet birds, keep an avocado plant out of that room altogether.",
+   "show": "thẻ tổng đài ASPCA Animal Poison Control & bác sĩ thú y",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "PET SAFETY ACTION PLAN",
+    "title": "Household Risk by Animal & Emergency Step",
+    "subtitle": "Clear separation rules based on veterinary toxicology records",
+    "badgeRight": "VET GUIDANCE",
+    "source": "ASPCA Animal Poison Control Center · Merck Veterinary Manual",
+    "activeRow": -2,
+    "rows": [
+     {
+      "label": "Caged Birds (Budgies, Canaries, Cockatiels)",
+      "detail": "Severely sensitive to persin — respiratory & heart risk within 48h",
+      "value": "SEPARATE ROOM",
+      "status": "danger"
+     },
+     {
+      "label": "Horses & Livestock",
+      "detail": "High fatal sensitivity to avocado leaves, bark, and fruit",
+      "value": "HIGH FATAL RISK",
+      "status": "danger"
+     },
+     {
+      "label": "Dogs & Cats",
+      "detail": "Relatively resistant to persin, but chewing causes vomiting/diarrhea; pit = blockage",
+      "value": "OUT OF REACH",
+      "status": "warn"
+     }
+    ],
+    "footerCallout": "If a pet chews leaves or swallows a pit: Call your veterinarian or ASPCA Animal Poison Control immediately."
+   },
+   "claim": "C27",
+   "hold": 5.8,
+   "amb": "kitchen_winter",
+   "topic": "sweep_leaf"
+  },
+  {
+   "id": "109-45",
+   "t": "G",
+   "a": "Before you head over to your windowsill, here's the quick three-clue check",
+   "show": "thẻ bảng chẩn đoán 3 triệu chứng lá Editorial Signature (L13/L18)",
+   "card": {
+    "kind": "data_table",
+    "skin": "parchment",
+    "kicker": "QUICK WINDOW DIAGNOSTIC",
+    "title": "The 3-Clue Avocado Leaf Diagnostic",
+    "subtitle": "Match what your leaves show right now to fix the right problem first",
+    "badgeRight": "3-CLUE GUIDE",
+    "source": "UC IPM · UMD Extension · UW Horticultural Library · CSU",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Curled Leaves + Soft Stems (Wet Mix)",
+      "detail": "Drooping while potting mix feels soggy 2 inches down",
+      "value": "SUFFOCATED ROOTS",
+      "status": "danger",
+      "takeaway": "Fix #1: Stop watering, verify real drainage holes, and always empty the saucer."
+     },
+     {
+      "label": "Crisp Brown Tips + White Rim Crust",
+      "detail": "Chalky mineral line along terracotta rim or soil surface",
+      "value": "SALT BUILDUP",
+      "status": "warn",
+      "takeaway": "Fix #2: Scrape the crust and flush 2× pot volume slowly at the kitchen sink."
+     },
+     {
+      "label": "Tall Bare Stem Dropping Lower Leaves",
+      "detail": "Weak stretched trunk leaning in warm, dim indoor air",
+      "value": "TOO WARM / DIM",
+      "status": "neutral",
+      "takeaway": "Fix #3: Move to a bright, cooler window (<80°F) and pinch only the soft top tip."
+     }
+    ]
+   },
+   "claim": "C11 C13 C16 C18 C22",
+   "hold": 11.5,
+   "amb": "kitchen_winter",
+   "topic": "foliage_joy"
+  },
+  {
+   "id": "109-46",
+   "t": "S",
+   "a": "Crisp brown tips with a chalky white crust on the rim",
+   "show": "cận cảnh lá cây xanh khỏe trên bệ cửa sổ sáng dịu",
+   "q": [
+    "green houseplant leaves close up sunlight",
+    "houseplants sunny window indoor morning light"
+   ],
+   "alt": "109-33",
+   "topic": "leaf_check",
+   "claim": "C16 C22",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "109-47",
+   "t": "V",
+   "a": "Before you pour another drop tonight, push your finger two inches down into that pot",
+   "show": "buổi tối ấm áp: bàn tay chạm nhẹ mặt đất chậu kiểm ẩm 2 inch và soi mép chậu gốm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Warm evening lamp light: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring resting gently on a clean terracotta pot rim beside a healthy young avocado sapling, testing potting mix moisture two inches down, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/4, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "evening_check",
+   "claim": "C09 C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-47.mp4",
+    "109-47-2.mp4"
+   ]
+  },
+  {
+   "id": "109-48",
+   "t": "V",
+   "a": "Want to start a fresh pit straight in soil without toothpicks?",
+   "show": "cây bơ con xanh bóng đặt gọn 1/3 bên trái khung hình, tường ván trắng trống bên phải cho End Screen nối Phần 1",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Young potted indoor avocado sapling (12 to 18 inches tall, slender woody-green stem, lance-shaped leaves, strictly NO avocados and NO fruit). Positioned cleanly in the left third of the frame inside a clean terracotta pot with airy perlite mix on a warm butcher-block counter beside morning window light, while the right two-thirds is a calm uncluttered white shiplap wall for YouTube end-screen cards. 35mm lens, f/5.6, locked camera. Natural documentary color, true-to-life greens, clean whites, soft lifted shadows, one slow gentle camera push-in, strictly no text, no letters, no numbers, no logos.",
+   "topic": "end_screen",
+   "claim": "C02 C26",
+   "set": "SET_KITCHEN",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "109-48.mp4",
+    "109-48-2.mp4",
+    "109-48-3.mp4"
+   ]
+  }
+ ],
+ "no_borrow": [
+  "pexels_36846237",
+  "pexels_40392387",
+  "pexels_40392401",
+  "pexels_40710576",
+  "pexels_38994131",
+  "pexels_38994127",
+  "pixabay_138178",
+  "pexels_14615296",
+  "pexels_36524865",
+  "pexels_28214825",
+  "pixabay_39009",
+  "109-48"
+ ]
+}

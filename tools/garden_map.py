@@ -103,9 +103,67 @@ def cmd_check(path):
     print("PASS")
 
 
-CARDS = ("notice", "vs", "table", "timeline", "two", "pages", "thermo", "zones", "y")
-NO_CLAIM = ("timeline", "pages", "zones")
+CARDS = ("notice", "vs", "table", "timeline", "two", "pages", "thermo", "zones", "y",
+         "gauge", "cross_section", "split_wipe", "data_table", "source_spotlight", "timeline_cycle")
+REMOTION_CARDS = ("gauge", "cross_section", "split_wipe", "data_table", "source_spotlight", "timeline_cycle")
+NO_CLAIM = ("timeline", "pages", "zones", "timeline_cycle", "split_wipe")
 LOOKS = ("GD-Day-Natural", "GD-Golden-Hour", "GD-Holiday-Interior")
+
+
+def validate_card(card, tag, bad):
+    """Kiểm chặt schema từng loại thẻ khớp 100% tools/garden_cards.py và tools/garden_remotion.py."""
+    if not isinstance(card, dict):
+        return
+    k = card.get("kind") or card.get("type")
+    if k in REMOTION_CARDS:
+        props = card.get("props") if isinstance(card.get("props"), dict) else card
+        if k == "gauge" and not (isinstance(props.get("metrics"), list) and len(props["metrics"]) >= 1):
+            bad.append(f"thẻ Remotion gauge thiếu metrics (list >= 1): {tag}")
+        elif k == "cross_section" and not isinstance(props.get("leftPot"), dict):
+            bad.append(f"thẻ Remotion cross_section thiếu leftPot (dict): {tag}")
+        elif k == "split_wipe" and not (isinstance(props.get("left"), dict) and isinstance(props.get("right"), dict)):
+            bad.append(f"thẻ Remotion split_wipe thiếu left/right (dict): {tag}")
+        elif k == "data_table" and not (isinstance(props.get("rows"), list) and len(props["rows"]) >= 1):
+            bad.append(f"thẻ Remotion data_table thiếu rows (list >= 1): {tag}")
+        elif k == "source_spotlight" and not props.get("highlightedQuote"):
+            bad.append(f"thẻ Remotion source_spotlight thiếu highlightedQuote: {tag}")
+        elif k == "timeline_cycle" and not (isinstance(props.get("steps"), list) and len(props["steps"]) >= 2):
+            bad.append(f"thẻ Remotion timeline_cycle thiếu steps (list >= 2): {tag}")
+        return
+    if k == "vs":
+        for f in ("left", "right", "mid"):
+            if not isinstance(card.get(f), str) or not card[f].strip():
+                bad.append(f"thẻ vs '{f}' phải là chuỗi (str), không phải list/rỗng: {tag}")
+    elif k == "timeline":
+        if not isinstance(card.get("title"), str) or not card["title"].strip():
+            bad.append(f"thẻ timeline thiếu title (str): {tag}")
+        its = card.get("items")
+        if not isinstance(its, list) or len(its) < 2 or not all(isinstance(x, str) and x.strip() for x in its):
+            bad.append(f"thẻ timeline items phải là list[str] (dùng '|' xuống dòng), không phải list lồng: {tag}")
+        if "at" in card and isinstance(its, list) and len(card["at"]) != len(its) + 1:
+            bad.append(f"thẻ timeline 'at' cần {len(its) + 1} mốc (hiện {len(card['at'])}): {tag}")
+    elif k == "table":
+        if not isinstance(card.get("title"), str) or not card["title"].strip():
+            bad.append(f"thẻ table thiếu title (str): {tag}")
+        rows = card.get("rows")
+        if not isinstance(rows, list) or not rows or not all(isinstance(r, list) and len(r) == 2 and all(isinstance(x, str) for x in r) for r in rows):
+            bad.append(f"thẻ table rows phải là list cặp [str, str]: {tag}")
+    elif k == "two":
+        its = card.get("items")
+        if not isinstance(its, list) or len(its) != 2 or not all(isinstance(r, list) and len(r) == 2 and all(isinstance(x, str) for x in r) for r in its):
+            bad.append(f"thẻ two items phải gồm đúng 2 cặp [str, str]: {tag}")
+    elif k == "notice":
+        for f in ("title", "big", "small"):
+            if not isinstance(card.get(f), str) or not card[f].strip():
+                bad.append(f"thẻ notice thiếu '{f}' (str): {tag}")
+    elif k == "y":
+        for f in ("title", "sub"):
+            if not isinstance(card.get(f), str) or not card[f].strip():
+                bad.append(f"thẻ y thiếu '{f}' (str): {tag}")
+    elif k == "pages":
+        ps = card.get("pages")
+        if not isinstance(ps, list) or not ps or not all(isinstance(r, list) and len(r) == 2 and all(isinstance(x, str) for x in r) for r in ps):
+            bad.append(f"thẻ pages phải là list cặp [path, source]: {tag}")
 
 
 def bible_checks(m, ok, words, total, fails):
@@ -116,7 +174,7 @@ def bible_checks(m, ok, words, total, fails):
     for s in ok:
         tag = s["a"][:40]
         lock = s.get("lock")
-        card = (s.get("card") or {}).get("kind") if isinstance(s.get("card"), dict) else s.get("card")
+        card = ((s.get("card") or {}).get("kind") or (s.get("card") or {}).get("type")) if isinstance(s.get("card"), dict) else s.get("card")
         if s.get("look") and s["look"] not in LOOKS:
             bad.append(f"look không hợp lệ ({s['look']}): {tag}")
         if lock not in (None, "", "REAL"):
@@ -132,6 +190,17 @@ def bible_checks(m, ok, words, total, fails):
             bad.append(f"thẻ {card} thiếu mã claim C..: {tag}")
         if strict and s["t"] == "G" and not card:
             bad.append(f"cảnh đồ họa thiếu card: {tag}")
+        if isinstance(s.get("card"), dict):
+            validate_card(s["card"], tag, bad)
+    # Kiểm topic_last khớp topics nếu map khai báo topics (tránh lỗi 'chưa có hình' do thiếu topic ở thẻ G)
+    if isinstance(m.get("topics"), dict):
+        valid_tps = set(m["topics"].keys())
+        for s in ok:
+            if s["t"] == "G" and s.get("topic") and s["topic"] not in valid_tps:
+                warns.append(f"thẻ G {s['id']} trỏ topic '{s['topic']}' không có trong map['topics']")
+        bad_last = [x for x in (m.get("topic_last") or []) if x not in valid_tps]
+        if bad_last:
+            bad.append(f"topic_last chứa nhóm không tồn tại trong map['topics']: {bad_last}")
     if not strict:
         warns += [f"(map cũ, không chặn) {b}" for b in bad]
         if not any(s.get("lock") or s.get("card") for s in ok):
@@ -141,7 +210,7 @@ def bible_checks(m, ok, words, total, fails):
     rg = sum(1 for s in real if s["t"] == "G")
     rv = sum(1 for s in real if s["t"] == "V")
     print(f"  REAL (ưu tiên thật): {len(real)} · stock {rs} · AI {rv} · thẻ {rg}")
-    kind = lambda s: s["card"].get("kind") if isinstance(s.get("card"), dict) else s.get("card")
+    kind = lambda s: (s["card"].get("kind") or s["card"].get("type")) if isinstance(s.get("card"), dict) else s.get("card")
     cards = [s for s in ok if s.get("card")]
     if cards:
         print("  thẻ: " + " · ".join(f"{c} {sum(1 for s in cards if kind(s) == c)}" for c in CARDS if any(kind(s) == c for s in cards)))
@@ -150,9 +219,9 @@ def bible_checks(m, ok, words, total, fails):
     if strict:
         if words["V"] / max(total, 1) > 0.65:
             warns.append(f"clip AI {words['V'] / max(total, 1):.0%} > 65% (bible 7.1)")
-        mid = [s for s in cards if 240 <= s["_t"] <= 360 and kind(s) in ("table", "vs")]
+        mid = [s for s in cards if 240 <= s["_t"] <= 360 and kind(s) in ("table", "vs", "data_table", "split_wipe", "cross_section")]
         if total / m.get("wpm", WPM_DEFAULT) > 6 and not mid:
-            fails.append("phút 4–6 chưa có thẻ table hoặc vs (bible 12.2 mục 3)")
+            fails.append("phút 4–6 chưa có thẻ table/vs/data_table/split_wipe/cross_section (bible 12.2 mục 3)")
         first = [s for s in cards if s["_t"] < 60]
         if len(first) < 2:
             warns.append(f"phút đầu có {len(first)} thẻ (bible 12.2: 2–3)")
@@ -160,6 +229,17 @@ def bible_checks(m, ok, words, total, fails):
         for t0, t1 in zip(times, times[1:]):
             if t1 - t0 < 7:
                 warns.append(f"hai thẻ cách nhau {t1 - t0:.1f}s < 7s quanh {mmss(t0)}")
+        # Khóa cứng quy tắc: mỗi file hình/clip dùng tối đa 2 lần trong toàn video
+        max_u = (m.get("rules") or {}).get("max_uses_per_clip")
+        if max_u is not None and int(max_u) > 2:
+            fails.append(f"rules.max_uses_per_clip = {max_u} (> 2) — quy tắc kênh chỉ cho dùng mỗi file tối đa 2 lần/video")
+        # Cổng chống lặp bối cảnh (Chuẩn NatGeo/BBC Visual-Beat): cảnh sống trong 60s đầu không quá 16 từ (~6.5s), phần thân không quá 34 từ (~14s)
+        for s in ok:
+            if s["t"] == "G":
+                continue
+            lim_w = 16 if s["_t"] < 60 else 34
+            if s["_w"] > lim_w:
+                warns.append(f"cảnh sống {s['id']} dài {s['_w']} từ (> {lim_w}) tại {mmss(s['_t'])} — nên tách micro-beat để đổi bối cảnh liên tục")
     return warns
 
 

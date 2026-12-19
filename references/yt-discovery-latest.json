@@ -1,0 +1,957 @@
+{
+  "fetched_at": "2026-12-16T01:58:36Z",
+  "channel_slug": "garden-us-60k",
+  "channel": {
+    "channel_id": "UCnCALMh5O4Ykpv_ESjZ6WqA",
+    "title": "Senior Garden Guide",
+    "custom_url": "@seniorgardenguide",
+    "published": "2025-09-10",
+    "subscribers": 62900,
+    "video_count": 45,
+    "total_views": 5711820,
+    "uploads_playlist": "UUnCALMh5O4Ykpv_ESjZ6WqA"
+  },
+  "window": {
+    "start": "2026-11-18",
+    "end": "2026-12-16",
+    "days": 28
+  },
+  "total_views": 45759,
+  "traffic_mix": {
+    "browse": 70.5,
+    "suggested": 11.6,
+    "search": 12.6,
+    "shorts": 0.0,
+    "external": 3.7,
+    "playlist": 0.4,
+    "notification": 0.5,
+    "other": 0.6
+  },
+  "countries": [
+    {
+      "country": "US",
+      "views": 18678,
+      "share_pct": 40.8,
+      "watch_minutes": 46450.0,
+      "avg_dur_s": 266,
+      "avd_pct": 33.3
+    },
+    {
+      "country": "IN",
+      "views": 5557,
+      "share_pct": 12.1,
+      "watch_minutes": 6482.0,
+      "avg_dur_s": 160,
+      "avd_pct": 19.6
+    },
+    {
+      "country": "AU",
+      "views": 2702,
+      "share_pct": 5.9,
+      "watch_minutes": 6913.0,
+      "avg_dur_s": 255,
+      "avd_pct": 31.1
+    },
+    {
+      "country": "ZA",
+      "views": 1943,
+      "share_pct": 4.2,
+      "watch_minutes": 4979.0,
+      "avg_dur_s": 275,
+      "avd_pct": 35.4
+    },
+    {
+      "country": "GB",
+      "views": 1574,
+      "share_pct": 3.4,
+      "watch_minutes": 3994.0,
+      "avg_dur_s": 266,
+      "avd_pct": 33.5
+    },
+    {
+      "country": "CA",
+      "views": 1570,
+      "share_pct": 3.4,
+      "watch_minutes": 4221.0,
+      "avg_dur_s": 263,
+      "avd_pct": 32.7
+    },
+    {
+      "country": "PH",
+      "views": 1268,
+      "share_pct": 2.8,
+      "watch_minutes": 3757.0,
+      "avg_dur_s": 284,
+      "avd_pct": 33.6
+    },
+    {
+      "country": "NZ",
+      "views": 408,
+      "share_pct": 0.9,
+      "watch_minutes": 1038.0,
+      "avg_dur_s": 259,
+      "avd_pct": 32.0
+    },
+    {
+      "country": "ID",
+      "views": 280,
+      "share_pct": 0.6,
+      "watch_minutes": 457.0,
+      "avg_dur_s": 155,
+      "avd_pct": 20.1
+    },
+    {
+      "country": "MY",
+      "views": 197,
+      "share_pct": 0.4,
+      "watch_minutes": 500.0,
+      "avg_dur_s": 255,
+      "avd_pct": 30.4
+    }
+  ],
+  "devices": [
+    {
+      "device": "MOBILE",
+      "views": 22318,
+      "share_pct": 48.8,
+      "watch_minutes": 33066.0,
+      "avg_dur_s": 197,
+      "avd_pct": 24.0
+    },
+    {
+      "device": "TV",
+      "views": 15062,
+      "share_pct": 32.9,
+      "watch_minutes": 47768.0,
+      "avg_dur_s": 291,
+      "avd_pct": 36.7
+    },
+    {
+      "device": "DESKTOP",
+      "views": 6646,
+      "share_pct": 14.5,
+      "watch_minutes": 12780.0,
+      "avg_dur_s": 231,
+      "avd_pct": 29.2
+    },
+    {
+      "device": "TABLET",
+      "views": 1688,
+      "share_pct": 3.7,
+      "watch_minutes": 8175.0,
+      "avg_dur_s": 307,
+      "avd_pct": 38.2
+    }
+  ],
+  "suggested_external": [
+    {
+      "video_id": "CL0IVzjmB_U",
+      "title": "The BEST Way To Grow Avocado From Seed | 0 - 5 Months of Growth",
+      "channel_id": "UCmmjFuqCiWeRNgllAnj3QHA",
+      "channel_title": "TheKiwiGrower",
+      "own_channel": false,
+      "published": "2020-11-28",
+      "duration_s": 535,
+      "total_views": 9183672,
+      "views": 234,
+      "watch_minutes": 1178.0,
+      "avg_dur_s": 302,
+      "url": "https://youtu.be/CL0IVzjmB_U"
+    },
+    {
+      "video_id": "O4LQdTgUui8",
+      "title": "7 Aloe Vera Plant Care Tips That You Need to Know - Houseplant Care",
+      "channel_id": "UCgKBPgJY6f9-K0WoR0p5icg",
+      "channel_title": "MonstroFarm",
+      "own_channel": false,
+      "published": "2025-01-04",
+      "duration_s": 488,
+      "total_views": 424162,
+      "views": 112,
+      "watch_minutes": 886.0,
+      "avg_dur_s": 475,
+      "url": "https://youtu.be/O4LQdTgUui8"
+    },
+    {
+      "video_id": "G0LtSN18srI",
+      "title": "Grow Avocado Tree FAST with This Pro Tips! _ The Best Ideas for Growing Avocado Tree! #Avocado #live",
+      "channel_id": "UC24azKWMF-jQUWDtYsjaeCQ",
+      "channel_title": "Soriya",
+      "own_channel": false,
+      "published": "2026-03-16",
+      "duration_s": 1864,
+      "total_views": 993404,
+      "views": 78,
+      "watch_minutes": 204.0,
+      "avg_dur_s": 157,
+      "url": "https://youtu.be/G0LtSN18srI"
+    },
+    {
+      "video_id": "FCIBbSJiDMI",
+      "title": "How to Grow an Avocado from Seed",
+      "channel_id": "UC-IJkMPq63LS6JbQOv5o7qg",
+      "channel_title": "Daisy Dawes",
+      "own_channel": false,
+      "published": "2020-06-17",
+      "duration_s": 414,
+      "total_views": 2207375,
+      "views": 51,
+      "watch_minutes": 252.0,
+      "avg_dur_s": 296,
+      "url": "https://youtu.be/FCIBbSJiDMI"
+    },
+    {
+      "video_id": "ik5if8zg55E",
+      "title": "I Filmed an Avocado Seed for 7 Months",
+      "channel_id": "UCiL9l2J57t5OG2aZ0huswZw",
+      "channel_title": "Boxlapse",
+      "own_channel": false,
+      "published": "2026-04-13",
+      "duration_s": 163,
+      "total_views": 701433,
+      "views": 44,
+      "watch_minutes": 220.0,
+      "avg_dur_s": 300,
+      "url": "https://youtu.be/ik5if8zg55E"
+    },
+    {
+      "video_id": "pZnrP4prSxE",
+      "title": "How To Propagate Aloe Vera | The Two Fastest Ways To Multiply | Step By Step From Soil To Watering",
+      "channel_id": "UCq0fxytZwEYul4AmfEiXL_w",
+      "channel_title": "Zen Garden Oasis",
+      "own_channel": false,
+      "published": "2023-09-03",
+      "duration_s": 2022,
+      "total_views": 150271,
+      "views": 44,
+      "watch_minutes": 317.0,
+      "avg_dur_s": 432,
+      "url": "https://youtu.be/pZnrP4prSxE"
+    },
+    {
+      "video_id": "Yge96lF2KLw",
+      "title": "I Wish I Knew These Aloe Vera Tips 5 Years Ago",
+      "channel_id": "UCWqlAk2AsB_g80-_wyRqZpA",
+      "channel_title": "Sheffield Made Plants",
+      "own_channel": false,
+      "published": "2025-04-23",
+      "duration_s": 643,
+      "total_views": 243759,
+      "views": 43,
+      "watch_minutes": 359.0,
+      "avg_dur_s": 501,
+      "url": "https://youtu.be/Yge96lF2KLw"
+    },
+    {
+      "video_id": "0WqxVTOJcg4",
+      "title": "How To Plant Aloe vera: A Beginners Guide",
+      "channel_id": "UCGTskgOYHbUzcVfe6vzcbKg",
+      "channel_title": "The Aloe Vera Garden",
+      "own_channel": false,
+      "published": "2024-10-21",
+      "duration_s": 511,
+      "total_views": 91805,
+      "views": 39,
+      "watch_minutes": 329.0,
+      "avg_dur_s": 506,
+      "url": "https://youtu.be/0WqxVTOJcg4"
+    },
+    {
+      "video_id": "NedV9TPZCiQ",
+      "title": "Our Simple Inexpensive Root Cellar Build",
+      "channel_id": "UCPSGBI1OOfO_RWwjMdswglw",
+      "channel_title": "Country Living Experience: A Homesteading Journey",
+      "own_channel": false,
+      "published": "2019-10-22",
+      "duration_s": 722,
+      "total_views": 953827,
+      "views": 33,
+      "watch_minutes": 200.0,
+      "avg_dur_s": 364,
+      "url": "https://youtu.be/NedV9TPZCiQ"
+    },
+    {
+      "video_id": "MqRvFJTxf_U",
+      "title": "How To Grow An Endless Supply Of Avocado",
+      "channel_id": "UCoFhBOlj61H1toKXwJINkKw",
+      "channel_title": "Haven Gardening",
+      "own_channel": false,
+      "published": "2025-12-08",
+      "duration_s": 1589,
+      "total_views": 505461,
+      "views": 31,
+      "watch_minutes": 121.0,
+      "avg_dur_s": 234,
+      "url": "https://youtu.be/MqRvFJTxf_U"
+    },
+    {
+      "video_id": "ZIL7ncJBg6E",
+      "title": "🌿How to Grow🥑Avocado Trees from Cuttings Step-by-Step Guide!",
+      "channel_id": "UCv3nA8R49Dbi2sekQeye0Qg",
+      "channel_title": "Shafikul Garden",
+      "own_channel": false,
+      "published": "2024-09-22",
+      "duration_s": 284,
+      "total_views": 429994,
+      "views": 31,
+      "watch_minutes": 95.0,
+      "avg_dur_s": 184,
+      "url": "https://youtu.be/ZIL7ncJBg6E"
+    },
+    {
+      "video_id": "saRy-vLfM4U",
+      "title": "NEVER Use Aloe Vera in Your Garden Without Knowing These 5 Secret Tricks!",
+      "channel_id": "UCVVNrD8UpOnTMei7HCSt42w",
+      "channel_title": "Garden Mastery",
+      "own_channel": false,
+      "published": "2026-08-27",
+      "duration_s": 1844,
+      "total_views": 193002,
+      "views": 30,
+      "watch_minutes": 232.0,
+      "avg_dur_s": 464,
+      "url": "https://youtu.be/saRy-vLfM4U"
+    },
+    {
+      "video_id": "e1iNEyEUddU",
+      "title": "How To Grow Avocados From A Store Bought Avocado Seed",
+      "channel_id": "UCaRUhfZeTCydT0uFyFt2xWw",
+      "channel_title": "SleepyLizard",
+      "own_channel": false,
+      "published": "2023-12-22",
+      "duration_s": 1037,
+      "total_views": 1799055,
+      "views": 29,
+      "watch_minutes": 139.0,
+      "avg_dur_s": 288,
+      "url": "https://youtu.be/e1iNEyEUddU"
+    },
+    {
+      "video_id": "BtMU-BLhN7E",
+      "title": "🥑 Great techniques for propagating avocado tree at home | How to grow avocado tree",
+      "channel_id": "UC24azKWMF-jQUWDtYsjaeCQ",
+      "channel_title": "Soriya",
+      "own_channel": false,
+      "published": "2025-12-01",
+      "duration_s": 494,
+      "total_views": 1576015,
+      "views": 28,
+      "watch_minutes": 74.0,
+      "avg_dur_s": 159,
+      "url": "https://youtu.be/BtMU-BLhN7E"
+    },
+    {
+      "video_id": "HVh59_-aTZ0",
+      "title": "30 PLANTS THAT GROWS IN WATER (NO SOIL NEEDED)",
+      "channel_id": "UCHk0NgX0efdlEZNzvDGz0VA",
+      "channel_title": "Verdant Garden",
+      "own_channel": false,
+      "published": "2026-05-18",
+      "duration_s": 1702,
+      "total_views": 1196730,
+      "views": 28,
+      "watch_minutes": 141.0,
+      "avg_dur_s": 302,
+      "url": "https://youtu.be/HVh59_-aTZ0"
+    },
+    {
+      "video_id": "j6syu1uqzIA",
+      "title": "Inside Taiwan’s Giant Farms Farmers Harvest 21,000 Tons of Sugar Apples and Raise 5 Million Pigs",
+      "channel_id": "UC95LpGz73CdEN6s046THNeA",
+      "channel_title": "MegaFarm Echo",
+      "own_channel": false,
+      "published": "2026-11-15",
+      "duration_s": 3866,
+      "total_views": 198401,
+      "views": 28,
+      "watch_minutes": 213.0,
+      "avg_dur_s": 456,
+      "url": "https://youtu.be/j6syu1uqzIA"
+    },
+    {
+      "video_id": "MI51ism-UBQ",
+      "title": "How to Make Aloe vera Cuttings Root Faster in Water",
+      "channel_id": "UCGTskgOYHbUzcVfe6vzcbKg",
+      "channel_title": "The Aloe Vera Garden",
+      "own_channel": false,
+      "published": "2023-06-09",
+      "duration_s": 155,
+      "total_views": 266193,
+      "views": 27,
+      "watch_minutes": 143.0,
+      "avg_dur_s": 318,
+      "url": "https://youtu.be/MI51ism-UBQ"
+    },
+    {
+      "video_id": "NwPYQWz29BA",
+      "title": "How to Grow a Lemon Plant from Lemon Fruit 🍋 | Toothpaste & Pepsi Experiment",
+      "channel_id": "UCocCEqhWfQAb0GSUl7ci4pg",
+      "channel_title": "Our Garden 2.0",
+      "own_channel": false,
+      "published": "2026-02-07",
+      "duration_s": 482,
+      "total_views": 5810651,
+      "views": 26,
+      "watch_minutes": 63.0,
+      "avg_dur_s": 145,
+      "url": "https://youtu.be/NwPYQWz29BA"
+    },
+    {
+      "video_id": "Pj7uqKMJU7w",
+      "title": "STORING CARROTS for SIX MONTHS without a root cellar!",
+      "channel_id": "UClrAtq3O-q5LTJUQ94KRQtA",
+      "channel_title": "Whole-Fed Homestead",
+      "own_channel": false,
+      "published": "2023-01-27",
+      "duration_s": 486,
+      "total_views": 147608,
+      "views": 26,
+      "watch_minutes": 125.0,
+      "avg_dur_s": 288,
+      "url": "https://youtu.be/Pj7uqKMJU7w"
+    },
+    {
+      "video_id": "fishaN87OdE",
+      "title": "18 Gorgeous Houseplants That Thrive Without Sunlight",
+      "channel_id": "UC7ZnZfTHetIJ_sROv8VjpFQ",
+      "channel_title": "Natural Health Remedies",
+      "own_channel": false,
+      "published": "2025-04-05",
+      "duration_s": 1101,
+      "total_views": 870827,
+      "views": 26,
+      "watch_minutes": 152.0,
+      "avg_dur_s": 351,
+      "url": "https://youtu.be/fishaN87OdE"
+    },
+    {
+      "video_id": "EP8TBK3FTHo",
+      "title": "How to Grow Bell Peppers from Seed in Containers | Easy planting guide",
+      "channel_id": "UCctVQvfjSaeRPAwSrqSz65g",
+      "channel_title": "Toward Garden",
+      "own_channel": false,
+      "published": "2022-03-03",
+      "duration_s": 527,
+      "total_views": 4367112,
+      "views": 25,
+      "watch_minutes": 109.0,
+      "avg_dur_s": 262,
+      "url": "https://youtu.be/EP8TBK3FTHo"
+    },
+    {
+      "video_id": "lSMYEhe6C8U",
+      "title": "The Secret Tip That Makes Plant Cuttings Root Instantly — Just Add This to Water",
+      "channel_id": "UCrT2pUfOMMKKZdNByd5CiQw",
+      "channel_title": "Living Self-Sufficiently",
+      "own_channel": false,
+      "published": "2026-06-07",
+      "duration_s": 1504,
+      "total_views": 855691,
+      "views": 25,
+      "watch_minutes": 137.0,
+      "avg_dur_s": 329,
+      "url": "https://youtu.be/lSMYEhe6C8U"
+    },
+    {
+      "video_id": "-QF8bs48nwU",
+      "title": "How To Plant Aloe vera from Leaf Cuttings",
+      "channel_id": "UCGTskgOYHbUzcVfe6vzcbKg",
+      "channel_title": "The Aloe Vera Garden",
+      "own_channel": false,
+      "published": "2022-09-22",
+      "duration_s": 499,
+      "total_views": 2902358,
+      "views": 24,
+      "watch_minutes": 163.0,
+      "avg_dur_s": 408,
+      "url": "https://youtu.be/-QF8bs48nwU"
+    },
+    {
+      "video_id": "3Z09W9zqLW8",
+      "title": "Grow Avocado plant from seed at home | एवोकाडो का पौधा घर पे उगाएं आसानी से",
+      "channel_id": "UC6S4YYTB0-kjicarlRoJO4Q",
+      "channel_title": "PRAKRITI's Garden",
+      "own_channel": false,
+      "published": "2021-10-29",
+      "duration_s": 469,
+      "total_views": 2622198,
+      "views": 24,
+      "watch_minutes": 83.0,
+      "avg_dur_s": 208,
+      "url": "https://youtu.be/3Z09W9zqLW8"
+    }
+  ],
+  "suggested_own": [
+    {
+      "video_id": "cTuGnXMSdnw",
+      "title": "7 Indoor Plants That Thrive in JUST Water (No Soil Needed!)",
+      "channel_id": "UCnCALMh5O4Ykpv_ESjZ6WqA",
+      "channel_title": "Senior Garden Guide",
+      "own_channel": true,
+      "published": "2026-02-09",
+      "duration_s": 562,
+      "total_views": 987565,
+      "views": 25,
+      "watch_minutes": 220.0,
+      "avg_dur_s": 528,
+      "url": "https://youtu.be/cTuGnXMSdnw"
+    }
+  ],
+  "search_terms": [
+    {
+      "query": "how to grow avocado from seed",
+      "views": 132,
+      "watch_minutes": 277.0,
+      "avg_dur_s": 126
+    },
+    {
+      "query": "avocado seeds how to grow",
+      "views": 83,
+      "watch_minutes": 251.0,
+      "avg_dur_s": 181
+    },
+    {
+      "query": "growing avocado from seed",
+      "views": 73,
+      "watch_minutes": 274.0,
+      "avg_dur_s": 225
+    },
+    {
+      "query": "avocado",
+      "views": 71,
+      "watch_minutes": 242.0,
+      "avg_dur_s": 205
+    },
+    {
+      "query": "how to grow an avocado from seed",
+      "views": 58,
+      "watch_minutes": 192.0,
+      "avg_dur_s": 199
+    },
+    {
+      "query": "how to grow aloe vera at home",
+      "views": 57,
+      "watch_minutes": 84.0,
+      "avg_dur_s": 88
+    },
+    {
+      "query": "grow avocado from seed",
+      "views": 55,
+      "watch_minutes": 170.0,
+      "avg_dur_s": 185
+    },
+    {
+      "query": "avocado plant",
+      "views": 53,
+      "watch_minutes": 148.0,
+      "avg_dur_s": 168
+    },
+    {
+      "query": "aloe vera plant care",
+      "views": 50,
+      "watch_minutes": 64.0,
+      "avg_dur_s": 77
+    },
+    {
+      "query": "how to plant avocado seed",
+      "views": 47,
+      "watch_minutes": 143.0,
+      "avg_dur_s": 183
+    },
+    {
+      "query": "diy root cellar",
+      "views": 37,
+      "watch_minutes": 57.0,
+      "avg_dur_s": 92
+    },
+    {
+      "query": "avocado tree",
+      "views": 32,
+      "watch_minutes": 53.0,
+      "avg_dur_s": 99
+    },
+    {
+      "query": "aloe vera plant growing",
+      "views": 31,
+      "watch_minutes": 20.0,
+      "avg_dur_s": 39
+    },
+    {
+      "query": "root cellar",
+      "views": 31,
+      "watch_minutes": 33.0,
+      "avg_dur_s": 64
+    },
+    {
+      "query": "how to plant aloe vera at home",
+      "views": 29,
+      "watch_minutes": 37.0,
+      "avg_dur_s": 77
+    },
+    {
+      "query": "aloe vera",
+      "views": 27,
+      "watch_minutes": 61.0,
+      "avg_dur_s": 136
+    },
+    {
+      "query": "water plants indoor",
+      "views": 27,
+      "watch_minutes": 9.0,
+      "avg_dur_s": 20
+    },
+    {
+      "query": "avocado seed",
+      "views": 24,
+      "watch_minutes": 32.0,
+      "avg_dur_s": 80
+    },
+    {
+      "query": "how to grow avocado",
+      "views": 23,
+      "watch_minutes": 56.0,
+      "avg_dur_s": 146
+    },
+    {
+      "query": "how to build a root cellar",
+      "views": 22,
+      "watch_minutes": 59.0,
+      "avg_dur_s": 161
+    },
+    {
+      "query": "indoor plants",
+      "views": 22,
+      "watch_minutes": 45.0,
+      "avg_dur_s": 123
+    },
+    {
+      "query": "avocado from seed",
+      "views": 21,
+      "watch_minutes": 40.0,
+      "avg_dur_s": 114
+    },
+    {
+      "query": "how to grow avocado from seed at home",
+      "views": 20,
+      "watch_minutes": 45.0,
+      "avg_dur_s": 135
+    },
+    {
+      "query": "root cellar build",
+      "views": 20,
+      "watch_minutes": 32.0,
+      "avg_dur_s": 96
+    },
+    {
+      "query": "how to plant an avocado seed",
+      "views": 19,
+      "watch_minutes": 39.0,
+      "avg_dur_s": 123
+    }
+  ],
+  "recent_longform_discovery": [
+    {
+      "video_id": "BA-Vc5JIyDs",
+      "title": "Jade Plant Dropping Leaves? 3 Winter Care Mistakes to Fix",
+      "published": "2026-12-14",
+      "duration_s": 645,
+      "views": 0,
+      "avd_pct": 0.0,
+      "avg_dur_s": 0,
+      "traffic_mix": null,
+      "top_suggested": [],
+      "top_search": []
+    },
+    {
+      "video_id": "hP3pEky2Pwg",
+      "title": "Growing Blueberries: 4 Mistakes Behind Few, Small Berries",
+      "published": "2026-12-11",
+      "duration_s": 652,
+      "views": 311,
+      "avd_pct": 25.1,
+      "avg_dur_s": 163,
+      "traffic_mix": {
+        "browse": 80.7,
+        "suggested": 4.8,
+        "search": 4.2,
+        "shorts": 0.0,
+        "external": 2.6,
+        "playlist": 0.0,
+        "notification": 6.8
+      },
+      "top_suggested": [
+        {
+          "video_id": "X8b992acC8o",
+          "title": "1 Cup of This and Your Blueberry Bushes Will Never Stop Fruiting",
+          "channel_title": "Gardening Secrets",
+          "own_channel": false,
+          "views": 3,
+          "avg_dur_s": 500,
+          "url": "https://youtu.be/X8b992acC8o"
+        },
+        {
+          "video_id": "-uj67Q6SD3s",
+          "title": "¿Por qué la HUERTA DE PAPAYA da frutos todo el año? La verdad detrás del negocio",
+          "channel_title": "Sin Ruta al Campo",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 570,
+          "url": "https://youtu.be/-uj67Q6SD3s"
+        },
+        {
+          "video_id": "94QeMpSpbwI",
+          "title": "La Papaya 🤯 Cultivo y cosecha - Proceso Que Nadie Muestra",
+          "channel_title": "Agro Channel Tv",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 180,
+          "url": "https://youtu.be/94QeMpSpbwI"
+        },
+        {
+          "video_id": "CLDrCevYlv0",
+          "title": "Put this in your blueberry roots this December, you'll get tired of harvesting fruits in March",
+          "channel_title": "Gardening Secrets",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 90,
+          "url": "https://youtu.be/CLDrCevYlv0"
+        },
+        {
+          "video_id": "07n6ZnIgTM0",
+          "title": "18 Fruit Trees That Grow In EXTREME COLD (That Nobody Plants)",
+          "channel_title": "Easy Bed Gardening",
+          "own_channel": false,
+          "views": 1,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/07n6ZnIgTM0"
+        }
+      ],
+      "top_search": [
+        {
+          "query": "compost",
+          "views": 1,
+          "avg_dur_s": 0
+        },
+        {
+          "query": "iowa uni",
+          "views": 1,
+          "avg_dur_s": 0
+        }
+      ]
+    },
+    {
+      "video_id": "vfRPdSRzHws",
+      "title": "8 Flowers That Keep Pests Out of Your Vegetable Garden",
+      "published": "2026-12-03",
+      "duration_s": 994,
+      "views": 397,
+      "avd_pct": 19.4,
+      "avg_dur_s": 193,
+      "traffic_mix": {
+        "browse": 73.6,
+        "suggested": 16.1,
+        "search": 4.3,
+        "shorts": 0.0,
+        "external": 0.5,
+        "playlist": 0.0,
+        "notification": 4.3
+      },
+      "top_suggested": [
+        {
+          "video_id": "1DCNTf0-c-0",
+          "title": "How to Graft a Papaya Tree — Best Method",
+          "channel_title": "TUNG Garden",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/1DCNTf0-c-0"
+        },
+        {
+          "video_id": "29yNlbAIIVw",
+          "title": "12 Backyard Weeds Stronger Than Antibiotics — And You Keep Killing Them",
+          "channel_title": "Sacred Flora",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 480,
+          "url": "https://youtu.be/29yNlbAIIVw"
+        },
+        {
+          "video_id": "5_VRYzbaDK0",
+          "title": "400 Feet of Fence Line Is Free Chicken Feed. Nobody Plants It.",
+          "channel_title": "Homestead Sprout",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 150,
+          "url": "https://youtu.be/5_VRYzbaDK0"
+        },
+        {
+          "video_id": "5tqzUVi2sDs",
+          "title": "English Country Gardens - The Complete How-to",
+          "channel_title": "The Middle-Sized Garden",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 990,
+          "url": "https://youtu.be/5tqzUVi2sDs"
+        },
+        {
+          "video_id": "PDHNKoCSFVA",
+          "title": "Green Giant Arborvitae (Thuja Green Giant)",
+          "channel_title": "HortTube with Jim Putnam",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/PDHNKoCSFVA"
+        }
+      ],
+      "top_search": [
+        {
+          "query": "garden 8",
+          "views": 2,
+          "avg_dur_s": 120
+        }
+      ]
+    },
+    {
+      "video_id": "M7fKSBbIWO4",
+      "title": "Christmas Cactus in Water: 10 Free Plants by Next Christmas",
+      "published": "2026-12-01",
+      "duration_s": 625,
+      "views": 502,
+      "avd_pct": 25.0,
+      "avg_dur_s": 156,
+      "traffic_mix": {
+        "browse": 88.6,
+        "suggested": 2.6,
+        "search": 3.8,
+        "shorts": 0.0,
+        "external": 0.4,
+        "playlist": 0.6,
+        "notification": 3.6
+      },
+      "top_suggested": [
+        {
+          "video_id": "DJuaVv-e4l8",
+          "title": "Planting a Mini Norfolk Pine Forest Centerpiece & Planting in the Garden! 🌲🪏👩‍🌾",
+          "channel_title": "Garden Answer",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/DJuaVv-e4l8"
+        },
+        {
+          "video_id": "cqzFeRhfBw4",
+          "title": "10 Indoor Plants That Make Your Home Feel Fresher, Calmer, and More Beautiful",
+          "channel_title": "FOREVER GARDEN",
+          "own_channel": false,
+          "views": 2,
+          "avg_dur_s": 90,
+          "url": "https://youtu.be/cqzFeRhfBw4"
+        },
+        {
+          "video_id": "OnHixBoSWZc",
+          "title": "Why Do Christmas Cactus Buds Drop After Buying?",
+          "channel_title": "Innа Lab",
+          "own_channel": false,
+          "views": 1,
+          "avg_dur_s": 600,
+          "url": "https://youtu.be/OnHixBoSWZc"
+        },
+        {
+          "video_id": "PfxNZKf8Ghk",
+          "title": "Why Rats Keep Raiding Your Bird Feeders (5 Easy Fixes)",
+          "channel_title": "Judy Reeves",
+          "own_channel": false,
+          "views": 1,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/PfxNZKf8Ghk"
+        },
+        {
+          "video_id": "Q9DPfpCUVFY",
+          "title": "La MEJOR Forma de Cultivar Aguacate desde Semilla | Solo 0 - 4 Meses",
+          "channel_title": "Oasis del Jardín",
+          "own_channel": false,
+          "views": 1,
+          "avg_dur_s": 120,
+          "url": "https://youtu.be/Q9DPfpCUVFY"
+        }
+      ],
+      "top_search": [
+        {
+          "query": "propagate christmas cactus",
+          "views": 2,
+          "avg_dur_s": 0
+        },
+        {
+          "query": "christmas cactus plant",
+          "views": 1,
+          "avg_dur_s": 0
+        },
+        {
+          "query": "christmas cactus propagation",
+          "views": 1,
+          "avg_dur_s": 0
+        }
+      ]
+    },
+    {
+      "video_id": "q6xBkx2BJ7s",
+      "title": "Don't Pull These 'Weeds' — They're Free Flowers (Seedling ID Before Spring Cleanup)",
+      "published": "2026-11-30",
+      "duration_s": 900,
+      "views": 243,
+      "avd_pct": 18.4,
+      "avg_dur_s": 165,
+      "traffic_mix": {
+        "browse": 73.7,
+        "suggested": 3.3,
+        "search": 4.5,
+        "shorts": 0.0,
+        "external": 1.2,
+        "playlist": 0.0,
+        "notification": 14.8
+      },
+      "top_suggested": [
+        {
+          "video_id": "AepOrjIxeIg",
+          "title": "COSTCO✨35 AMAZING CYBER MONDAY DEALS for 2026!🛒 THESE DEALS WILL NOT LAST!",
+          "channel_title": "Gina's Shopping Life",
+          "own_channel": false,
+          "views": 1,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/AepOrjIxeIg"
+        },
+        {
+          "video_id": "DZFBVVlFpCc",
+          "title": "Rhizomes, stolons, and growth habit",
+          "channel_title": "Micah Woods",
+          "own_channel": false,
+          "views": 1,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/DZFBVVlFpCc"
+        },
+        {
+          "video_id": "dvtKGXy-ZKQ",
+          "title": "10 Months with My Gardening Channel: Self-Doubt, Hard Work & an Unexpected Surprise. Zone 4",
+          "channel_title": "A Northern Garden",
+          "own_channel": false,
+          "views": 1,
+          "avg_dur_s": 0,
+          "url": "https://youtu.be/dvtKGXy-ZKQ"
+        }
+      ],
+      "top_search": [
+        {
+          "query": "فلقة",
+          "views": 2,
+          "avg_dur_s": 0
+        },
+        {
+          "query": "الفلقة",
+          "views": 1,
+          "avg_dur_s": 0
+        }
+      ]
+    }
+  ],
+  "_note": "Tin hieu de xuat & tim kiem tu YouTube Analytics API v2 (OAuth chi doc). Tab Y tuong Studio va CTR khong co trong API."
+}

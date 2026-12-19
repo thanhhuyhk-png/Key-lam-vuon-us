@@ -69,15 +69,15 @@ sync_cadence: weekly (Chủ Nhật) — chỉ cập nhật block DATA TRUTH từ
 <!-- DATA_TRUTH_START -->
 | Chỉ số | Giá trị | Trạng thái |
 |--------|---------|-----------|
-| AVD trung bình | **25.6%** | 🔴 Dưới target 40% — vấn đề #1 |
-| Avg view duration | 186s | — |
-| Views (28d) | 187,572 | — |
-| Net subs (28d) | +1042 (1424/-382) | — |
-| CTR (28d) | **5.5%** | ✅ nhập tay |
+| AVD trung bình | **29.88%** | 🔴 Dưới target 40% — vấn đề #1 |
+| Avg view duration | 241s | — |
+| Views (28d) | 45,759 | — |
+| Net subs (28d) | +52 (214/-162) | — |
+| CTR (28d) | **5.8%** | ✅ nhập tay |
 
-**Top video:** 5 Secrets to Growing Aloe Vera FAST and EASY — 48,629 views, AVD 24.1%
+**Top video:** Grow Avocado From Seed - The Lazy Way That Actually Wor — 12,853 views, AVD 31.7%
 
-**Date range:** 2026-06-06 → 2026-07-04 · **Fetched:** 2026-07-04 (auto sync).
+**Date range:** 2026-11-18 → 2026-12-16 · **Fetched:** 2026-12-16 (auto sync).
 <!-- DATA_TRUTH_END -->
 
 ---

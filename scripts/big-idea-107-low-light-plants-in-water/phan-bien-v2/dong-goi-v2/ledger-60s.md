@@ -1,0 +1,12 @@
+# Claim Ledger cho 60 giây đầu, Tiêu đề và Thumbnail
+- **C01** (UC IPM #7451 · T1 · A): Chu kỳ muỗi từ trứng thành muỗi trưởng thành trong nước ấm có thể hoàn tất trong **1 tuần hoặc ít hơn** ("the entire life cycle, from egg to adult, can be completed in a week or less").
+- **C02** (UC IPM #7451 · T1 · A): Muỗi đẻ trứng ngay **trên thành đĩa lót cây và lọ/hũ** sát mép nước; cần **thay nước hằng tuần**.
+- **C03** (UMD Ext · T1 · A): Thay nước giữ bình sạch và cung cấp oxy; vi khuẩn trong nước tù gây thối ("stays clean and provides oxygen. Bacterial growth in the water can lead to rotting.").
+- **C04** (UMD Ext · T1 · A): Thay nước **ít nhất 2 lần/tuần** hoặc khi đục khi cành đang ra rễ.
+- **C05** (UVM & UMD Ext · T1 · A): **Không để lá nào ngập dưới mặt nước**.
+- **C06** (Clemson 2026 & UVM Ext · T1 · A): **Thay nước hằng tuần**.
+- **C08** (UMD Ext · T1 · A): **Low light = 25–100 fc** (cửa hướng Bắc hoặc phòng có ánh sáng đèn); UMD xếp Peace Lily vào Low light.
+- **C10** (Colorado State Ext · T1 · A): Rất ít cây chịu được ánh sáng dưới 50 fc (bác "zero sunlight").
+- **C17** (UMD Ext / GardeningKnowHow · A/T3): Nhiều hướng dẫn phổ biến (vd GardeningKnowHow cho Pothos đã có rễ) khuyên thay nước mỗi **2–3 tuần** (cũng là mốc lặp ở 4/4 đối thủ).
+- **D1 (Disagreement):** UMD khuyên 2 lần/tuần khi mới cắt cành vs Clemson/UVM hằng tuần vs GardeningKnowHow 2–3 tuần (cho Pothos đã có rễ) + UC IPM muỗi ≤1 tuần → 60s đầu phân tách rõ: **2 lần/tuần (hoặc khi đục) lúc cành đang ra rễ**, sau đó **mỗi 7 ngày khi rễ ổn định**.
+- **L17 Note:** Spider Plant hợp ngắn hạn trong nước trắng (C20); Peace Lily xếp Low light bởi UMD nhưng khó ra hoa nếu thiếu sáng (C21).

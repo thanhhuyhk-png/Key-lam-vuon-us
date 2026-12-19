@@ -1,0 +1,1779 @@
+{
+ "topics": {
+  "snow_window_leggy": [
+   "111-01"
+  ],
+  "winter_frost_yard": [
+   "111-02",
+   "111-07"
+  ],
+  "frost_lookup": [
+   "111-03",
+   "111-04"
+  ],
+  "seed_packets": [
+   "111-05"
+  ],
+  "band_map": [
+   "111-06"
+  ],
+  "band1_cold_indoor": [
+   "111-08"
+  ],
+  "band2_mid_brassicas": [
+   "111-09"
+  ],
+  "band3_warm_outdoor": [
+   "111-10"
+  ],
+  "tomato_pepper_wait": [
+   "111-11",
+   "111-12",
+   "111-13"
+  ],
+  "rootbound_early": [
+   "111-14"
+  ],
+  "old_seeds": [
+   "111-15"
+  ],
+  "viability_test": [
+   "111-16",
+   "111-17"
+  ],
+  "onion_debate": [
+   "111-18"
+  ],
+  "onion_photoperiod": [
+   "111-19",
+   "111-20",
+   "111-21"
+  ],
+  "comment_checkin": [
+   "111-22"
+  ],
+  "onion_calendar": [
+   "111-23",
+   "111-24"
+  ],
+  "onion_trim_sets": [
+   "111-25"
+  ],
+  "celery_soak": [
+   "111-26"
+  ],
+  "leeks_celery": [
+   "111-27"
+  ],
+  "indoor_herbs": [
+   "111-28"
+  ],
+  "pet_safety_shelf": [
+   "111-29",
+   "111-30"
+  ],
+  "wet_mud_bed": [
+   "111-31",
+   "111-32"
+  ],
+  "soil_compaction": [
+   "111-33",
+   "111-34"
+  ],
+  "squeeze_test_wet": [
+   "111-35"
+  ],
+  "squeeze_test_crumbly": [
+   "111-36"
+  ],
+  "soil_temp_probe": [
+   "111-37"
+  ],
+  "outdoor_peas_sow": [
+   "111-38"
+  ],
+  "warm_cool_crops": [
+   "111-39"
+  ],
+  "soil_temp_table": [
+   "111-40"
+  ],
+  "warm_seeds_cold": [
+   "111-41"
+  ],
+  "window_vs_light": [
+   "111-42",
+   "111-43"
+  ],
+  "grow_light_specs": [
+   "111-44",
+   "111-45"
+  ],
+  "diy_pvc_light": [
+   "111-46"
+  ],
+  "clean_containers": [
+   "111-47"
+  ],
+  "soilless_sponge": [
+   "111-48"
+  ],
+  "dome_off_cool": [
+   "111-49"
+  ],
+  "harden_off": [
+   "111-50"
+  ],
+  "milk_jug_sowing": [
+   "111-51"
+  ],
+  "two_three_trays": [
+   "111-52"
+  ],
+  "summary_plan": [
+   "111-53",
+   "111-54"
+  ],
+  "evening_callback": [
+   "111-55"
+  ],
+  "end_screen_110": [
+   "111-56"
+  ]
+ },
+ "topic_fallback": {
+  "snow_window_leggy": [
+   "window_vs_light",
+   "winter_frost_yard",
+   "band1_cold_indoor"
+  ],
+  "winter_frost_yard": [
+   "snow_window_leggy",
+   "wet_mud_bed",
+   "window_vs_light"
+  ],
+  "frost_lookup": [
+   "evening_callback",
+   "seed_packets",
+   "old_seeds"
+  ],
+  "seed_packets": [
+   "old_seeds",
+   "tomato_pepper_wait",
+   "band2_mid_brassicas"
+  ],
+  "band_map": [
+   "band1_cold_indoor",
+   "band2_mid_brassicas",
+   "band3_warm_outdoor"
+  ],
+  "band1_cold_indoor": [
+   "grow_light_specs",
+   "diy_pvc_light",
+   "two_three_trays"
+  ],
+  "band2_mid_brassicas": [
+   "tomato_pepper_wait",
+   "band1_cold_indoor",
+   "two_three_trays"
+  ],
+  "band3_warm_outdoor": [
+   "warm_cool_crops",
+   "outdoor_peas_sow",
+   "harden_off"
+  ],
+  "tomato_pepper_wait": [
+   "band2_mid_brassicas",
+   "seed_packets",
+   "two_three_trays"
+  ],
+  "rootbound_early": [
+   "window_vs_light",
+   "tomato_pepper_wait"
+  ],
+  "old_seeds": [
+   "seed_packets",
+   "viability_test",
+   "evening_callback"
+  ],
+  "viability_test": [
+   "old_seeds",
+   "seed_packets",
+   "evening_callback"
+  ],
+  "onion_debate": [
+   "onion_photoperiod",
+   "onion_calendar",
+   "onion_trim_sets"
+  ],
+  "onion_photoperiod": [
+   "onion_calendar",
+   "onion_trim_sets",
+   "leeks_celery"
+  ],
+  "comment_checkin": [
+   "two_three_trays",
+   "band2_mid_brassicas",
+   "grow_light_specs"
+  ],
+  "onion_calendar": [
+   "onion_photoperiod",
+   "onion_trim_sets",
+   "band1_cold_indoor"
+  ],
+  "onion_trim_sets": [
+   "onion_calendar",
+   "band1_cold_indoor",
+   "grow_light_specs"
+  ],
+  "celery_soak": [
+   "leeks_celery",
+   "indoor_herbs",
+   "seed_packets"
+  ],
+  "leeks_celery": [
+   "indoor_herbs",
+   "onion_photoperiod",
+   "band2_mid_brassicas"
+  ],
+  "indoor_herbs": [
+   "leeks_celery",
+   "two_three_trays",
+   "grow_light_specs"
+  ],
+  "pet_safety_shelf": [
+   "indoor_herbs",
+   "two_three_trays"
+  ],
+  "wet_mud_bed": [
+   "soil_compaction",
+   "winter_frost_yard",
+   "warm_seeds_cold"
+  ],
+  "soil_compaction": [
+   "wet_mud_bed",
+   "warm_seeds_cold",
+   "outdoor_peas_sow"
+  ],
+  "squeeze_test_wet": [
+   "wet_mud_bed",
+   "soil_compaction"
+  ],
+  "squeeze_test_crumbly": [
+   "outdoor_peas_sow",
+   "warm_cool_crops",
+   "band3_warm_outdoor"
+  ],
+  "soil_temp_probe": [
+   "outdoor_peas_sow",
+   "warm_cool_crops",
+   "soil_compaction"
+  ],
+  "outdoor_peas_sow": [
+   "warm_cool_crops",
+   "band3_warm_outdoor",
+   "summary_plan"
+  ],
+  "warm_cool_crops": [
+   "outdoor_peas_sow",
+   "band3_warm_outdoor",
+   "harden_off"
+  ],
+  "soil_temp_table": [
+   "warm_cool_crops",
+   "outdoor_peas_sow",
+   "warm_seeds_cold"
+  ],
+  "warm_seeds_cold": [
+   "wet_mud_bed",
+   "soil_compaction",
+   "seed_packets"
+  ],
+  "window_vs_light": [
+   "snow_window_leggy",
+   "grow_light_specs",
+   "two_three_trays"
+  ],
+  "grow_light_specs": [
+   "diy_pvc_light",
+   "two_three_trays",
+   "band1_cold_indoor"
+  ],
+  "diy_pvc_light": [
+   "grow_light_specs",
+   "two_three_trays",
+   "band1_cold_indoor"
+  ],
+  "clean_containers": [
+   "soilless_sponge",
+   "seed_packets",
+   "two_three_trays"
+  ],
+  "soilless_sponge": [
+   "clean_containers",
+   "seed_packets",
+   "dome_off_cool"
+  ],
+  "dome_off_cool": [
+   "grow_light_specs",
+   "two_three_trays",
+   "band1_cold_indoor",
+   "soilless_sponge",
+   "clean_containers",
+   "comment_checkin"
+  ],
+  "harden_off": [
+   "band3_warm_outdoor",
+   "summary_plan",
+   "two_three_trays"
+  ],
+  "milk_jug_sowing": [
+   "winter_frost_yard",
+   "harden_off"
+  ],
+  "two_three_trays": [
+   "grow_light_specs",
+   "band2_mid_brassicas",
+   "summary_plan",
+   "comment_checkin",
+   "indoor_herbs",
+   "clean_containers"
+  ],
+  "summary_plan": [
+   "band3_warm_outdoor",
+   "two_three_trays",
+   "grow_light_specs",
+   "outdoor_peas_sow",
+   "harden_off",
+   "warm_cool_crops",
+   "onion_calendar",
+   "leeks_celery"
+  ],
+  "evening_callback": [
+   "frost_lookup",
+   "old_seeds",
+   "seed_packets"
+  ],
+  "end_screen_110": [
+   "harden_off",
+   "band3_warm_outdoor",
+   "two_three_trays"
+  ]
+ },
+ "topic_last": [
+  "grow_light_specs",
+  "two_three_trays",
+  "band2_mid_brassicas",
+  "tomato_pepper_wait",
+  "band3_warm_outdoor",
+  "outdoor_peas_sow",
+  "warm_cool_crops",
+  "seed_packets",
+  "indoor_herbs",
+  "onion_photoperiod",
+  "harden_off",
+  "summary_plan",
+  "comment_checkin",
+  "onion_calendar",
+  "leeks_celery",
+  "clean_containers",
+  "soilless_sponge",
+  "old_seeds"
+ ],
+ "no_borrow": [
+  "111-18",
+  "111-29",
+  "111-35",
+  "111-51",
+  "111-56"
+ ],
+ "video": "big-idea-111-what-to-plant-in-january-usda-zones",
+ "script": "script.md",
+ "wpm": 138.5,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "style": "Photorealistic American home-garden documentary. Midwest & Southern American home settings: frosty January kitchen window, warm butcher-block counter, bright 6500K LED grow-light shelf, sunlit Southern winter raised bed with dark damp loam, and snowy backyard patio. When hands appear: ONLY hands and wrists of an older gardener wearing rolled cream knit or light denim sleeves (short clean nails, plain gold band ring) — strictly NO head, NO face, NO full body ever in frame. Young January indoor seedlings strictly have ZERO flowers and ZERO ripe fruit. Full-frame cinema camera look, natural color science, true-to-life greens, soft lifted shadows, slow steady camera, 24fps.",
+ "negative": "text, captions, letters, numbers, thermometer digits, calendar dates readable as text, watermark, logo, brand labels, faces, heads, reflections of faces, full body, ripe summer tomatoes or peppers on young seedlings, flowers on tiny seedlings, plastic fake plants, neon oversaturated green, teal and orange grade, fisheye, extra fingers, deformed hands, fast motion, pets chewing plants",
+ "rules": {
+  "max_uses_per_clip": 2,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (Muse 16:9 24fps Cinema Rigs) + S (Pexels/Pixabay real stock) + G (Garden Studio Remotion V1 24fps) + Alpha (ProRes 4444 overlays)",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (138.5 wpm · 823.2s)",
+  "an_toan": "0 quả mùa hè giả trên cây con; 0 số độ đọc trên nhiệt kế; đủ 4 bước an toàn bleach (xả sạch xà phòng + thông gió + đọc nhãn + xả kỹ); ASPCA (888) 426-4435 hiển thị đầy đủ trên thẻ màn hình; Altered Content = YES (L34); en-US only (L28)"
+ },
+ "scenes": [
+  {
+   "id": "111-01",
+   "t": "V",
+   "a": "Pull up a January planting video and you'll usually hear",
+   "show": "Khay cây cà chua con gầy yếu nghiêng về kính cửa sổ tuyết đóng băng tháng 1 (khớp trực tiếp PA1)",
+   "p": "Documentary 24fps slow dolly-in close-up of a black plastic seed-starting cell tray on a wooden kitchen sill right beside a frosted snow-covered winter windowpane, holding tall, pale, weak, spindly young tomato seedlings leaning sharply toward the cold winter glass, strictly ZERO flowers and ZERO fruit. Cool crisp January daylight through snowy window. Shot on ARRI ALEXA 35, 50mm prime, subtle 35mm grain. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "snow_window_leggy",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C01 C04",
+   "files": [
+    "111-01.mp4"
+   ]
+  },
+  {
+   "id": "111-02",
+   "t": "S",
+   "a": "Here's the snag: a USDA Hardiness Zone only tracks",
+   "show": "Stock thực tế: khu vườn mùa đông Mỹ phủ tuyết trắng dưới nắng lạnh buổi sáng",
+   "q": [
+    "snowy winter backyard garden frost",
+    "winter garden snow cold morning"
+   ],
+   "alt": "winter garden snow cold morning",
+   "topic": "winter_frost_yard",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C01"
+  },
+  {
+   "id": "111-03",
+   "t": "G",
+   "a": "Even inside one state like Maryland, frost-free seasons jump",
+   "show": "Thẻ Remotion Gauge: Bẫy USDA Hardiness Zone (30-Yr Winter Lows vs 75-Day Frost Spread in Maryland)",
+   "card": {
+    "kind": "gauge",
+    "skin": "parchment",
+    "kicker": "THE USDA ZONE TRAP",
+    "title": "Why Your Zone Number Isn't Your Planting Clock",
+    "subtitle": "USDA Zones track 30-year coldest winter nights (1991–2020) — NOT last spring frost",
+    "badgeRight": "USDA ARS · UMD",
+    "source": "USDA ARS Plant Hardiness Zone Map · University of Maryland Extension",
+    "metrics": [
+     {
+      "kind": "scale",
+      "label": "Maryland Frost-Free Growing Season (Days)",
+      "unit": " days",
+      "min": 130,
+      "max": 250,
+      "optimalMin": 155,
+      "optimalMax": 230,
+      "currentValue": 230,
+      "currentLabel": "75-DAY SPREAD",
+      "lowLabel": "155d Western MD",
+      "midLabel": "Central MD · Apr 15",
+      "highLabel": "230d Eastern Shore"
+     }
+    ],
+    "takeaway": "Always count backward from your county or ZIP code's average last spring frost date."
+   },
+   "hold": 6.2,
+   "topic": "frost_lookup",
+   "claim": "C01 C02"
+  },
+  {
+   "id": "111-04",
+   "t": "V",
+   "a": "So your first step tonight costs zero dollars: look up",
+   "show": "Tay người làm vườn khoanh bút đỏ lên ô lịch treo tường bếp bằng giấy cạnh gói hạt giống",
+   "p": "Overhead 24fps documentary close-up on a warm wooden kitchen table: ONLY the hands and wrists of an older gardener wearing rolled cream knit sleeves holding a red marker, gently circling a blank square on a plain minimalist grid paper calendar beside blank kraft seed envelopes and a ceramic mug in soft evening lamp light. No readable calendar text or numbers, no head or face ever enters frame. Shot on Sony VENICE 2, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "VENICE_TOP",
+   "topic": "frost_lookup",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C02 C03",
+   "files": [
+    "111-04.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "$0 FIRST STEP",
+    "heroText": "LAST FROST DATE",
+    "subText": "Look up your county / ZIP & count back",
+    "accent": "warm",
+    "icon": "calendar",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "111-05",
+   "t": "S",
+   "a": "Fair warning, though: one January seed packet starts losing",
+   "show": "Stock thực tế: mở gói hạt giống gieo vào khay đất ươm trong nhà",
+   "q": [
+    "vegetable seeds hand planting tray",
+    "seed packets gardening table indoor"
+   ],
+   "alt": "seed packets gardening table indoor",
+   "topic": "seed_packets",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C06 C07"
+  },
+  {
+   "id": "111-06",
+   "t": "G",
+   "a": "Let's start with that three-band U.S. map on screen,",
+   "show": "Thẻ Remotion Data Table: Bản đồ 3 Dải Mỹ tháng 1 (Cold 3–5 · Mid 6–7 · Warm 8–10)",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "3-BAND U.S. JANUARY MAP",
+    "title": "Indoors vs. Outdoors by USDA Zone Band",
+    "subtitle": "Use your county last frost date to confirm exact weeks inside each band",
+    "badgeRight": "ZONES 3–10",
+    "source": "USDA ARS · UMD · Iowa State · Penn State · UF/IFAS Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Band 1 · Cold Zones 3–5",
+      "detail": "Indoors ONLY under lights · Tomatoes & peppers WAIT",
+      "value": "INDOORS ONLY",
+      "status": "warn",
+      "takeaway": "10–12 wk celery & onions; leeks & slow herbs as countdown hits."
+     },
+     {
+      "label": "Band 2 · Mid Zones 6–7",
+      "detail": "Mostly indoors · Milder Zone 7 late-Jan brassicas only",
+      "value": "MOSTLY INDOORS",
+      "status": "good",
+      "takeaway": "Hardy broccoli/cabbage/kale go out 2–4 wks before last frost."
+     },
+     {
+      "label": "Band 3 · Warm Zones 8–10",
+      "detail": "Dual track: Warm crops indoors · Cool crops outdoors",
+      "value": "IN + OUTDOORS",
+      "status": "good",
+      "takeaway": "Indoors: tomatoes/peppers for March · Outdoors: peas, spinach, radish."
+     }
+    ],
+    "footerCallout": "USDA map = 30-year winter lows (10°F zones, 5°F half-zones) — frost shifts by neighborhood"
+   },
+   "hold": 7.2,
+   "topic": "band_map",
+   "claim": "C01 C02 C03 C11"
+  },
+  {
+   "id": "111-07",
+   "t": "S",
+   "a": "It's a perennial survival guide, not a spring clock,",
+   "show": "Stock thực tế: khu vườn mùa đông lạnh sương giá buổi sớm vùng Bắc Mỹ",
+   "q": [
+    "frost on garden leaves morning winter",
+    "winter garden backyard snow trees"
+   ],
+   "alt": "winter garden backyard snow trees",
+   "topic": "winter_frost_yard",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C01 C02"
+  },
+  {
+   "id": "111-08",
+   "t": "V",
+   "a": "In Band One — Cold Zones three through five —",
+   "show": "Cận cảnh khay mầm hành tây và cần tây xanh mập dưới thanh đèn LED sáng dịu bên ngoài cửa sổ tuyết",
+   "p": "Documentary 24fps slider close-up indoors: a black plastic seed-starting tray filled with healthy upright dark-green young onion shoots and small celery seedlings thriving directly under a glowing cool-white LED shop light bar, with soft snow falling outside a blurred window behind. Strictly ZERO flowers or fruit. Shot on ARRI ALEXA 35, 50mm prime, natural color science. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "band1_cold_indoor",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C05",
+   "files": [
+    "111-08.mp4"
+   ],
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "3-BAND JANUARY MAP",
+    "title": "Cold 3–5 · Mid 6–7 · Warm 8–10",
+    "subtitle": "Where your yard sits — Indoors vs. Outdoors",
+    "accent": "green",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-09",
+   "t": "S",
+   "a": "In Band Two — Mid Zones six and seven —",
+   "show": "Stock thực tế: khay cây cải xanh / bông cải con xanh mập trong khay ươm trong nhà",
+   "q": [
+    "seedling tray indoor plants growing",
+    "broccoli cabbage seedlings greenhouse tray"
+   ],
+   "alt": "broccoli cabbage seedlings greenhouse tray",
+   "topic": "band2_mid_brassicas",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C03 C05"
+  },
+  {
+   "id": "111-10",
+   "t": "S",
+   "a": "In Band Three — Warm Zones eight through ten —",
+   "show": "Stock thực tế: luống rau mùa đông vùng ấm nắng sớm với hàng đậu Hà Lan & rau bina xanh non",
+   "q": [
+    "vegetable garden raised bed seedlings sun",
+    "spinach lettuce growing garden bed"
+   ],
+   "alt": "spinach lettuce growing garden bed",
+   "topic": "band3_warm_outdoor",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C11",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "BAND 3 · ZONES 8–10",
+    "heroText": "DUAL TRACK",
+    "subText": "Warm crops indoors · Cool crops outdoors",
+    "accent": "green",
+    "icon": "sun",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-11",
+   "t": "S",
+   "a": "That answers a question straight from our last January video:",
+   "show": "Stock thực tế: cây cà chua và ớt con trồng chậu nhỏ trong nhà",
+   "q": [
+    "tomato seedlings small pots indoor",
+    "planting vegetable seeds indoor pots"
+   ],
+   "alt": "planting vegetable seeds indoor pots",
+   "topic": "tomato_pepper_wait",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C04 C19"
+  },
+  {
+   "id": "111-12",
+   "t": "G",
+   "a": "Here's where Extension indoor calendars split across warm and cool crops",
+   "show": "Thẻ Remotion Data Table: Bất đồng lịch ươm trong nhà D2 (UMD · Iowa State · Penn State · UF/IFAS)",
+   "card": {
+    "kind": "data_table",
+    "skin": "parchment",
+    "kicker": "EXTENSION COUNTDOWN SPLIT · D2",
+    "title": "Weeks Indoors Before Planting Outside",
+    "subtitle": "Count backward from your intended outdoor transplant date",
+    "badgeRight": "4-SCHOOL TABLE",
+    "source": "UMD · Iowa State · Penn State · UF/IFAS Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Tomatoes (Warm Season)",
+      "detail": "UMD 5–6 wks (8–10\" stocky) · Iowa State & Penn State 5–7 wks",
+      "value": "5–7 WEEKS",
+      "status": "good",
+      "takeaway": "Starting in Jan up North = overgrown, root-bound stems by May."
+     },
+     {
+      "label": "Peppers & Eggplants (Warm)",
+      "detail": "Iowa State, Penn State & UF/IFAS 6–8 wks · UMD 8–10 wks",
+      "value": "6–10 WEEKS",
+      "status": "good",
+      "takeaway": "Fits January ONLY in Warm Zones 8–10 planting out in March."
+     },
+     {
+      "label": "Broccoli, Cabbage & Kale (Cool)",
+      "detail": "UMD & Iowa State 4–6 wks · Penn State 5–7 wks",
+      "value": "4–7 WEEKS",
+      "status": "good",
+      "takeaway": "Transplant 2–4 weeks before last spring frost in mild zones."
+     },
+     {
+      "label": "Celery & Onions (Slow Starters)",
+      "detail": "Celery 10–12 wks · Onions 8–10 wks (UMD/ISU) to 10–12 wks (PSU)",
+      "value": "8–12 WEEKS",
+      "status": "good",
+      "takeaway": "True January indoor winners for Cold & Mid Zones."
+     }
+    ],
+    "footerCallout": "Smaller, stockier transplants establish and yield far better than tall root-bound starts"
+   },
+   "hold": 7.4,
+   "topic": "tomato_pepper_wait",
+   "claim": "C04 C05 C11"
+  },
+  {
+   "id": "111-13",
+   "t": "S",
+   "a": "Peppers and eggplants run six to eight weeks at Iowa State",
+   "show": "Stock thực tế: khay mầm ớt & rau cải con xanh mập xếp đều trong nhà kính sáng",
+   "q": [
+    "young pepper seedlings nursery tray",
+    "greenhouse seedlings trays growing"
+   ],
+   "alt": "greenhouse seedlings trays growing",
+   "topic": "tomato_pepper_wait",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C04 C05 C11"
+  },
+  {
+   "id": "111-14",
+   "t": "V",
+   "a": "With January tomatoes up North, the early bird doesn't win:",
+   "show": "Cận cảnh rễ trắng xoắn chặt đáy bầu cây cà chua quá cao lêu nghêu (bó rễ do gieo quá sớm)",
+   "p": "Documentary 24fps macro close-up: ONLY the hands of an older gardener wearing rolled cream knit sleeves gently lifting an overly tall, spindly indoor tomato seedling out of a small plastic cell pot, clearly revealing dense white circling root-bound roots tightly packed around the dark potting soil plug, with a frosty winter window blurred in background. Strictly NO flowers, NO tomatoes, NO face. Shot on RED V-RAPTOR, 85mm macro. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "rootbound_early",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C04",
+   "files": [
+    "111-14.mp4"
+   ]
+  },
+  {
+   "id": "111-15",
+   "t": "S",
+   "a": "Before any seed hits mix, check last year's leftovers —",
+   "show": "Stock thực tế: sắp xếp các gói hạt giống cũ trên mặt bàn gỗ mùa đông",
+   "q": [
+    "organizing seed packets wooden table",
+    "vegetable seeds close up macro"
+   ],
+   "alt": "vegetable seeds close up macro",
+   "topic": "old_seeds",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C06"
+  },
+  {
+   "id": "111-16",
+   "t": "G",
+   "a": "Here's what trips folks up: onion seed only holds good viability",
+   "show": "Thẻ Remotion Data Table: Tuổi thọ hạt giống (Iowa State — Hành tây CHỈ 1 NĂM!)",
+   "card": {
+    "kind": "data_table",
+    "skin": "harvest",
+    "kicker": "SEED VIABILITY SHELF LIFE",
+    "title": "How Long Stored Vegetable Seeds Last",
+    "subtitle": "Optimal cool, dry storage — always test packets over 1 year old",
+    "badgeRight": "IOWA STATE .EDU",
+    "source": "Iowa State University Extension · How to Store Seeds & Test Germination",
+    "activeRow": 0,
+    "rows": [
+     {
+      "label": "Onions (Shortest Lifespan!)",
+      "detail": "Buy fresh onion seed every winter for reliable January trays",
+      "value": "1 YEAR ONLY",
+      "status": "bad",
+      "takeaway": "Top reason January onion trays stay mysteriously bare."
+     },
+     {
+      "label": "Peppers & Sweet Corn",
+      "detail": "Germination drops noticeably after year two",
+      "value": "2 YEARS",
+      "status": "warn",
+      "takeaway": "Run a quick 20-seed paper-towel check before filling flats."
+     },
+     {
+      "label": "Peas, Carrots & Beans",
+      "detail": "Moderate shelf life in cool sealed glass jars",
+      "value": "3 YEARS",
+      "status": "good",
+      "takeaway": "Keep jars cool & dry; avoid warm sunny shelves."
+     },
+     {
+      "label": "Tomatoes & Squash / Lettuce & Cabbage",
+      "detail": "Tomatoes & squash 4 yrs · Lettuce, spinach, radish, cabbage 5 yrs",
+      "value": "4–5 YEARS",
+      "status": "good",
+      "takeaway": "Longest-keeping garden packets under proper storage."
+     }
+    ],
+    "footerCallout": "Paper-towel test: 20 seeds at 70–80°F for 5–10 days · 50% or lower = buy fresh seed"
+   },
+   "hold": 7.0,
+   "topic": "viability_test",
+   "claim": "C06"
+  },
+  {
+   "id": "111-17",
+   "t": "V",
+   "a": "Roll twenty seeds in a damp paper towel inside a plastic bag",
+   "show": "Tay rải 20 hạt giống đen lên khăn giấy ẩm, cuộn gọn cho vào túi zip trong đặt trên bàn bếp ấm",
+   "p": "Overhead 24fps documentary flat-lay on warm butcher-block counter: ONLY the hands and wrists of an older gardener wearing rolled cream knit sleeves carefully spacing twenty small black onion seeds in neat rows across a damp folded white paper towel, gently rolling it up and sliding it into a clear zip-top plastic bag. Soft warm kitchen light, crisp texture of damp towel fibers and black seeds. Strictly no text, no faces. Shot on Sony VENICE 2, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "VENICE_TOP",
+   "topic": "viability_test",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C06",
+   "files": [
+    "111-17.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "$0 VIABILITY TEST",
+    "heroText": "20 SEEDS · 5–10D",
+    "subText": "70–80°F damp towel · ≤50% buy fresh",
+    "accent": "warm",
+    "icon": "check",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "111-18",
+   "t": "V",
+   "a": "Now let's settle January's fiercest comment debate: onions.",
+   "show": "Đặt cạnh nhau trên mặt gỗ: 1 củ hành tây tí hon bằng quả bóng golf vs 1 củ hành tây to căng bóng khỏe mạnh",
+   "p": "Documentary 24fps macro dolly shot on a rustic wooden garden table in natural morning daylight: side-by-side comparison of two freshly harvested yellow onions with green tops — on the left a tiny undersized marble/golf-ball-sized onion bulb with small foliage, and on the right a large plump full-sized golden bulb onion with thick healthy neck. Sharp natural texture, shallow depth of field. Strictly no text, no hands, no faces. Shot on ARRI ALEXA 35, 85mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "onion_debate",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C07 C20",
+   "files": [
+    "111-18.mp4"
+   ],
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "INDOOR WINNERS",
+    "title": "Onions, Celery, Leeks & Herbs",
+    "subtitle": "Photoperiod trap, Extension split & pet safety",
+    "accent": "warm",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-19",
+   "t": "S",
+   "a": "Here's the hidden switch called photoperiod — onions don't bulb",
+   "show": "Stock thực tế: nắng sớm chiếu qua luống hành tây xanh tốt ngoài vườn mùa xuân",
+   "q": [
+    "onion plants growing sunlight garden",
+    "green onions sprouts sun garden"
+   ],
+   "alt": "green onions sprouts sun garden",
+   "topic": "onion_photoperiod",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C07"
+  },
+  {
+   "id": "111-20",
+   "t": "G",
+   "a": "Long-day onions need fifteen to sixteen hours for Northern summers,",
+   "show": "Thẻ Remotion Data Table: Quang chu kỳ hành tây (Long-Day 15–16h · Intermediate · Short-Day ~12h)",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "HIDDEN SWITCH · PHOTOPERIOD",
+    "title": "Match Onion Day Length to Your Latitude",
+    "subtitle": "Onions trigger bulbing by daylight hours — NOT just plant age",
+    "badgeRight": "UMD · UF · USU",
+    "source": "University of Maryland · UF/IFAS · Utah State Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Long-Day Onions (North)",
+      "detail": "Zones 3–6 · Northern long summer days",
+      "value": "15–16 HRS LIGHT",
+      "status": "good",
+      "takeaway": "Planted down South → lush leaves, almost no bulb."
+     },
+     {
+      "label": "Intermediate / Mid-Day",
+      "detail": "Mid-Atlantic & middle U.S. latitudes (Zones 6–7)",
+      "value": "12–14 HRS LIGHT",
+      "status": "good",
+      "takeaway": "Flexible bridge varieties for central states."
+     },
+     {
+      "label": "Short-Day Onions (Deep South)",
+      "detail": "Zones 8–10 · Mild fall/winter growing (e.g., Granex)",
+      "value": "~12 HRS LIGHT",
+      "status": "good",
+      "takeaway": "Planted up North → bulbs too early, golf-ball size!"
+     }
+    ],
+    "footerCallout": "Always check the seed packet for Long-Day, Intermediate, or Short-Day before sowing"
+   },
+   "hold": 7.0,
+   "topic": "onion_photoperiod",
+   "claim": "C07"
+  },
+  {
+   "id": "111-21",
+   "t": "S",
+   "a": "Sow short-day up North and it bulbs too early;",
+   "show": "Stock thực tế: hàng hành tây xanh mọc đều trong vườn nhà đầy nắng",
+   "q": [
+    "onions harvest garden vegetable patch",
+    "fresh onions soil garden close up"
+   ],
+   "alt": "fresh onions soil garden close up",
+   "topic": "onion_photoperiod",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C07"
+  },
+  {
+   "id": "111-22",
+   "t": "S",
+   "a": "Quick check-in before we compare onion calendars: what zone",
+   "show": "Stock thực tế: khay ươm hạt giống xanh tươi gọn gàng trong nhà sáng ấm (L22 Comment Q)",
+   "q": [
+    "indoor gardening seed starting shelf",
+    "seedling tray window sunlight home"
+   ],
+   "alt": "seedling tray window sunlight home",
+   "topic": "comment_checkin",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C19",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "JOIN THE COMMENTS",
+    "heroText": "YOUR ZONE & PICK?",
+    "subText": "Drop your zone, last frost & first Jan packet",
+    "accent": "green",
+    "icon": "message",
+    "position": "top-right",
+    "duration_s": 4.8
+   }
+  },
+  {
+   "id": "111-23",
+   "t": "G",
+   "a": "Here's where Extension onion calendars split from North to South",
+   "show": "Thẻ Remotion Data Table: Bất đồng lịch gieo Hành D1 (UMD/Iowa State 8–10w · Penn State 10–12w · UF/IFAS Sept–Dec)",
+   "card": {
+    "kind": "data_table",
+    "skin": "parchment",
+    "kicker": "EXTENSION ONION SPLIT · D1",
+    "title": "Why Northern & Southern Onion Calendars Clash",
+    "subtitle": "Count back from early-spring outdoor transplant day — NOT tomato day",
+    "badgeRight": "4-SCHOOL TABLE",
+    "source": "UMD · Iowa State · Utah State · Penn State · UF/IFAS Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "UMD & Iowa State (USU ~8 wks)",
+      "detail": "Warmer bright indoor light racks",
+      "value": "8–10 WEEKS",
+      "status": "good",
+      "takeaway": "Hardy starts go outdoors as soon as spring soil can be worked."
+     },
+     {
+      "label": "Penn State Extension (Table 2)",
+      "detail": "Cooler rooms: 60–65°F day / 55–60°F night",
+      "value": "10–12 WEEKS",
+      "status": "good",
+      "takeaway": "Cooler air slows growth — hence the extra 2-week runway."
+     },
+     {
+      "label": "UF/IFAS Deep South (Florida)",
+      "detail": "Short-day bulbing onions planted in fall",
+      "value": "SEPT–DEC ONLY",
+      "status": "warn",
+      "takeaway": "Deep-South growers skip January bulbing seed altogether."
+     }
+    ],
+    "footerCallout": "Sow ¼–½\" deep · Snip flopping tops · Skip onion sets wider than 5/8\" (bolting risk)"
+   },
+   "hold": 7.2,
+   "topic": "onion_calendar",
+   "claim": "C05 C07 C08"
+  },
+  {
+   "id": "111-24",
+   "t": "S",
+   "a": "Because hardy onions go outside early once the soil is workable,",
+   "show": "Stock thực tế: trồng cây hành giống xanh mướt xuống luống đất tơi đầu xuân",
+   "q": [
+    "planting onion sets garden soil",
+    "onion seedlings planting vegetable garden"
+   ],
+   "alt": "onion seedlings planting vegetable garden",
+   "topic": "onion_calendar",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C08"
+  },
+  {
+   "id": "111-25",
+   "t": "V",
+   "a": "For Northern trays, sow seed a quarter to half an inch deep",
+   "show": "Tay dùng kéo nhỏ sạch tỉa gọn ngọn lá hành tây non xanh mướt đang cao rũ trong khay ươm dưới đèn",
+   "p": "Documentary 24fps macro close-up indoors: ONLY the hands and wrists of an older gardener wearing rolled cream knit sleeves using clean stainless gardening snips to gently trim the tall green tips of dense young onion seedlings growing in a black seed-starting tray under soft grow-light illumination. Natural realistic foliage greens, crisp shallow focus. Strictly no faces, no text. Shot on RED V-RAPTOR, 85mm macro. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "onion_trim_sets",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C07 C08",
+   "files": [
+    "111-25.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "ONION SET LIMIT",
+    "heroText": "UNDER 5/8 INCH",
+    "subText": "Oversized sets bolt in spring cold swings",
+    "accent": "warm",
+    "icon": "alert",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-26",
+   "t": "V",
+   "a": "Besides onions, celery and leeks earn January light space.",
+   "show": "Cận cảnh bát thủy tinh nhỏ ngâm hạt cần tây li ti trong nước trong trên bàn gỗ bếp",
+   "p": "Documentary 24fps macro close-up on a bright kitchen butcher-block counter: tiny beige celery seeds soaking in clear water inside a small glass prep bowl beside a clean kraft seed packet and a black seedling flat, gentle morning light reflecting on the water surface. Strictly no text, no labels, no faces. Shot on RED V-RAPTOR, 85mm macro. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "celery_soak",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C05 C09",
+   "files": [
+    "111-26.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "UTAH STATE FIX",
+    "heroText": "SOAK CELERY SEED",
+    "subText": "Change water daily · 10–12 wks indoors",
+    "accent": "green",
+    "icon": "droplet",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "111-27",
+   "t": "S",
+   "a": "Leeks take six to eight weeks indoors and one hundred",
+   "show": "Stock thực tế: cây tỏi tây và cần tây xanh tươi lớn đều trong vườn rau",
+   "q": [
+    "leeks growing vegetable garden soil",
+    "celery plant green stalks garden"
+   ],
+   "alt": "celery plant green stalks garden",
+   "topic": "leeks_celery",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C05 C09"
+  },
+  {
+   "id": "111-28",
+   "t": "S",
+   "a": "Parsley takes twenty to twenty-five days to sprout,",
+   "show": "Stock thực tế: thảo mộc mùi tây, hẹ, kinh giới, cỏ xạ hương, hương thảo trồng chậu sáng trong nhà",
+   "q": [
+    "indoor herbs rosemary thyme parsley pots",
+    "fresh culinary herbs kitchen window sunlight"
+   ],
+   "alt": "fresh culinary herbs kitchen window sunlight",
+   "topic": "indoor_herbs",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C09"
+  },
+  {
+   "id": "111-29",
+   "t": "V",
+   "a": "Before setting onions, leeks, or chives on a low counter,",
+   "show": "Khay mầm hành tây và hẹ đặt an toàn trên kệ gỗ gắn tường cao ngoài tầm với của chú mèo mướp đang nằm ngủ yên bình dưới sàn gỗ xa phía dưới",
+   "p": "Documentary 24fps wide interior shot in a bright sunlit American kitchen: a black seedling tray of green onion and chive shoots placed safely UP HIGH on a wall-mounted wooden shelf out of reach, while far below on the warm oak floor a tabby housecat sleeps peacefully on a woven rug nowhere near the plants. Calm reassuring documentary framing. Strictly no pets chewing plants, no faces, no text. Shot on ARRI ALEXA 35, 35mm cinema lens. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "pet_safety_shelf",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C10",
+   "files": [
+    "111-29.mp4"
+   ]
+  },
+  {
+   "id": "111-30",
+   "t": "G",
+   "a": "Keep every indoor onion, leek, and chive tray up on a high shelf",
+   "show": "Thẻ Remotion Source Spotlight: Cảnh báo an toàn thú cưng ASPCA (Onion, Leek & Chives + Hotline (888) 426-4435)",
+   "card": {
+    "kind": "source_spotlight",
+    "skin": "parchment",
+    "kicker": "INDOOR PET SAFETY · ASPCA VERIFIED",
+    "title": "Keep Onion, Leek & Chive Trays Out of Pet Reach",
+    "subtitle": "Allium cepa · Allium ampeloprasum · Allium schoenoprasum",
+    "badgeRight": "ASPCA LISTED",
+    "source": "ASPCA Animal Poison Control · Toxic & Non-Toxic Plants Database",
+    "institution": "ASPCA Animal Poison Control",
+    "docCode": "Allium Species Pet Safety",
+    "docSubtitle": "Verified Live: Onion · Leek · Chives",
+    "stampLabel": "HIGH SHELF ONLY",
+    "excerptBefore": "Onions, leeks, and chives contain N-propyl disulfide, which is listed by the ASPCA as harmful to ",
+    "highlightedQuote": "dogs, cats, and horses — causing vomiting and red blood cell breakdown (hemolytic anemia).",
+    "excerptAfter": " Keep indoor seed trays on high shelves or behind closed doors.",
+    "takeawayLabel": "24-HOUR VETERINARY HELPLINE",
+    "takeawayHeadline": "ASPCA Animal Poison Control: (888) 426-4435",
+    "takeawayPoints": [
+     "Call your local veterinarian immediately if a pet chews Allium shoots",
+     "Store indoor onion, leek & chive flats behind closed doors or high racks",
+     "ASPCA note: a consultation fee may apply when calling the hotline"
+    ],
+    "rightFooter": "Verified live against aspca.org (Onion, Leek, Chives)"
+   },
+   "hold": 7.0,
+   "topic": "pet_safety_shelf",
+   "claim": "C10"
+  },
+  {
+   "id": "111-31",
+   "t": "S",
+   "a": "Live in Zones eight through ten — or a mild pocket",
+   "show": "Stock thực tế: luống vườn mùa đông sau cơn mưa ướt bóng nước",
+   "q": [
+    "wet muddy garden soil rain winter",
+    "rain falling garden soil backyard"
+   ],
+   "alt": "rain falling garden soil backyard",
+   "topic": "wet_mud_bed",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C12",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "OUTDOOR CONTRAST",
+    "title": "Warm Zones & The $0 Soil Test",
+    "subtitle": "Why wet digging ruins beds + 35°F vs 60°F soil",
+    "accent": "warm",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-32",
+   "t": "S",
+   "a": "Here's the honest part about warm-zone winter beds:",
+   "show": "Stock thực tế: đất sét bùn ướt dính trên lưỡi xẻng ngoài vườn sau mưa",
+   "q": [
+    "garden shovel digging wet mud soil",
+    "muddy soil garden tools wet"
+   ],
+   "alt": "muddy soil garden tools wet",
+   "topic": "wet_mud_bed",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C12"
+  },
+  {
+   "id": "111-33",
+   "t": "G",
+   "a": "Good loam soil is forty to sixty percent — roughly half —",
+   "show": "Thẻ Remotion Cross-Section: Đất bùn bị nén chai (Tiller Pan / CO2) vs Đất thịt tơi ráo (40–60% Pore Space)",
+   "card": {
+    "kind": "cross_section",
+    "skin": "parchment",
+    "kicker": "SOIL PHYSICS · PENN STATE & OSU",
+    "title": "Working Wet Soil vs. Crumbly Loam Structure",
+    "subtitle": "Good loam is 40–60% open pore space — wet digging collapses air channels",
+    "badgeRight": "40–60% PORES",
+    "source": "Penn State Extension (Soil Quality) · Oregon State Extension (EM 9027)",
+    "leftPot": {
+     "label": "Dug Wet · Compacted Clods",
+     "badge": "AVOID",
+     "status": "bad",
+     "hasDrainHole": false,
+     "waterPoolPct": 42,
+     "saltCrust": false,
+     "showFlushArrows": false,
+     "metricPill": "TILLER PAN",
+     "rootLabel": "CO2 traps · seeds rot",
+     "soilLabel": "Slick Mud / Bricks",
+     "callouts": [
+      {
+       "yPct": 0.22,
+       "title": "Surface Clods & Crust",
+       "detail": "Wet soil dries into hard concrete-like bricks."
+      },
+      {
+       "yPct": 0.55,
+       "title": "Collapsed Air Pores",
+       "detail": "CO2 builds up around germinating seeds until they rot."
+      },
+      {
+       "yPct": 0.82,
+       "title": "Compacted Tiller Pan",
+       "detail": "Dense hard layer blocks roots from spreading deeper."
+      }
+     ]
+    },
+    "rightPot": {
+     "label": "Dry Crumbly Loam",
+     "badge": "PLANT NOW",
+     "status": "good",
+     "hasDrainHole": true,
+     "waterPoolPct": 0,
+     "saltCrust": false,
+     "showFlushArrows": true,
+     "metricPill": "40–60% PORES",
+     "rootLabel": "Deep airy roots",
+     "soilLabel": "Loose Crumbly Loam",
+     "callouts": [
+      {
+       "yPct": 0.22,
+       "title": "Crumbles Freely",
+       "detail": "Passes Oregon State's $0 handful squeeze test."
+      },
+      {
+       "yPct": 0.55,
+       "title": "40–60% Air & Water Space",
+       "detail": "Open aggregates let roots breathe and expand."
+      },
+      {
+       "yPct": 0.82,
+       "title": "Raised Beds Drain Faster",
+       "detail": "Warms earlier after winter rain for peas & spinach."
+      }
+     ]
+    },
+    "bottomSummary": "If a squeezed handful stays in a slick mud ball, wait for dry days or sow in raised beds."
+   },
+   "hold": 6.8,
+   "topic": "soil_compaction",
+   "claim": "C12 C13"
+  },
+  {
+   "id": "111-34",
+   "t": "S",
+   "a": "Roots can't spread, air pockets vanish, and carbon dioxide",
+   "show": "Stock thực tế: đất khô nứt cục vón cứng sau khi bị cuốc lúc ướt",
+   "q": [
+    "dry cracked clay soil clods garden",
+    "rich dark garden soil texture close up"
+   ],
+   "alt": "rich dark garden soil texture close up",
+   "topic": "soil_compaction",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C12"
+  },
+  {
+   "id": "111-35",
+   "t": "V",
+   "a": "Before you grab a shovel out back, run Oregon State's",
+   "show": "Cận cảnh tay bóp một nắm đất bùn ướt sũng bóng nước dính bết thành cục dẻo (quá ướt!)",
+   "p": "Documentary 24fps macro close-up outdoors in soft winter overcast light: ONLY the hands and wrists of an older gardener wearing rolled denim jacket sleeves squeezing a handful of overly wet dark clay garden soil in their palm — when the fingers open, the soil remains stuck together in a glistening, slick, dense mud ball that refuses to crumble. Strictly no face, no head, no text. Shot on RED V-RAPTOR, 85mm macro. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "squeeze_test_wet",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C13",
+   "files": [
+    "111-35.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "OREGON STATE · $0 TEST",
+    "heroText": "MUD BALL = WAIT",
+    "subText": "Too wet to dig · Wait or use raised beds",
+    "accent": "warn",
+    "icon": "alert",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "111-36",
+   "t": "V",
+   "a": "If it crumbles freely when you nudge it, you're good",
+   "show": "Cận cảnh tay bóp một nắm đất vườn ráo ẩm vừa đủ rồi chạm nhẹ ngón cái — đất vỡ tơi thành vụn mịn trên luống gỗ nâng",
+   "p": "Documentary 24fps macro close-up outdoors in gentle golden winter morning light above a cedar raised garden bed: ONLY the hands and wrists of an older gardener wearing rolled denim sleeves holding a squeezed handful of dark rich loam soil — when the thumb nudges it, the soil instantly crumbles freely into loose, airy dark crumbs falling softly back onto the bed. Strictly no face, no text. Shot on RED V-RAPTOR, 85mm macro. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "squeeze_test_crumbly",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C13",
+   "files": [
+    "111-36.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "READY TO SOW",
+    "heroText": "CRUMBLES FREELY",
+    "subText": "Ideal moisture · Raised beds drain faster",
+    "accent": "green",
+    "icon": "check",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-37",
+   "t": "V",
+   "a": "Next, check soil temperature three to four inches deep,",
+   "show": "Cận cảnh tay cắm nhiệt kế đầu dò inox sâu 3–4 inch vào đất luống gỗ ngoài trời (không hiện chữ số)",
+   "p": "Documentary 24fps close-up outdoors over a raised wooden garden bed: ONLY the hands and wrists of an older gardener wearing rolled denim sleeves inserting a clean stainless-steel soil thermometer probe three to four inches deep into dark crumbly winter garden soil (dial angled away so zero digits or letters are visible). Natural overcast daylight. Strictly no faces, no text, no digits. Shot on ARRI ALEXA 35, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "soil_temp_probe",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C13 C14",
+   "files": [
+    "111-37.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "PENN STATE PROTOCOL",
+    "heroText": "3–4 INCHES DEEP",
+    "subText": "Measure soil temp before outdoor sowing",
+    "accent": "warm",
+    "icon": "thermometer",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-38",
+   "t": "S",
+   "a": "Here's where outdoor January sowing splits cleanly across the map",
+   "show": "Stock thực tế: tay gieo hạt đậu Hà Lan vào rãnh đất tơi ngoài vườn vùng ấm nắng sáng",
+   "q": [
+    "planting pea seeds garden soil hands",
+    "sowing vegetable seeds outdoor raised bed"
+   ],
+   "alt": "sowing vegetable seeds outdoor raised bed",
+   "topic": "outdoor_peas_sow",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C11 C14"
+  },
+  {
+   "id": "111-39",
+   "t": "S",
+   "a": "Farther south in North Florida, University of Florida Extension sows",
+   "show": "Stock thực tế: luống đậu Hà Lan, rau bina, xà lách và củ cải đỏ xanh non mọc đều dưới nắng nhẹ",
+   "q": [
+    "growing peas spinach lettuce garden",
+    "radishes carrots vegetable garden bed"
+   ],
+   "alt": "radishes carrots vegetable garden bed",
+   "topic": "warm_cool_crops",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C11 C14"
+  },
+  {
+   "id": "111-40",
+   "t": "G",
+   "a": "Why do those cool crops sprout in cold winter soil?",
+   "show": "Thẻ Remotion Data Table: Đối chiếu ngưỡng nhiệt độ đất ngoài trời D4 (35°F/40°F Cool vs 50°F/60°F+ Warm)",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "SOIL TEMPERATURE SPLIT · D4",
+    "title": "Minimum Outdoor Soil Temp to Germinate",
+    "subtitle": "Measured 3–4 inches deep — seeds follow soil warmth, not wall calendars",
+    "badgeRight": "PSU · USU · UMD",
+    "source": "Penn State Table 1 · Utah State · UMD · UF/IFAS Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Lettuce, Spinach & Onions",
+      "detail": "Cold-hardy greens & alliums wake up in chilly beds",
+      "value": "35°F MIN",
+      "status": "good",
+      "takeaway": "Optimum 70–75°F · Tolerates light frost outdoors."
+     },
+     {
+      "label": "Peas, Radishes & Brassicas",
+      "detail": "North FL peas Jan–Mar · Radishes finish in 25–45 days",
+      "value": "40°F MIN",
+      "status": "good",
+      "takeaway": "Direct-sow in Warm Zones 8–10 once squeeze test passes."
+     },
+     {
+      "label": "Tomatoes (Warm Season)",
+      "detail": "Minimum 50°F (optimum 85°F) — start indoors first",
+      "value": "50°F MIN",
+      "status": "warn",
+      "takeaway": "Wait for frost-free spring soil before transplanting out."
+     },
+     {
+      "label": "Snap Beans, Squash, Cukes, Peppers",
+      "detail": "Below 60°F germination collapses in cool wet soil",
+      "value": "60°F+ MIN",
+      "status": "bad",
+      "takeaway": "Dropped into cold January mud → seeds sit and rot."
+     }
+    ],
+    "footerCallout": "Central MD Zone 7 waits until mid-March · North FL sows English peas Jan–Mar"
+   },
+   "hold": 7.6,
+   "topic": "soil_temp_table",
+   "claim": "C11 C14"
+  },
+  {
+   "id": "111-41",
+   "t": "S",
+   "a": "Warm-season crops follow a different clock: tomatoes need at least",
+   "show": "Stock thực tế: hạt đậu cô-ve và hạt bí đặt trên đất ẩm lạnh mùa đông",
+   "q": [
+    "bean seeds soil planting macro",
+    "squash seeds garden planting dirt"
+   ],
+   "alt": "squash seeds garden planting dirt",
+   "topic": "warm_seeds_cold",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C14"
+  },
+  {
+   "id": "111-42",
+   "t": "S",
+   "a": "That leaves one big question indoors: why a bright south window",
+   "show": "Stock thực tế: nắng yếu mùa đông chiếu qua ô cửa kính vào khay cây non trong nhà",
+   "q": [
+    "winter sunlight window indoor plants",
+    "seedlings windowsill winter indoor"
+   ],
+   "alt": "seedlings windowsill winter indoor",
+   "topic": "window_vs_light",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C16"
+  },
+  {
+   "id": "111-43",
+   "t": "V",
+   "a": "Here's why January window trays disappoint folks every winter:",
+   "show": "Cận cảnh nắng xiên mùa đông yếu ớt qua kính cửa sổ mây mù chiếu vào khay mầm gầy nghiêng hẳn về một phía",
+   "p": "Documentary 24fps side-profile close-up on an indoor windowsill: low weak winter daylight slanting through a cloudy snow-framed window onto a seed-starting tray where thin pale seedlings lean dramatically sideways toward the glass. Natural subdued winter tones. Strictly no flowers, no fruit, no faces, no text. Shot on ARRI ALEXA 35, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "window_vs_light",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C16",
+   "files": [
+    "111-43.mp4"
+   ],
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "INDOOR LIGHT & HABITS",
+    "title": "Window vs. Shop Light & Milk Jugs",
+    "subtitle": "Keep January starts stocky — or sow outside for $0",
+    "accent": "green",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-44",
+   "t": "G",
+   "a": "Grow-light spacing splits a little depending on your fixture",
+   "show": "Thẻ Remotion Data Table: Bất đồng khoảng cách & giờ đèn D3 (UMD 2–6\" / 14–16h vs Iowa State 4–6\" / 12–16h)",
+   "card": {
+    "kind": "data_table",
+    "skin": "parchment",
+    "kicker": "GROW-LIGHT SPECS · D3",
+    "title": "Why Shop Lights Beat January Windowsills",
+    "subtitle": "Short days, low sun angle & winter clouds starve window trays of light",
+    "badgeRight": "UMD · IOWA STATE",
+    "source": "University of Maryland · Iowa State University Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "University of Maryland Extension",
+      "detail": "LED or 6500K cool-white · tighten to 1–2\" after potting up",
+      "value": "2–6\" · 14–16 HRS",
+      "status": "good",
+      "takeaway": "Plug into a simple wall outlet timer for consistent daily light."
+     },
+     {
+      "label": "Iowa State University Extension",
+      "detail": "Higher clearance for brighter LED grow fixtures",
+      "value": "4–6\" · 12–16 HRS",
+      "status": "good",
+      "takeaway": "Keeps stems compact instead of tall, weak, and leaning."
+     },
+     {
+      "label": "DIY Lightweight 4-Foot Stand",
+      "detail": "One 10-ft length of 1.5\" PVC pipe + metal chains & S-hooks",
+      "value": "ADJUSTABLE",
+      "status": "good",
+      "takeaway": "Raise chains smoothly as seedlings grow taller each week."
+     }
+    ],
+    "footerCallout": "Even a sunny south windowsill receives only a fraction of outdoor winter light"
+   },
+   "hold": 7.0,
+   "topic": "grow_light_specs",
+   "claim": "C16"
+  },
+  {
+   "id": "111-45",
+   "t": "S",
+   "a": "Iowa State runs twelve to sixteen hours at four to six inches.",
+   "show": "Stock thực tế: khay cây con xanh mướt phát triển đều dưới ánh đèn grow light trong nhà",
+   "q": [
+    "grow light indoor seedlings shelf",
+    "led plant light indoor garden tray"
+   ],
+   "alt": "led plant light indoor garden tray",
+   "topic": "grow_light_specs",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C16"
+  },
+  {
+   "id": "111-46",
+   "t": "V",
+   "a": "Nothing fancy needed: build a stand for a four-foot shop light",
+   "show": "Khung ống nhựa PVC trắng tự lắp đơn giản trên bàn gỗ treo thanh đèn LED 4-foot bằng dây xích ngay trên 2 khay mầm xanh mập",
+   "p": "Documentary 24fps steady wide-medium shot indoors in a clean bright American home workspace: a simple homemade lightweight stand built from white 1.5-inch PVC pipe and elbow fittings resting on a wooden table, suspending a 4-foot cool-white LED shop light bar on thin metal chains just a few inches above two lush trays of stocky dark-green young onion and herb seedlings. Strictly no faces, no text, no brand logos. Shot on ARRI ALEXA 35, 35mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "diy_pvc_light",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C16",
+   "files": [
+    "111-46.mp4"
+   ]
+  },
+  {
+   "id": "111-47",
+   "t": "V",
+   "a": "Pair your light with four quick habits that keep starts stocky.",
+   "show": "Cận cảnh bồn rửa sứ trắng sáng cạnh cửa sổ thông thoáng: tay rửa sạch khay ươm tái chế rồi xả thật sạch nước trong",
+   "p": "Documentary 24fps close-up at a bright white American farmhouse kitchen sink beside a slightly open window for fresh airflow: ONLY the hands and wrists of an older gardener wearing rolled sleeves rinsing clean black seed-starting trays and repurposed yogurt cups thoroughly under clear running tap water until sparkling clean. Strictly no chemical bottle labels, no text, no faces. Shot on ARRI ALEXA 35, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "clean_containers",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C17",
+   "files": [
+    "111-47.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "SAFE SANITIZING",
+    "heroText": "1:9–1:10 BLEACH",
+    "subText": "Rinse soap first · Ventilate · Follow label",
+    "accent": "warm",
+    "icon": "shield",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "111-48",
+   "t": "V",
+   "a": "Skip heavy yard dirt at seventy-five pounds per cubic foot;",
+   "show": "Tay trộn nước làm ẩm giá thể ươm hạt soilless tơi nhẹ trong chậu như miếng bọt biển vắt ráo",
+   "p": "Documentary 24fps macro close-up over a clean plastic mixing tub on a wooden workbench: ONLY the hands and wrists of an older gardener wearing rolled sleeves mixing fluffy dark brown peat-and-perlite soilless seed-starting mix, gently squeezing a handful to show it holds together like a wrung-out sponge with zero dripping water. Strictly no faces, no text. Shot on RED V-RAPTOR, 85mm macro. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "soilless_sponge",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C17",
+   "files": [
+    "111-48.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "LIGHTWEIGHT MIX",
+    "heroText": "10 VS 75 LB/FT³",
+    "subText": "Fluffy soilless mix · Wrung-out sponge feel",
+    "accent": "green",
+    "icon": "layers",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-49",
+   "t": "V",
+   "a": "Pull plastic domes off once sprouts show, and drop temperatures",
+   "show": "Tay nhấc bỏ hoàn toàn nắp nhựa trong suốt khỏi khay mầm vừa nhú xanh tươi dưới thanh đèn LED",
+   "p": "Documentary 24fps close-up indoors: ONLY the hands and wrists of an older gardener wearing rolled cream knit sleeves lifting a clear plastic humidity dome completely off a black seed-starting tray as tiny fresh green sprouts emerge evenly across the dark moist mix under soft LED grow lights. Strictly no faces, no text. Shot on ARRI ALEXA 35, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "dome_off_cool",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C17",
+   "files": [
+    "111-49.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "POST-SPROUT COOLING",
+    "heroText": "10°F COOLER",
+    "subText": "65–70°F day · 55–60°F night · Thick stems",
+    "accent": "green",
+    "icon": "thermometer",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-50",
+   "t": "S",
+   "a": "Come spring, harden starts off in shade and breeze",
+   "show": "Stock thực tế: đặt khay cây giống ra hiên gỗ có bóng râm mát ngoài trời tôi cây mùa xuân",
+   "q": [
+    "seedlings outdoor porch garden tray",
+    "young vegetable plants sunlight patio"
+   ],
+   "alt": "young vegetable plants sunlight patio",
+   "topic": "harden_off",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C18",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "BEFORE PLANTING OUT",
+    "heroText": "5–7 DAYS SHADE",
+    "subText": "Harden off gradually · Plant cloudy afternoon",
+    "accent": "green",
+    "icon": "sun",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "111-51",
+   "t": "V",
+   "a": "Live in a snowy zone and don't want lights running yet?",
+   "show": "Cận cảnh 3 bình sữa nhựa 1 gallon tái chế cắt bản lề mở nắp trên đựng đất ẩm đặt trên bàn gỗ ngoài sân phủ tuyết trắng mùa đông",
+   "p": "Documentary 24fps crisp outdoor winter shot in an American backyard: three recycled translucent one-gallon plastic milk jugs cut horizontally like hinged mini-greenhouses, filled with 3 inches of dark damp potting mix inside and caps removed on top for ventilation, resting neatly on a snow-dusted cedar patio table in crisp natural winter sunlight. Strictly no brand labels, no text, no faces. Shot on ARRI ALEXA 35, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "milk_jug_sowing",
+   "look": "GD-Winter-Blue",
+   "lock": "REAL",
+   "claim": "C15",
+   "files": [
+    "111-51.mp4"
+   ],
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "$0 COLD-ZONE OPTION",
+    "heroText": "1-GAL MILK JUGS",
+    "subText": "Drain holes + open top vent · Real sunlight",
+    "accent": "green",
+    "icon": "sun",
+    "position": "top-right",
+    "duration_s": 4.4
+   }
+  },
+  {
+   "id": "111-52",
+   "t": "S",
+   "a": "Whichever path fits your yard, don't bite off more than",
+   "show": "Stock thực tế: chỉ 2–3 khay ươm hạt gọn gàng sạch sẽ dưới thanh đèn sáng trong phòng",
+   "q": [
+    "indoor plant shelf grow light tidy",
+    "seedlings growing pots home shelf"
+   ],
+   "alt": "seedlings growing pots home shelf",
+   "topic": "two_three_trays",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C16"
+  },
+  {
+   "id": "111-53",
+   "t": "G",
+   "a": "Keep your January plan simple with three rules — we've put",
+   "show": "Thẻ Remotion Timeline Cycle: Kế hoạch 3 bước quyết định tháng 1",
+   "card": {
+    "kind": "timeline_cycle",
+    "skin": "harvest",
+    "kicker": "YOUR JANUARY ACTION PLAN",
+    "title": "Three Simple Rules Before Opening Any Seed Packet",
+    "subtitle": "Match your exact county frost date — stop guessing by zone number alone",
+    "badgeRight": "3-STEP SUMMARY",
+    "source": "USDA ARS · UMD · Iowa State · Penn State · OSU · UF/IFAS",
+    "steps": [
+     {
+      "tag": "RULE 1",
+      "heading": "County Frost Clock",
+      "metric": "$0 Lookup",
+      "detail": "Circle your county's average last spring frost date and count backward.",
+      "accent": "warm"
+     },
+     {
+      "tag": "RULE 2",
+      "heading": "Cold Zones (3–6)",
+      "metric": "Indoors Only",
+      "detail": "Start slow growers (matched-daylength onions, celery, leeks, herbs) & test 1-yr seed.",
+      "accent": "green"
+     },
+     {
+      "tag": "RULE 3",
+      "heading": "Warm Zones (8–10)",
+      "metric": "Squeeze Test",
+      "detail": "Squeeze-test soil before sowing peas/spinach outdoors; start tomatoes/peppers indoors.",
+      "accent": "green"
+     }
+    ],
+    "loopBackLabel": "Keep it to 2–3 trays under strong light — stocky starts always win in spring"
+   },
+   "hold": 7.6,
+   "topic": "summary_plan",
+   "claim": "C02 C06 C07 C13"
+  },
+  {
+   "id": "111-54",
+   "t": "S",
+   "a": "Second, in colder zones, stick to indoor slow growers like onions",
+   "show": "Stock thực tế: khay mầm rau xanh khỏe trong nhà kết hợp luống rau sạch ngoài vườn nắng sớm",
+   "q": [
+    "healthy green seedlings tray indoor",
+    "vegetable garden spring morning sunlight"
+   ],
+   "alt": "vegetable garden spring morning sunlight",
+   "topic": "summary_plan",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C02 C07 C13"
+  },
+  {
+   "id": "111-55",
+   "t": "V",
+   "a": "Tonight, before you tear open a packet, look up your county's",
+   "show": "Ánh đèn ấm buổi tối trên bàn bếp: tờ lịch tường đã khoanh tròn bút đỏ cạnh túi zip thử hạt khăn giấy và 2 gói hạt giống gọn gàng",
+   "p": "Warm evening kitchen lamp overhead flat-lay 24fps documentary shot on butcher-block wood: a plain minimalist grid paper calendar with a bold red hand-drawn circle, resting neatly beside a clear zip-top plastic bag holding a damp folded paper towel germination test and two blank kraft seed packets. Calm inviting evening glow, slow subtle push-in. Strictly no readable text, no digits, no faces. Shot on Sony VENICE 2, 50mm prime. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "VENICE_TOP",
+   "topic": "evening_callback",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C02 C06 C13",
+   "files": [
+    "111-55.mp4"
+   ]
+  },
+  {
+   "id": "111-56",
+   "t": "V",
+   "a": "Starting bell peppers indoors this month — or planning your countdown",
+   "show": "Khay cây ớt chuông non xanh mập khỏe đặt gọn 1/3 bên trái khung hình trên bàn gỗ sáng ấm, 2/3 bên phải tường ván trắng mờ thoáng sạch để gắn End Screen nối tập #110",
+   "p": "Documentary 24fps clean end-screen composition: a single small black pot holding a lush, stocky, dark-green young bell pepper transplant (5 inches tall, thick sturdy stem, broad healthy leaves, strictly ZERO flowers and ZERO fruit) positioned cleanly in the left third of the frame on a sunlit cedar bench, while the right two-thirds is a calm uncluttered softly blurred warm white shiplap wall leaving open space for YouTube end-screen cards. Slow locked slider drift. Strictly no faces, no text, no watermarks. Shot on ARRI ALEXA 35, 35mm Cooke lens. Strictly no text, no digits, no letters, no faces, no heads, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "end_screen_110",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C04 C11",
+   "files": [
+    "111-56.mp4",
+    "111-56-2.mp4"
+   ]
+  }
+ ]
+}

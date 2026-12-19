@@ -15,6 +15,12 @@ __pycache__/
 .venv/
 venv/
 
+# Node / Remotion cache & staged temp assets
+node_modules/
+studio/public/_staged/
+studio/out/
+**/voice/chunks/
+
 # Heavy media, video builds & libraries (keep Git lean for code, scripts & analytics)
 Xuất Video/
 _LIBRARY/

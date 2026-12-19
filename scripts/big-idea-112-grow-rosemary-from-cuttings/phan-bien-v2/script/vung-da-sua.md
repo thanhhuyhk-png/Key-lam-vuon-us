@@ -1,0 +1,9 @@
+# Vùng đã sửa sau Phản biện Vòng 1 (D1–D13)
+
+1. **Hook & mở M1 (D1):** Đổi câu 1 thành câu hỏi/loop mở trong 10s đầu (`Why's that fresh rosemary sprig you dropped into water turning black and mushy at the base?`); đưa exact `grow rosemary from cuttings` + `stem rot` vào 60s đầu; thêm hedge `give or take` cho `$3`; thêm `often` trước `grows weaker roots`; đổi `half your odds` → `makes or breaks your cutting`.
+2. **Fix 1 trình tự & vệ sinh (D2, D12):** Đảo bước ngâm chậu `10%` bleach (`1:9`, 10 phút, rửa sạch, thông thoáng) & lau kéo cồn LÊN TRƯỚC bước cắt cành; bỏ `for compact indoor bushes`; thêm caveat CR4 cho cành siêu thị kho lạnh; neo rõ `rosemary` chống T1.
+3. **Fix 2 UF/IFAS + `COMMENT_Q` + Loop #2 (D3, D5):** Sửa UF/IFAS đúng nguyên văn `C17` (bỏ `basil or mint`); dời `COMMENT_Q` lên `@3:33` (trong khung `2:30–4:00` L22); tách Loop #2 ra khỏi Hook sang cuối đoạn oxy (đóng sau `25s`).
+4. **Fix 2 Bột kích rễ / Mật ong & Perlite (D4, D9, D10):** Sửa `raw honey` → `kitchen honey`, `plant auxin` → `synthetic auxin`, `one controlled trial`, `misted perlite-and-vermiculite mix`; bỏ 4 tên trường đọc ngoài `CITE_ZONE` (L14); đảo trình tự chọn chậu sâu `≥2"` → đổ perlite/`50:50` → cắm 6 cành; bỏ `forming callus tissue`.
+5. **Fix 3 & Fix 4 (D6, D7, D10, D11, D12):** Bổ sung `6.5` vào `allowed-numbers.json`; bỏ `tangle and snap` ngoài Ledger; xóa `pebble saucer with water` ngoài Ledger; nén 5 tên trường/8s ở đoạn Zone 8 → `Four major extensions — we've put them on screen`; mở rộng cảnh báo trồng chậu dưới Zone 8 cho cả cây hương thảo thường lẫn hộp siêu thị.
+6. **Kết bài (D8):** Xóa câu overclaim `for seasons ahead` và chữ `fifty` chưa cấp; rút câu gọi lại `ACTION_TIP` gọn 1 câu trước `ENDING_FROM` (`41` từ / `15s` ≤ `20s`, L23).
+7. **Đóng gói Thumbnail PA1 & PA2 (D13):** Sửa bên ✅ của PA1 (`MUSHY BASE? ❌` / `CLEAN ROOTS`) và PA2 (`$3 STORE PACK` / `STRONG ROOTS`) sang cốc perlite ẩm lộ rễ trắng + thêm khoanh đỏ & mũi tên.

@@ -1,0 +1,1671 @@
+{
+ "topics": {
+  "jars": [
+   "107-01",
+   "107-07",
+   "107-08",
+   "107-26",
+   "107-76"
+  ],
+  "clean": [
+   "107-03",
+   "107-12",
+   "107-15",
+   "107-18",
+   "107-74",
+   "107-75"
+  ],
+  "light": [
+   "107-05"
+  ],
+  "window": [
+   "107-06",
+   "107-19",
+   "107-22",
+   "107-23"
+  ],
+  "rot": [
+   "107-09"
+  ],
+  "bugs": [
+   "107-10"
+  ],
+  "pour": [
+   "107-11",
+   "107-17",
+   "107-38",
+   "107-39"
+  ],
+  "algae": [
+   "107-13",
+   "107-14"
+  ],
+  "pets": [
+   "107-25",
+   "107-57",
+   "107-68"
+  ],
+  "aglao": [
+   "107-27",
+   "107-29",
+   "107-31",
+   "107-32",
+   "107-33"
+  ],
+  "soil": [
+   "107-28"
+  ],
+  "bamboo": [
+   "107-34",
+   "107-35",
+   "107-36",
+   "107-37",
+   "107-41"
+  ],
+  "pothos": [
+   "107-42",
+   "107-43",
+   "107-44",
+   "107-46",
+   "107-47"
+  ],
+  "vines": [
+   "107-48"
+  ],
+  "philo": [
+   "107-49",
+   "107-50",
+   "107-51"
+  ],
+  "syng": [
+   "107-52",
+   "107-53",
+   "107-54"
+  ],
+  "roots": [
+   "107-55",
+   "107-62"
+  ],
+  "spider": [
+   "107-58",
+   "107-59",
+   "107-60"
+  ],
+  "fert": [
+   "107-63",
+   "107-69",
+   "107-70",
+   "107-73"
+  ],
+  "lily": [
+   "107-64",
+   "107-65",
+   "107-67"
+  ]
+ },
+ "topic_fallback": {
+  "jars": [
+   "pothos",
+   "clean",
+   "window"
+  ],
+  "clean": [
+   "pour",
+   "jars",
+   "roots"
+  ],
+  "pour": [
+   "clean",
+   "jars"
+  ],
+  "rot": [
+   "jars",
+   "algae",
+   "roots"
+  ],
+  "bugs": [
+   "rot",
+   "clean",
+   "jars"
+  ],
+  "algae": [
+   "jars",
+   "clean"
+  ],
+  "light": [
+   "window",
+   "jars"
+  ],
+  "window": [
+   "jars",
+   "light"
+  ],
+  "pets": [
+   "window",
+   "jars"
+  ],
+  "aglao": [
+   "jars",
+   "pothos",
+   "vines"
+  ],
+  "soil": [
+   "roots",
+   "lily",
+   "jars"
+  ],
+  "bamboo": [
+   "jars",
+   "clean",
+   "pour"
+  ],
+  "pothos": [
+   "vines",
+   "jars",
+   "philo"
+  ],
+  "vines": [
+   "pothos",
+   "philo",
+   "syng"
+  ],
+  "philo": [
+   "pothos",
+   "vines",
+   "jars"
+  ],
+  "syng": [
+   "vines",
+   "pothos",
+   "roots"
+  ],
+  "roots": [
+   "clean",
+   "jars",
+   "pothos"
+  ],
+  "spider": [
+   "roots",
+   "jars",
+   "window"
+  ],
+  "lily": [
+   "jars",
+   "roots",
+   "window"
+  ],
+  "fert": [
+   "clean",
+   "pour",
+   "roots",
+   "jars"
+  ]
+ },
+ "topic_last": [
+  "jars",
+  "pothos",
+  "clean",
+  "window"
+ ],
+ "video": "big-idea-107-low-light-plants-in-water",
+ "script": "script.md",
+ "wpm": 148.1,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "style": "Photorealistic American home-garden documentary. Midwest American apartment and farmhouse kitchen: butcher-block counter, white porcelain sink, tall paned window with soft indirect daylight, white shiplap wall, clear glass mason jars. When hands appear: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring. Full-frame cinema camera look, natural color science, true-to-life greens, clean whites, soft lifted shadows, slow steady camera.",
+ "negative": "text, captions, letters, numbers, watermark, logo, brand labels, faces, heads, reflections of faces, full body, plastic fake plants, neon oversaturated green, teal and orange grade, fisheye, shallow f/1.4 blur, extra fingers, deformed hands, fast motion, time-lapse growth, European outlets, metric labels, pets chewing plants",
+ "rules": {
+  "max_uses_per_clip": 3,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (video AI) + S (Pexels/Pixabay real stock phụ hoạ) — hybrid chuẩn bible mục 7.1",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (148.1 wpm · 785.3s)",
+  "an_toan": "không để chó mèo cạnh 6 cây độc; không bịa rễ mọc time-lapse; mọi cảnh AI có kết quả minh hoạ → khai Altered Content (L34)"
+ },
+ "scenes": [
+  {
+   "id": "107-01",
+   "t": "V",
+   "a": "Want seven low-light indoor plants in water with no soil,",
+   "show": "hàng lọ thủy tinh trong trồng cành xanh rễ trắng sạch trên bậu cửa sổ dịu nắng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A tidy row of clear glass mason jars holding lush dark-green houseplants rooted in crystal-clear water with crisp white roots, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "jars",
+   "claim": "C08",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-01.mp4",
+    "107-01-2.mp4"
+   ]
+  },
+  {
+   "id": "107-02",
+   "t": "G",
+   "a": "In warm water, mosquitoes can go from egg to adult in one week or less,",
+   "show": "thẻ bằng chứng L6: chu kỳ muỗi ≤ 1 tuần",
+   "card": {
+    "kind": "notice",
+    "title": "IN WARM WATER",
+    "big": "7 DAYS OR LESS",
+    "small": "mosquito egg to adult · UC IPM"
+   },
+   "claim": "C01",
+   "hold": 4.8,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-03",
+   "t": "V",
+   "a": "So here's your first move tonight. Strip every leaf below the waterline,",
+   "show": "tay tuốt sạch lá xanh ở đoạn dưới thân cành trước khi cắm vào lọ nước",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently pinching and stripping lower green leaves off a leafy cutting stem so the lower stem is completely bare before placing it in a clear glass mason jar, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "clean",
+   "claim": "C05",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "STRIP SUBMERGED LEAVES",
+   "foley": [
+    "snap"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-03.mp4"
+   ]
+  },
+  {
+   "id": "107-04",
+   "t": "G",
+   "a": "then dump and scrub that jar twice a week while cuttings root",
+   "show": "thẻ lịch rửa bình chuẩn D1: 2 lần/tuần lúc ra rễ → 7 ngày khi ổn định",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "WHILE ROOTING",
+      "2X / WEEK"
+     ],
+     [
+      "ONCE ROOTED",
+      "EVERY 7 DAYS"
+     ]
+    ]
+   },
+   "claim": "C04 C06",
+   "hold": 5.8,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-05",
+   "t": "V",
+   "a": "Now, you'll hear people promise a pitch-dark room with zero light works for water plants",
+   "show": "góc phòng tối thiếu sáng đặt lọ cây cạnh khe cửa sổ mờ xa",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A dim American apartment corner far from a small window, a single glass jar with a drooping green cutting resting on a wooden side table in low shadow. 35mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "light",
+   "claim": "C10",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-05.mp4",
+    "107-05-2.mp4"
+   ]
+  },
+  {
+   "id": "107-06",
+   "t": "S",
+   "a": "Right ahead, we'll walk through the quick window check",
+   "show": "cửa sổ căn hộ ánh sáng dịu rọi vào phòng đặt cây cảnh",
+   "q": [
+    "indoor plants apartment window soft light",
+    "houseplants window indirect sunlight"
+   ],
+   "alt": "107-05",
+   "topic": "window",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-07",
+   "t": "V",
+   "a": "First, let's compare two jars in the same apartment.",
+   "show": "hai lọ thủy tinh đặt cạnh nhau: trái đục có lá ngập nước, phải trong sạch thân trơn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Side-by-side comparison of two clear glass mason jars on a wooden table on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind: left jar has hazy greenish-cloudy water with two submerged leaves resting under the surface; right jar has crystal-clear water with bare clean green stems and bright white roots. 50mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "jars",
+   "claim": "C03 C05",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "foley": [
+    "glass"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-07.mp4",
+    "107-07-2.mp4"
+   ]
+  },
+  {
+   "id": "107-08",
+   "t": "V",
+   "a": "Jar two's got bare stems, fresh water twice a week while cuttings root,",
+   "show": "cận cảnh lọ sạch thân đã tuốt lá ngập, rễ trắng khỏe trong nước trong vắt",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up of a crystal-clear glass jar holding bare green plant stems and crisp bright white roots suspended in clean sparkling water, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "jars",
+   "claim": "C04 C06",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-08.mp4",
+    "107-08-2.mp4"
+   ]
+  },
+  {
+   "id": "107-09",
+   "t": "V",
+   "a": "Here's why jar one turns sour so fast.",
+   "show": "cận cảnh lọ nước đục có lá ngập đang mềm nhũn làm vẩn đục nước",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up of a clear glass jar filled with murky cloudy water and a soggy submerged green leaf decaying beneath the waterline around pale stems, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "rot",
+   "claim": "C03 C05",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-09.mp4",
+    "107-09-2.mp4",
+    "107-09-3.mp4"
+   ]
+  },
+  {
+   "id": "107-10",
+   "t": "V",
+   "a": "Worse yet, mosquitoes don't just lay eggs on the water",
+   "show": "cận cảnh thành thủy tinh bên trong lọ ngay sát mép nước đọng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up focused tightly on the inner glass wall of a water jar right at and slightly above the waterline where water mineral rings cling to the glass, soft daylight. 100mm macro lens, f/8, slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "bugs",
+   "claim": "C02",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "UC IPM Pest Notes · #7451",
+   "num_ok": true,
+   "amb": "kitchen_winter",
+   "files": [
+    "107-10.mp4",
+    "107-10-2.mp4"
+   ]
+  },
+  {
+   "id": "107-11",
+   "t": "S",
+   "a": "Top that jar off, and you've just flooded those eggs.",
+   "show": "rót thêm nước vào cốc thủy tinh chứa cây",
+   "q": [
+    "pouring water glass jar plant",
+    "pouring clean water glass closeup"
+   ],
+   "alt": "107-13",
+   "topic": "pour",
+   "claim": "C01 C02",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-12",
+   "t": "V",
+   "a": "That's why dumping alone isn't enough. You've gotta wipe those glass walls",
+   "show": "tay cầm khăn mềm lau sạch thành trong lọ thủy tinh dưới vòi nước ấm tại bồn sứ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring wiping the inside glass walls of an empty mason jar with a clean soft cloth under gently running warm water over a white porcelain farmhouse sink, soft window light. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "clean",
+   "claim": "C02 C06",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour",
+    "glass"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-12.mp4",
+    "107-12-2.mp4"
+   ]
+  },
+  {
+   "id": "107-13",
+   "t": "V",
+   "a": "What about green algae? Algae need light hitting the water.",
+   "show": "lọ thủy tinh trong có lớp rêu xanh mỏng bám thành khi bị nắng chiếu trực tiếp",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up of a clear glass jar sitting in a bright sunbeam with faint green algae film clinging to the sunlit side of the glass wall, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "algae",
+   "claim": "C14 C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-13.mp4",
+    "107-13-2.mp4"
+   ]
+  },
+  {
+   "id": "107-14",
+   "t": "V",
+   "a": "or slip a clear jar inside a ceramic mug so the leaves get light",
+   "show": "tay đặt gọn lọ thủy tinh trồng cây vào trong cốc gốm màu kem để che sáng phần rễ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly lowering a small clear glass jar holding a leafy green cutting down inside an opaque cream stoneware ceramic mug so the green leaves emerge above the rim while the water and roots sit shaded inside, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "algae",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "glass"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-14.mp4"
+   ]
+  },
+  {
+   "id": "107-15",
+   "t": "V",
+   "a": "Want extra backup? A small chunk of horticultural charcoal",
+   "show": "tay thả một mẩu nhỏ than hoạt tính làm vườn vào đáy bình thủy tinh sạch",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a small matte black chunk of horticultural charcoal into the bottom of a clear glass jar before adding water, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "clean",
+   "claim": "C07",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "glass"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-15.mp4",
+    "107-15-2.mp4"
+   ]
+  },
+  {
+   "id": "107-16",
+   "t": "G",
+   "a": "Here's where the water-change advice splits.",
+   "show": "bảng đối chiếu bất đồng D1: lịch thay nước giữa các nguồn đại học",
+   "card": {
+    "kind": "table",
+    "title": "WATER CHANGE: SOURCES SPLIT",
+    "rows": [
+     [
+      "UMD EXT.",
+      "2X / WEEK WHILE ROOTING"
+     ],
+     [
+      "CLEMSON / UVM",
+      "EVERY 7 DAYS"
+     ],
+     [
+      "POTHOS GUIDES",
+      "2-3 WEEKS (STALE RISK)"
+     ],
+     [
+      "WARM HOUSE RULE",
+      "2X ROOTING -> 7 DAYS"
+     ]
+    ]
+   },
+   "claim": "C01 C04 C06 C17",
+   "hold": 15.0,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-17",
+   "t": "S",
+   "a": "Meanwhile, plenty of pothos guides say every two or three weeks,",
+   "show": "cành trầu bà xanh trong lọ thủy tinh trên bàn bếp",
+   "q": [
+    "pothos plant glass jar water",
+    "plant propagation glass jar kitchen"
+   ],
+   "alt": "107-08",
+   "topic": "pour",
+   "claim": "C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-18",
+   "t": "S",
+   "a": "Put it together for a warm house, and it's plain:",
+   "show": "rót nước mới sạch vào lọ thủy tinh cắm cành xanh sáng Chủ Nhật",
+   "q": [
+    "pouring fresh water plant jar",
+    "hands rinsing glass jar kitchen sink"
+   ],
+   "alt": "107-12",
+   "topic": "clean",
+   "claim": "C04 C06",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-19",
+   "t": "S",
+   "a": "Now for that free window check, since viewers in apartments without direct sun",
+   "show": "căn hộ ánh sáng dịu từ cửa sổ hướng Bắc không có nắng gắt",
+   "q": [
+    "cozy apartment room natural window light",
+    "bright living room window indirect light"
+   ],
+   "alt": "107-05",
+   "topic": "window",
+   "claim": "C08 C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-20",
+   "t": "G",
+   "a": "Low light indoors runs twenty-five to one hundred foot-candles,",
+   "show": "thẻ giải nghĩa Low Light 25–100 fc & ngưỡng < 50 fc",
+   "card": {
+    "kind": "two",
+    "items": [
+     [
+      "LOW LIGHT RANGE",
+      "25-100 FC"
+     ],
+     [
+      "DARK CLOSET",
+      "UNDER 50 FC"
+     ]
+    ]
+   },
+   "claim": "C08 C10",
+   "hold": 6.5,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-21",
+   "t": "G",
+   "a": "You don't need a meter to find it. Stand a few feet from a north window,",
+   "show": "bảng quy đổi cửa sổ miễn phí Illinois Extension (ACTION_TIP)",
+   "card": {
+    "kind": "table",
+    "title": "FREE WINDOW LIGHT CHECK",
+    "rows": [
+     [
+      "NORTH WINDOW",
+      "A FEW FEET AWAY"
+     ],
+     [
+      "EAST / WEST",
+      "3 TO 10 FEET AWAY"
+     ],
+     [
+      "SOUTH WINDOW",
+      "15 TO 20 FEET AWAY"
+     ],
+     [
+      "NO WINDOW",
+      "ROOM LIGHTS ON STEADY"
+     ]
+    ]
+   },
+   "claim": "C08 C09",
+   "hold": 14.5,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-22",
+   "t": "S",
+   "a": "No window in that hallway or bathroom?",
+   "show": "hành lang hoặc phòng trong nhà bật đèn bàn sáng dịu có cây xanh nhỏ",
+   "q": [
+    "indoor lamp warm light desk plant",
+    "apartment hallway interior lamp light"
+   ],
+   "alt": "107-05",
+   "topic": "window",
+   "claim": "C08",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-23",
+   "t": "S",
+   "a": "Before we get to plant one, which room in your home has the lowest light",
+   "show": "góc phòng ngủ hướng Bắc và kệ sách căn hộ ánh sáng dịu",
+   "q": [
+    "bedroom window soft light houseplants",
+    "cozy apartment shelf indoor plants"
+   ],
+   "alt": "107-05",
+   "topic": "window",
+   "claim": "C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "WHICH ROOM IS DIMMEST?",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-24",
+   "t": "G",
+   "a": "And fair warning before you pick a plant. You'll see videos claiming every low-light water plant's",
+   "show": "thẻ cảnh báo thú cưng ASPCA ở phút 4–6 (đè vùng rơi L5): 6/7 độc vs 1 an toàn",
+   "card": {
+    "kind": "vs",
+    "left": "6 OF 7 HARM PETS",
+    "right": "ONLY 1 ASPCA SAFE",
+    "mid": "VS"
+   },
+   "claim": "C23 C24 C25",
+   "hold": 9.0,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-25",
+   "t": "S",
+   "a": "Six of these seven popular water plants can harm cats and dogs",
+   "show": "mèo và chó nằm yên trong phòng khách Mỹ, không có cây độc cạnh thú cưng",
+   "q": [
+    "cat resting sofa living room window",
+    "dog resting rug cozy home"
+   ],
+   "alt": "107-65",
+   "topic": "pets",
+   "claim": "C23 C24",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-26",
+   "t": "S",
+   "a": "Let's start with three tough low-light picks",
+   "show": "3 bình thủy tinh trồng cây xanh bóng trên bàn gỗ gần cửa sổ",
+   "q": [
+    "indoor houseplants glass vases table",
+    "green foliage houseplants shelf"
+   ],
+   "alt": "107-01",
+   "topic": "jars",
+   "claim": "C13 C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-27",
+   "t": "V",
+   "a": "Plant number one's Chinese Evergreen, or Aglaonema.",
+   "show": "cây vạn niên thanh lá xanh đậm Aglaonema trong bình nước sạch",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a solid dark-green Chinese Evergreen (Aglaonema) stem cutting with glossy deep-green oval-lanceolate leaves and pale-green stalks, no white speckles growing in a clear glass vase of clean water with visible white roots, on a warm wooden shelf in a softly lit American apartment living room several feet from a north-facing paned window, gentle natural indirect daylight. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "aglao",
+   "claim": "C11",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "#1 CHINESE EVERGREEN",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-27.mp4"
+   ]
+  },
+  {
+   "id": "107-28",
+   "t": "S",
+   "a": "If you've lost one to soggy potting mix",
+   "show": "chậu đất ẩm sũng nước đối chiếu rễ sạch trong bình nước",
+   "q": [
+    "overwatered houseplant wet soil pot",
+    "potting soil wet plant roots"
+   ],
+   "alt": "107-09",
+   "topic": "soil",
+   "claim": "C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-29",
+   "t": "V",
+   "a": "You'll see the roots plainly. Stick to solid dark-green leaves over bright speckled ones.",
+   "show": "đối chiếu cành Aglaonema lá xanh đậm đặt cạnh cành lá đốm sáng trên bàn",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Side-by-side view of two Chinese Evergreen (Aglaonema) stems on a wooden counter on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind: left stem has solid deep dark-green glossy leaves; right stem has bright white-speckled variegated leaves. 50mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "aglao",
+   "claim": "C11",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-29.mp4"
+   ]
+  },
+  {
+   "id": "107-30",
+   "t": "G",
+   "a": "Plain green Chinese Evergreen's fine in low light at twenty-five to seventy-five foot-candles,",
+   "show": "thẻ so sánh mức sáng Aglaonema lá xanh đậm vs lá đốm (phút 4–6, L5)",
+   "card": {
+    "kind": "vs",
+    "left": "DARK GREEN 25-75 FC",
+    "right": "SPECKLED 75-150 FC",
+    "mid": "VS"
+   },
+   "claim": "C11",
+   "hold": 7.5,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-31",
+   "t": "V",
+   "a": "It'll even take deep shade — under two hours to zero direct sun.",
+   "show": "cành Aglaonema lá xanh đậm đặt ở góc phòng bóng râm sâu",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a solid dark-green Chinese Evergreen (Aglaonema) stem cutting with glossy deep-green oval-lanceolate leaves and pale-green stalks, no white speckles standing calmly in a glass jar on a shaded wooden console table in deep indirect indoor shade far from direct sun. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "aglao",
+   "claim": "C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-31.mp4"
+   ]
+  },
+  {
+   "id": "107-32",
+   "t": "V",
+   "a": "Take a stem cutting, strip any leaves below the waterline, and don't use cold tap water.",
+   "show": "tay tuốt lá dưới cành Aglaonema rồi cắm vào lọ nước ở nhiệt độ phòng",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring placing a freshly stripped stem of a solid dark-green Chinese Evergreen (Aglaonema) stem cutting with glossy deep-green oval-lanceolate leaves and pale-green stalks, no white speckles into a clear glass jar of room-temperature water so zero leaves touch the water, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "aglao",
+   "claim": "C05 C12",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "glass",
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-32.mp4",
+    "107-32-2.mp4"
+   ]
+  },
+  {
+   "id": "107-33",
+   "t": "V",
+   "a": "Keep it up high, though — it's harmful to cats and dogs if chewed.",
+   "show": "bình Aglaonema đặt trên kệ tường cao thoáng ngoài tầm thú cưng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a solid dark-green Chinese Evergreen (Aglaonema) stem cutting with glossy deep-green oval-lanceolate leaves and pale-green stalks, no white speckles in a clear glass vase placed safely high up on a tall wooden wall shelf in an American living room, well above floor level. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "aglao",
+   "claim": "C23",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "KEEP HIGH · ASPCA",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-33.mp4"
+   ]
+  },
+  {
+   "id": "107-34",
+   "t": "V",
+   "a": "Plant number two's Lucky Bamboo, and it isn't bamboo at all — it's a dracaena.",
+   "show": "bình trúc phát tài Lucky Bamboo xanh bóng đặt trong sỏi sạch và nước trong",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. green segmented Lucky Bamboo (Dracaena sanderiana) cane stalks with arching slender dark-green strap leaves standing upright in smooth clean river pebbles inside a clear glass vase, on a warm wooden shelf in a softly lit American apartment living room several feet from a north-facing paned window, gentle natural indirect daylight. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "bamboo",
+   "claim": "C13 C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "#2 LUCKY BAMBOO",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-34.mp4",
+    "107-34-2.mp4"
+   ]
+  },
+  {
+   "id": "107-35",
+   "t": "V",
+   "a": "Set the stalks in a vase with clean pebbles to hold 'em upright,",
+   "show": "tay xếp sỏi sạch giữ đứng thân Lucky Bamboo và rót nước ngập rễ + 1 inch thân",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently arranging smooth river pebbles around the base of green segmented Lucky Bamboo (Dracaena sanderiana) cane stalks with arching slender dark-green strap leaves standing upright in smooth clean river pebbles inside a clear glass vase, clear water covering the roots plus one inch of green cane stem, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "bamboo",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "glass",
+    "pour"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-35.mp4"
+   ]
+  },
+  {
+   "id": "107-36",
+   "t": "S",
+   "a": "A north or east room out of direct sun's just right.",
+   "show": "trúc phát tài đặt bên cửa sổ hướng Đông sáng dịu không nắng gắt",
+   "q": [
+    "lucky bamboo vase window indoor",
+    "green bamboo plant glass vase table"
+   ],
+   "alt": "107-34",
+   "topic": "bamboo",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-37",
+   "t": "V",
+   "a": "Now watch your tap water. Chlorine or fluoride causes brown leaf tips",
+   "show": "cận cảnh đầu lá trúc phát tài bị cháy nâu khô do fluor trong nước máy",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up of slender green Lucky Bamboo (Dracaena sanderiana) leaves showing crisp brown dried tips from fluoride tap-water burn, soft daylight. 100mm macro lens, f/8, slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "bamboo",
+   "claim": "C15",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "FLUORIDE TIP BURN",
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-37.mp4",
+    "107-37-2.mp4"
+   ]
+  },
+  {
+   "id": "107-38",
+   "t": "S",
+   "a": "Filtered water or rainwater skips that mess.",
+   "show": "rót nước lọc trong từ bình lọc vào cốc thủy tinh",
+   "q": [
+    "pouring filtered water glass pitcher",
+    "clean water pouring glass jar closeup"
+   ],
+   "alt": "107-35",
+   "topic": "pour",
+   "claim": "C15 C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-39",
+   "t": "V",
+   "a": "In a pinch, let tap water sit twenty-four hours so chlorine evaporates,",
+   "show": "bình thủy tinh nước để lắng 24 giờ trên bàn bếp, tay rót nhẹ giữ lại 1–2 inch đáy",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring slowly pouring water from an open glass pitcher into a plant vase while stopping before the bottom two inches of settled water, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pour",
+   "claim": "C16",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "SIT 24 HRS · SKIP BOTTOM 1-2 IN",
+   "num_ok": true,
+   "foley": [
+    "pour"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-39.mp4",
+    "107-39-2.mp4"
+   ]
+  },
+  {
+   "id": "107-40",
+   "t": "G",
+   "a": "Here's the first surprise on that pet-safety check.",
+   "show": "thẻ đính chính YMYL Lucky Bamboo: ĐỘC với chó mèo & kích ứng da (ASPCA + Clemson)",
+   "card": {
+    "kind": "notice",
+    "title": "LUCKY BAMBOO CORRECTION",
+    "big": "NOT PET-SAFE",
+    "small": "ASPCA + Clemson: harms pets & skin sap"
+   },
+   "claim": "C24",
+   "hold": 7.5,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-41",
+   "t": "V",
+   "a": "Both the ASPCA and Clemson Extension warn it can harm cats and dogs,",
+   "show": "bình Lucky Bamboo đặt trên kệ cao sát trần cách xa sàn nhà",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. green segmented Lucky Bamboo (Dracaena sanderiana) cane stalks with arching slender dark-green strap leaves standing upright in smooth clean river pebbles inside a clear glass vase resting high on an upper wooden bookshelf well out of reach of pets, soft indirect window light. 35mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "bamboo",
+   "claim": "C24",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-41.mp4",
+    "107-41-2.mp4"
+   ]
+  },
+  {
+   "id": "107-42",
+   "t": "V",
+   "a": "Plant number three's the workhorse: Pothos.",
+   "show": "cành trầu bà xanh đậm Jade Pothos rễ trắng khỏe trong lọ thủy tinh",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a solid deep-green Jade Pothos (Epipremnum aureum) vine cutting with waxy heart-shaped dark green leaves and tiny brown root nodes along the green stem thriving in a clear glass mason jar of clean water with long white roots, on a warm wooden shelf in a softly lit American apartment living room several feet from a north-facing paned window, gentle natural indirect daylight. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pothos",
+   "claim": "C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "#3 JADE POTHOS",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-42.mp4"
+   ]
+  },
+  {
+   "id": "107-43",
+   "t": "V",
+   "a": "Take a vine cutting three to five inches long with at least one node",
+   "show": "cận cảnh macro đốt rễ màu nâu nhỏ trên thân cành trầu bà, tay cắt bằng kéo sạch",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Macro close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring using clean small pruning snips to cut a four-inch section of a solid deep-green Jade Pothos (Epipremnum aureum) vine cutting with waxy heart-shaped dark green leaves and tiny brown root nodes along the green stem just below a clearly visible brown root node bump on the green stem, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pothos",
+   "claim": "C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "3-5 INCHES · AT LEAST 1 NODE",
+   "num_ok": true,
+   "foley": [
+    "scissors_table"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-43.mp4",
+    "107-43-2.mp4"
+   ]
+  },
+  {
+   "id": "107-44",
+   "t": "S",
+   "a": "With a clean jar and light feeding later, folks have kept pothos going in water for three years",
+   "show": "dây trầu bà xanh mượt sống lâu năm trong bình thủy tinh trên kệ",
+   "q": [
+    "pothos plant water propagation jar",
+    "trailing pothos houseplant indoor shelf"
+   ],
+   "alt": "107-42",
+   "topic": "pothos",
+   "claim": "C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-45",
+   "t": "G",
+   "a": "Here's where university light charts don't even agree on one label.",
+   "show": "bảng đối chiếu bất đồng D2: ánh sáng Pothos (MSState/Arkansas Low vs Illinois Medium)",
+   "card": {
+    "kind": "vs",
+    "left": "MSSTATE / ARK: LOW 25-75 FC",
+    "right": "ILLINOIS: MEDIUM LIGHT",
+    "mid": "VS"
+   },
+   "claim": "C11 C17",
+   "hold": 8.5,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-46",
+   "t": "V",
+   "a": "Why the split? It'll hang on in dim corners, just slower, and speckled leaves fade.",
+   "show": "đối chiếu cành Jade Pothos xanh đậm giữ dáng gọn vs lá đốm vàng nhạt màu trong góc tối",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Close-up side-by-side of two pothos cuttings in glass jars on a wooden shelf in soft indirect shade: left is solid deep dark-green Jade Pothos looking compact and lush; right has pale faded variegated leaves stretching slightly. 50mm lens, f/5.6, slow lateral slide. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "pothos",
+   "claim": "C11 C17",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-46.mp4",
+    "107-46-2.mp4"
+   ]
+  },
+  {
+   "id": "107-47",
+   "t": "S",
+   "a": "Same pet rule: it's harmful to cats and dogs if chewed, so hang it high.",
+   "show": "giỏ/bình trầu bà treo cao cạnh cửa sổ tránh tầm thú cưng",
+   "q": [
+    "hanging pothos plant window high",
+    "hanging indoor vine plant home"
+   ],
+   "alt": "107-42",
+   "topic": "pothos",
+   "claim": "C23",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "HANG HIGH · ASPCA",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-48",
+   "t": "S",
+   "a": "Next up are two compact vines that root easily in plain water",
+   "show": "hai bình nhỏ trồng dây leo xanh gọn gàng trên kệ gỗ góc dịu nắng",
+   "q": [
+    "small glass jars plant cuttings shelf",
+    "houseplant cuttings rooting water glass"
+   ],
+   "alt": "107-49",
+   "topic": "vines",
+   "claim": "C18 C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-49",
+   "t": "V",
+   "a": "Plant number four's Heartleaf Philodendron — a trailing vine that hangs on down to twenty-five foot-candles,",
+   "show": "dây trầu bà tim Heartleaf Philodendron lá hình tim xanh đậm trong bình nước bên cửa hướng Bắc",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a Heartleaf Philodendron (Philodendron hederaceum) trailing vine with satiny dark-green pointed heart-shaped leaves and slender petioles rooted in a clear glass jar on a wooden sideboard near a north-facing window with soft overcast daylight. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "philo",
+   "claim": "C08 C18",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "#4 HEARTLEAF PHILODENDRON",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-49.mp4",
+    "107-49-2.mp4"
+   ]
+  },
+  {
+   "id": "107-50",
+   "t": "V",
+   "a": "Snip a three- to five-inch stem with at least one node, strip lower leaves cleanly,",
+   "show": "tay tuốt sạch lá dưới đốt cành Heartleaf Philodendron và cắm vào lọ nước trong phòng ấm 70 độ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring stripping the bottom leaf off a four-inch cutting of a Heartleaf Philodendron (Philodendron hederaceum) trailing vine with satiny dark-green pointed heart-shaped leaves and slender petioles to expose the clean node, then setting it into a clear glass jar of clean water, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "philo",
+   "claim": "C05 C18",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "ROOM NEAR 70°F",
+   "num_ok": true,
+   "foley": [
+    "snap",
+    "glass"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-50.mp4",
+    "107-50-2.mp4"
+   ]
+  },
+  {
+   "id": "107-51",
+   "t": "S",
+   "a": "And it's harmful to pets if chewed too, so keep it out of reach.",
+   "show": "cây dây leo đặt trên kệ tường cao trong phòng khách sáng dịu",
+   "q": [
+    "green trailing plant high wall shelf",
+    "philodendron houseplant indoor shelf"
+   ],
+   "alt": "107-49",
+   "topic": "philo",
+   "claim": "C23",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-52",
+   "t": "V",
+   "a": "Plant number five's a new pick we didn't cover in our first water video: Arrowhead Vine, or Syngonium.",
+   "show": "cành tróc bạc Arrowhead Vine (Syngonium) lá hình mũi tên xanh đậm trong bình nước sạch",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. an Arrowhead Vine (Syngonium podophyllum) stem with dark-green arrow-shaped sagittate leaves with pointed basal lobes growing in a clear glass mason jar with clean water and crisp white roots, on a warm wooden shelf in a softly lit American apartment living room several feet from a north-facing paned window, gentle natural indirect daylight. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "syng",
+   "claim": "C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "#5 ARROWHEAD VINE",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-52.mp4"
+   ]
+  },
+  {
+   "id": "107-53",
+   "t": "V",
+   "a": "Just like pothos and philodendron, snip a three- to five-inch stem with one node",
+   "show": "tay cắt đoạn thân Arrowhead Vine 3–5 inch có một đốt và cắm vào nước sạch",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a four-inch stem cutting of an Arrowhead Vine (Syngonium podophyllum) stem with dark-green arrow-shaped sagittate leaves with pointed basal lobes showing a distinct stem node and lowering it into a clear glass jar of clean water, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "syng",
+   "claim": "C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "scissors_table",
+    "glass"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-53.mp4",
+    "107-53-2.mp4"
+   ]
+  },
+  {
+   "id": "107-54",
+   "t": "V",
+   "a": "Pick dark-green types for dappled or partial shade — harsh sun bleaches the leaves.",
+   "show": "cây Arrowhead Vine lá xanh đậm khỏe mạnh trong bóng râm dịu cạnh rèm cửa",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. an Arrowhead Vine (Syngonium podophyllum) stem with dark-green arrow-shaped sagittate leaves with pointed basal lobes in a glass jar resting in gentle dappled shade behind sheer curtains on a wooden side table, rich dark-green foliage protected from harsh direct sun. 50mm lens, f/4, slow lateral slide. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "syng",
+   "claim": "C19",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-54.mp4"
+   ]
+  },
+  {
+   "id": "107-55",
+   "t": "V",
+   "a": "Every Sunday when you scrub the jar, check the roots. Firm white roots mean you're set;",
+   "show": "cận cảnh macro tay kiểm tra rễ trắng khỏe và dùng kéo tỉa bỏ một sợi rễ nâu mềm",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Macro close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding up a freshly rinsed plant stem with mostly crisp firm white roots and snipping away one single soft brown mushy root strand with small clean scissors over a white towel, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "roots",
+   "claim": "C03",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "KEEP WHITE · SNIP MUSHY BROWN",
+   "foley": [
+    "scissors_table"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-55.mp4",
+    "107-55-2.mp4",
+    "107-55-3.mp4"
+   ]
+  },
+  {
+   "id": "107-56",
+   "t": "G",
+   "a": "Now let's settle that pet-safety question once and for all",
+   "show": "thẻ YMYL tổng kết thú cưng + hướng dẫn gọi bác sĩ thú y / ASPCA Poison Control",
+   "card": {
+    "kind": "notice",
+    "title": "PET SAFETY · ASPCA",
+    "big": "1 SAFE · 6 TOXIC",
+    "small": "if chewed: call vet or ASPCA Poison Control"
+   },
+   "claim": "C23 C24 C25",
+   "hold": 9.0,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-57",
+   "t": "S",
+   "a": "Six of these seven plants can cause mouth pain or vomiting in pets",
+   "show": "mèo con và chó gia đình nằm chơi an toàn trên thảm phòng khách không gần cây độc",
+   "q": [
+    "kitten relaxing sofa sunlight home",
+    "cat and dog resting cozy living room"
+   ],
+   "alt": "107-26",
+   "topic": "pets",
+   "claim": "C23 C24",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "lock": "REAL",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-58",
+   "t": "V",
+   "a": "Only plant number six's on the ASPCA safe list for cats and dogs: the Spider Plant",
+   "show": "cây dây nhện Spider Plant sọc xanh trắng khỏe mạnh trên bàn gần cửa sổ dịu nắng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A healthy full Spider Plant (Chlorophytum comosum) with arching green-and-white striped ribbon leaves and dangling baby spiderettes, set in a bright indirect window spot, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "spider",
+   "claim": "C25",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "#6 SPIDER PLANT · ASPCA SAFE",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-58.mp4",
+    "107-58-2.mp4"
+   ]
+  },
+  {
+   "id": "107-59",
+   "t": "V",
+   "a": "Snip a dangling baby with tiny root nubs at its base, and rest just the bottom in clean water",
+   "show": "cận cảnh macro cây con Spider Plant có mầm rễ nhỏ ở gốc đặt chạm nhẹ mặt nước sạch",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Macro close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring setting a Spider Plant (Chlorophytum comosum) baby plantlet with arching green-and-white striped narrow ribbon leaves and tiny white root nubs at its base into a small clear glass jar so ONLY the very bottom base with tiny white root nubs rests in clean water while all striped leaves stay dry above the rim, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "spider",
+   "claim": "C20",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "ROOTS IN 7-10 DAYS",
+   "num_ok": true,
+   "foley": [
+    "glass"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-59.mp4",
+    "107-59-2.mp4"
+   ]
+  },
+  {
+   "id": "107-60",
+   "t": "S",
+   "a": "Keep it off fluoride-heavy tap water so tips don't brown.",
+   "show": "cận cảnh lá cây dây nhện xanh trắng sạch bóng gần bình nước lọc",
+   "q": [
+    "spider plant leaves closeup indoor",
+    "green white striped houseplant leaves"
+   ],
+   "alt": "107-58",
+   "topic": "spider",
+   "claim": "C15",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-61",
+   "t": "G",
+   "a": "Here's the honest trade-off you won't hear on hype lists.",
+   "show": "thẻ minh bạch Spider Plant: khởi đầu ngắn hạn trong nước → chuyển đất lúc rễ 1 inch hoặc bón loãng",
+   "card": {
+    "kind": "vs",
+    "left": "PLAIN WATER: SHORT START",
+    "right": "1 INCH ROOTS -> SOIL / FOOD",
+    "mid": "VS"
+   },
+   "claim": "C20 C26",
+   "hold": 8.0,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-62",
+   "t": "V",
+   "a": "Water-grown roots are coarser than soil roots, so if you pot it later,",
+   "show": "cận cảnh macro rễ trắng mọc trong nước hơi dày thô đặt cạnh chậu đất ẩm tơi",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Macro close-up of an older woman's hand with a cream cable-knit sweater cuff, short clean nails, one plain band ring holding a Spider Plant baby with one-inch thick coarse white water-grown roots next to a small terracotta pot filled with evenly damp dark potting mix, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "roots",
+   "claim": "C26",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "soil"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-62.mp4",
+    "107-62-2.mp4"
+   ]
+  },
+  {
+   "id": "107-63",
+   "t": "V",
+   "a": "Before plant number seven, hang on to one quiet winter feeding mistake",
+   "show": "chai phân lỏng nhỏ cạnh bình nước cây trong phòng mùa đông thiếu nắng",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. A small plain unmarked amber dropper bottle of liquid plant food sitting beside a clear glass jar with plant roots on a winter windowsill, subdued overcast daylight outside. 85mm lens, f/5.6, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "fert",
+   "claim": "C22",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-63.mp4",
+    "107-63-2.mp4"
+   ]
+  },
+  {
+   "id": "107-64",
+   "t": "V",
+   "a": "Plant number seven answers the top-liked plant question under our last water video: Peace Lily.",
+   "show": "cây lan ý Peace Lily lá xanh bóng rễ trắng sạch cắm trong bình thủy tinh trong",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. a Peace Lily (Spathiphyllum) plant with broad glossy dark-green lance-shaped leaves arching from a tight crown and clean rinsed white roots standing neatly in a clear glass vase of clean water with all broad glossy green leaves held well above the waterline, on a warm wooden shelf in a softly lit American apartment living room several feet from a north-facing paned window, gentle natural indirect daylight. 50mm lens, f/4, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "lily",
+   "claim": "C21 C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "text": "#7 PEACE LILY",
+   "num_ok": true,
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-64.mp4"
+   ]
+  },
+  {
+   "id": "107-65",
+   "t": "V",
+   "a": "If you're moving one from soil into water, rinse every speck of dirt off the roots",
+   "show": "tay nhẹ nhàng rửa sạch từng hạt đất bám trên rễ lan ý dưới tia nước nhẹ tại bồn sứ",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring gently rinsing every trace of dark potting soil off the white roots of a Peace Lily (Spathiphyllum) under a gentle stream of room-temperature water over a white porcelain farmhouse sink. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "lily",
+   "claim": "C03 C05",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour",
+    "soil"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-65.mp4",
+    "107-65-2.mp4"
+   ]
+  },
+  {
+   "id": "107-66",
+   "t": "G",
+   "a": "Now, here's why Peace Lily sits right on the borderline.",
+   "show": "bảng đối chiếu bất đồng D3: ánh sáng Peace Lily (UMD Low vs Arkansas Medium · Clemson lá vs hoa)",
+   "card": {
+    "kind": "table",
+    "title": "PEACE LILY LIGHT SPLIT",
+    "rows": [
+     [
+      "UMD EXT.",
+      "LOW LIGHT 25-100 FC"
+     ],
+     [
+      "ARKANSAS EXT.",
+      "MEDIUM 75-100 FC"
+     ],
+     [
+      "CLEMSON EXT.",
+      "LOW LIGHT = NO BLOOMS"
+     ],
+     [
+      "DIM CORNER",
+      "GLOSSY FOLIAGE ONLY"
+     ]
+    ]
+   },
+   "claim": "C08 C21",
+   "hold": 12.5,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-67",
+   "t": "S",
+   "a": "So in a dim corner, keep your hopes on the glossy green foliage",
+   "show": "cây lan ý lá xanh đậm và hoa trắng nở khi đặt gần cửa sổ sáng dịu",
+   "q": [
+    "peace lily white flower indoor window",
+    "peace lily green leaves houseplant"
+   ],
+   "alt": "107-64",
+   "topic": "lily",
+   "claim": "C21",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-68",
+   "t": "S",
+   "a": "And keep it away from pets, since it can harm cats and dogs if chewed.",
+   "show": "chậu/bình cây đặt trên kệ cao tách biệt hẳn khu vực thú cưng",
+   "q": [
+    "high shelf indoor plants living room",
+    "cat sleeping peacefully bedroom floor"
+   ],
+   "alt": "107-33",
+   "topic": "pets",
+   "claim": "C23",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-69",
+   "t": "V",
+   "a": "Now let's fix that winter feeding mistake, since viewers asked what fertilizer works in water.",
+   "show": "cận cảnh rễ cây trong bình nước sạch không có đất đệm muối phân",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up of crisp white plant roots suspended in clear water inside a glass jar with zero soil around them, soft window light highlighting delicate root tips, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 100mm macro lens, f/8, very slow push-in. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "fert",
+   "claim": "C13 C22 C27",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-69.mp4",
+    "107-69-2.mp4"
+   ]
+  },
+  {
+   "id": "107-70",
+   "t": "V",
+   "a": "Trouble is, there's no soil to buffer fertilizer salts, and too much burns roots and clouds the jar.",
+   "show": "lọ nước bị đục mờ có đầu rễ hơi ngả nâu do bón phân quá đặc",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Macro close-up of a glass jar with slightly hazy cloudy water and plant roots showing brownish salt-burned tips, subdued winter window light. 100mm macro lens, f/8, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "fert",
+   "claim": "C15 C22",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-70.mp4",
+    "107-70-2.mp4"
+   ]
+  },
+  {
+   "id": "107-71",
+   "t": "G",
+   "a": "That's why the fertilizer guidance splits by season.",
+   "show": "bảng đối chiếu bất đồng D4: phân lỏng 1/4 mỗi 2 tháng (Clemson Lucky Bamboo) vs nghỉ đông ngừng bón",
+   "card": {
+    "kind": "vs",
+    "left": "DARK WINTER: NO FEED",
+    "right": "ACTIVE GROWTH: 1/4 DOSE",
+    "mid": "VS"
+   },
+   "claim": "C14 C22",
+   "hold": 10.5,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-72",
+   "t": "G",
+   "a": "So follow three quick checks: don't feed fresh cuttings till roots hit an inch,",
+   "show": "dòng thời gian 3 bước bón phân an toàn cho cây trong nước",
+   "card": {
+    "kind": "timeline",
+    "title": "3 SAFE FEEDING CHECKS",
+    "items": [
+     "ROOTS < 1 INCH|NO FOOD YET",
+     "DARK WINTER|REST, NO FEED",
+     "NEW LEAVES|1/4 EVERY 2 MO"
+    ]
+   },
+   "claim": "C14 C22 C26",
+   "hold": 6.0,
+   "amb": "kitchen_winter"
+  },
+  {
+   "id": "107-73",
+   "t": "V",
+   "a": "and once fresh growth starts, add one-fourth strength liquid food every two months",
+   "show": "tay dùng ống nhỏ giọt nhỏ vài giọt phân lỏng pha loãng vào bình nước mới sạch ngày thay nước",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Close-up of an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring adding a couple of tiny drops from a plain clear glass dropper into a fresh clean mason jar holding a rooted green pothos cutting on water-change day, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 85mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "fert",
+   "claim": "C14",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "text": "1/4 STRENGTH · EVERY 2 MONTHS",
+   "num_ok": true,
+   "foley": [
+    "pour",
+    "glass"
+   ],
+   "lock": "REAL",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-73.mp4"
+   ]
+  },
+  {
+   "id": "107-74",
+   "t": "V",
+   "a": "If the jar ever turns hazy, dump it out, wash the jar, and refill with fresh water.",
+   "show": "tay đổ bỏ nước đục vào bồn sứ trắng rồi rót đầy nước sạch mới vào bình",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring pouring hazy water out of a mason jar into a white farmhouse sink and refilling the clean jar with crystal-clear water. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "clean",
+   "claim": "C04 C06",
+   "set": "SET_KITCHEN",
+   "look": "GD-Day-Natural",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "pour",
+    "glass"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-74.mp4"
+   ]
+  },
+  {
+   "id": "107-75",
+   "t": "V",
+   "a": "You don't need a green thumb for this, folks — tonight, walk your rooms for that window check",
+   "show": "buổi tối ấm áp: tay tuốt sạch lá dưới mực nước đặt lọ cây cạnh cửa sổ phòng",
+   "p": "Tight framing: ONLY the hands and wrists are in frame — no head, no face, no body ever enters the shot; the camera never tilts up and never pulls back. Evening warm lamp light: an older woman's hands with a cream cable-knit sweater cuff, short clean nails, one plain band ring stripping one lower leaf off a green cutting beside a clean glass jar on a wooden counter, cozy lamp glow in background, on a warm butcher-block counter in a Midwest American farmhouse kitchen beside a tall paned window with soft indirect daylight, white shiplap wall softly blurred behind. 50mm lens, f/4, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "clean",
+   "claim": "C05 C09",
+   "set": "SET_KITCHEN",
+   "look": "GD-Holiday-Interior",
+   "who": "T1 @TAY_A",
+   "foley": [
+    "snap"
+   ],
+   "amb": "kitchen_winter",
+   "files": [
+    "107-75.mp4",
+    "107-75-2.mp4"
+   ]
+  },
+  {
+   "id": "107-76",
+   "t": "V",
+   "a": "So grab a clean jar, pick what fits your light and pets,",
+   "show": "bình cây nước trong sạch rễ trắng đặt lệch trái khung, tường ván trắng trống bên phải cho End Screen",
+   "p": "Still-life scene with NO person at all: no people, no hands, no face. Two crystal-clear glass jars holding lush dark-green Pothos and Chinese Evergreen with bright white roots positioned cleanly in the left third of the frame on a wooden counter beside soft morning window light, while the right two-thirds is a calm uncluttered white shiplap wall for end-screen cards. 35mm lens, f/5.6, locked camera. Natural color, true-to-life greens, clean whites, soft lifted shadows, documentary realism, one slow simple motion, strictly no text, no letters, no numbers, no logos.",
+   "topic": "jars",
+   "claim": "C06 C08",
+   "set": "SET_KITCHEN",
+   "look": "GD-Golden-Hour",
+   "who": "none",
+   "amb": "kitchen_winter",
+   "files": [
+    "107-76.mp4",
+    "107-76-2.mp4"
+   ]
+  }
+ ]
+}

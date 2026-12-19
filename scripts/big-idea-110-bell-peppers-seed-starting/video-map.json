@@ -1,0 +1,1904 @@
+{
+ "topics": {
+  "cold_tray": [
+   "110-01",
+   "110-02"
+  ],
+  "pepper_seeds": [
+   "110-03"
+  ],
+  "thermometer": [
+   "110-05",
+   "110-06"
+  ],
+  "grocery_pepper": [
+   "110-08",
+   "110-11"
+  ],
+  "rootbound_early": [
+   "110-09",
+   "110-19"
+  ],
+  "day_zero_setup": [
+   "110-10"
+  ],
+  "red_pepper": [
+   "110-13",
+   "110-14"
+  ],
+  "towel_test": [
+   "110-15",
+   "110-16"
+  ],
+  "heat_mat_vs_cold": [
+   "110-18"
+  ],
+  "window_q": [
+   "110-20"
+  ],
+  "tray_drainage": [
+   "110-21",
+   "110-22"
+  ],
+  "bleach_wash": [
+   "110-23",
+   "110-24"
+  ],
+  "wet_sponge_mix": [
+   "110-26"
+  ],
+  "sow_quarter_inch": [
+   "110-27",
+   "110-28"
+  ],
+  "warm_dome_wait": [
+   "110-29",
+   "110-30"
+  ],
+  "green_hooks": [
+   "110-31"
+  ],
+  "pull_dome_off": [
+   "110-32"
+  ],
+  "wirestem_damping": [
+   "110-33",
+   "110-34"
+  ],
+  "off_heat_mat": [
+   "110-35"
+  ],
+  "leggy_window": [
+   "110-37",
+   "110-38"
+  ],
+  "grow_light_stocky": [
+   "110-40",
+   "110-41",
+   "110-56"
+  ],
+  "bottom_water": [
+   "110-42",
+   "110-43"
+  ],
+  "stalled_mix": [
+   "110-44"
+  ],
+  "first_true_leaves": [
+   "110-45",
+   "110-46"
+  ],
+  "dilute_feed": [
+   "110-48"
+  ],
+  "gentle_fan": [
+   "110-49"
+  ],
+  "potting_up": [
+   "110-50",
+   "110-51"
+  ],
+  "hold_seed_leaves": [
+   "110-52"
+  ],
+  "ornamental_compare": [
+   "110-54"
+  ],
+  "pets_safe_room": [
+   "110-55"
+  ],
+  "harden_off": [
+   "110-57",
+   "110-58"
+  ],
+  "stocky_transplant": [
+   "110-59",
+   "110-61"
+  ],
+  "pinch_bud": [
+   "110-60"
+  ],
+  "outdoor_thermometer": [
+   "110-63"
+  ],
+  "peat_pot_tear": [
+   "110-64",
+   "110-65"
+  ],
+  "harvest_peppers": [
+   "110-66"
+  ],
+  "evening_callback": [
+   "110-67"
+  ],
+  "end_screen": [
+   "110-68"
+  ]
+ },
+ "topic_fallback": {
+  "cold_tray": [
+   "thermometer",
+   "warm_dome_wait",
+   "day_zero_setup"
+  ],
+  "pepper_seeds": [
+   "sow_quarter_inch",
+   "towel_test",
+   "day_zero_setup"
+  ],
+  "thermometer": [
+   "cold_tray",
+   "evening_callback",
+   "warm_dome_wait"
+  ],
+  "day_zero_setup": [
+   "tray_drainage",
+   "wet_sponge_mix",
+   "warm_dome_wait"
+  ],
+  "towel_test": [
+   "pepper_seeds",
+   "day_zero_setup",
+   "sow_quarter_inch"
+  ],
+  "heat_mat_vs_cold": [
+   "warm_dome_wait",
+   "grow_light_stocky",
+   "day_zero_setup"
+  ],
+  "rootbound_early": [
+   "leggy_window",
+   "stalled_mix",
+   "potting_up"
+  ],
+  "window_q": [
+   "day_zero_setup",
+   "grow_light_stocky",
+   "harden_off"
+  ],
+  "tray_drainage": [
+   "bleach_wash",
+   "day_zero_setup",
+   "wet_sponge_mix"
+  ],
+  "bleach_wash": [
+   "tray_drainage",
+   "day_zero_setup",
+   "bottom_water"
+  ],
+  "wet_sponge_mix": [
+   "sow_quarter_inch",
+   "tray_drainage",
+   "day_zero_setup"
+  ],
+  "sow_quarter_inch": [
+   "pepper_seeds",
+   "wet_sponge_mix",
+   "warm_dome_wait"
+  ],
+  "warm_dome_wait": [
+   "heat_mat_vs_cold",
+   "thermometer",
+   "cold_tray"
+  ],
+  "green_hooks": [
+   "pull_dome_off",
+   "off_heat_mat",
+   "first_true_leaves"
+  ],
+  "pull_dome_off": [
+   "green_hooks",
+   "off_heat_mat",
+   "warm_dome_wait"
+  ],
+  "wirestem_damping": [
+   "stalled_mix",
+   "leggy_window",
+   "pull_dome_off"
+  ],
+  "off_heat_mat": [
+   "pull_dome_off",
+   "green_hooks",
+   "grow_light_stocky"
+  ],
+  "leggy_window": [
+   "stalled_mix",
+   "rootbound_early",
+   "grow_light_stocky"
+  ],
+  "grow_light_stocky": [
+   "first_true_leaves",
+   "gentle_fan",
+   "heat_mat_vs_cold"
+  ],
+  "bottom_water": [
+   "dilute_feed",
+   "grow_light_stocky",
+   "off_heat_mat"
+  ],
+  "stalled_mix": [
+   "first_true_leaves",
+   "dilute_feed",
+   "leggy_window"
+  ],
+  "first_true_leaves": [
+   "grow_light_stocky",
+   "gentle_fan",
+   "potting_up"
+  ],
+  "dilute_feed": [
+   "bottom_water",
+   "first_true_leaves",
+   "gentle_fan"
+  ],
+  "gentle_fan": [
+   "grow_light_stocky",
+   "first_true_leaves",
+   "stocky_transplant"
+  ],
+  "potting_up": [
+   "hold_seed_leaves",
+   "first_true_leaves",
+   "stocky_transplant"
+  ],
+  "hold_seed_leaves": [
+   "potting_up",
+   "first_true_leaves",
+   "gentle_fan"
+  ],
+  "harden_off": [
+   "stocky_transplant",
+   "gentle_fan",
+   "grow_light_stocky"
+  ],
+  "stocky_transplant": [
+   "harden_off",
+   "pinch_bud",
+   "gentle_fan"
+  ],
+  "pinch_bud": [
+   "stocky_transplant",
+   "harden_off",
+   "peat_pot_tear"
+  ],
+  "outdoor_thermometer": [
+   "peat_pot_tear",
+   "harden_off",
+   "stocky_transplant",
+   "thermometer",
+   "potting_up",
+   "sow_quarter_inch"
+  ],
+  "peat_pot_tear": [
+   "outdoor_thermometer",
+   "stocky_transplant",
+   "harden_off",
+   "potting_up",
+   "sow_quarter_inch"
+  ],
+  "evening_callback": [
+   "thermometer",
+   "day_zero_setup",
+   "cold_tray"
+  ],
+  "grocery_pepper": [
+   "red_pepper"
+  ],
+  "red_pepper": [
+   "grocery_pepper"
+  ],
+  "ornamental_compare": [
+   "pets_safe_room"
+  ],
+  "pets_safe_room": [
+   "ornamental_compare"
+  ],
+  "harvest_peppers": [
+   "stocky_transplant",
+   "harden_off"
+  ],
+  "end_screen": [
+   "stocky_transplant",
+   "harden_off",
+   "grow_light_stocky",
+   "first_true_leaves"
+  ]
+ },
+ "topic_last": [
+  "grow_light_stocky",
+  "first_true_leaves",
+  "day_zero_setup",
+  "gentle_fan",
+  "harden_off",
+  "stocky_transplant",
+  "wet_sponge_mix",
+  "potting_up",
+  "peat_pot_tear",
+  "window_q",
+  "tray_drainage",
+  "sow_quarter_inch",
+  "leggy_window"
+ ],
+ "no_borrow": [
+  "110-08",
+  "110-11",
+  "110-13",
+  "110-14",
+  "110-54",
+  "110-55",
+  "110-66",
+  "110-68"
+ ],
+ "video": "big-idea-110-bell-peppers-seed-starting",
+ "script": "script.md",
+ "wpm": 141.9,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "style": "Photorealistic American home-garden documentary. Midwest American farmhouse kitchen, bright indoor grow-light rack, and sunlit backyard raised-bed garden: butcher-block counter, white farmhouse sink, black seed-starting cell trays, fluffy peat-perlite mix, stainless soil probe thermometer (blank screen, no digits), cedar porch bench, white shiplap wall. When indoor hands appear: older woman's hands with cream cable-knit sweater cuff, short clean nails, one plain gold band ring. Young indoor bell pepper seedlings strictly have ZERO flowers and ZERO ripe fruit. Full-frame cinema camera look, natural color science, true-to-life greens, soft lifted shadows, slow steady camera, 24fps.",
+ "negative": "text, captions, letters, numbers, thermometer digits, watermark, logo, brand labels, faces, heads, reflections of faces, full body, ripe bell pepper fruit on young indoor seedlings, flowers on tiny seedlings, plastic fake plants, neon oversaturated green, teal and orange grade, fisheye, extra fingers, deformed hands, fast motion, pets chewing plants",
+ "rules": {
+  "max_uses_per_clip": 2,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "real_fallback": "V (Muse 16:9 24fps Cinema Rigs) + S (Pexels/Pixabay real stock) + G (Garden Studio Remotion V1 24fps) + Alpha (ProRes 4444 overlays)",
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (141.9 wpm · 794.5s)",
+  "an_toan": "0 quả ớt giả trên cây con; 0 số độ đọc trên nhiệt kế; nhắc riêng 1:10 bleach & DEDICATED SOIL USE ONLY; ASPCA (888) 426-4435 hiển thị rõ; Altered Content = YES (L34); en-US only (L28)"
+ },
+ "scenes": [
+  {
+   "id": "110-01",
+   "t": "V",
+   "a": "Drop bell pepper seeds onto a chilly windowsill tray",
+   "show": "Laowa probe: khay ươm đất đen trơ bên cửa sổ mùa đông đóng sương lạnh, 0 mầm",
+   "p": "Black plastic seed-starting cell tray filled with dark damp bare potting mix sitting next to a frosty winter kitchen windowpane with snow blurred outside, completely bare soil with zero sprouts emerging. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and tray rim, crisp soil granules and natural moisture texture, soft window rim light, National Geographic documentary style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "LAOWA_PROBE",
+   "topic": "cold_tray",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C01",
+   "files": [
+    "110-01.mp4"
+   ]
+  },
+  {
+   "id": "110-02",
+   "t": "S",
+   "a": "and you'll stare at bare, spotty dirt way longer than you'd think.",
+   "show": "Stock thực tế: cửa sổ mùa đông có sương giá và bầu trời lạnh ngoài vườn",
+   "q": [
+    "frost winter window snow cold morning",
+    "planting seeds dark potting soil tray"
+   ],
+   "alt": "planting seeds dark potting soil tray",
+   "topic": "cold_tray",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C01"
+  },
+  {
+   "id": "110-03",
+   "t": "V",
+   "a": "Here's why: bell pepper seeds germinate best right around eighty degrees",
+   "show": "RED 100mm macro: hạt ớt chuông vàng kem nằm trên lớp đất ươm tơi xốp ấm nhẹ",
+   "p": "Extreme macro close-up of several flat creamy-ivory bell pepper seeds resting on dark moist airy peat-perlite seed-starting mix catching warm soft sidelight. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "pepper_seeds",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C01",
+   "files": [
+    "110-03.mp4"
+   ]
+  },
+  {
+   "id": "110-04",
+   "t": "G",
+   "a": "and below fifty degrees, warm-season seeds won't sprout at all.",
+   "show": "thẻ gauge nhiệt độ nảy mầm hạt ớt chuông: <50°F không mọc vs ~80°F tối ưu",
+   "card": {
+    "kind": "gauge",
+    "skin": "parchment",
+    "kicker": "DAY-ZERO GERMINATION SCIENCE",
+    "title": "Why Cold Windowsills Stall Bell Pepper Seeds",
+    "subtitle": "Warm-season pepper embryos stay dormant when drafts chill the tray",
+    "badgeRight": "USU & UMD .EDU",
+    "source": "Utah State University Extension · University of Maryland Extension",
+    "metrics": [
+     {
+      "kind": "scale",
+      "label": "Soil Temperature Range (°F)",
+      "unit": "°F",
+      "min": 40,
+      "max": 95,
+      "optimalMin": 70,
+      "optimalMax": 85,
+      "currentValue": 80,
+      "currentLabel": "~80°F OPTIMAL",
+      "lowLabel": "<50°F Won't Sprout",
+      "midLabel": "70–75°F Steady",
+      "highLabel": "80°F Fastest",
+      "note": "Below 50°F warm-season pepper seeds sit bare and rot instead of sprouting."
+     },
+     {
+      "kind": "dial",
+      "label": "Target Germination Window",
+      "value": 80,
+      "max": 100,
+      "displayValue": "70–80°F",
+      "statusLabel": "TEST SOIL SPOT FIRST",
+      "accent": "warm",
+      "note": "Check actual tray temperature with a dedicated spare thermometer before sowing."
+     }
+    ],
+    "takeaway": "Zero-dollar Day-Zero rule: verify 70–80°F warmth at the tray before tearing open a seed packet."
+   },
+   "claim": "C01",
+   "hold": 5.5,
+   "topic": "cold_tray"
+  },
+  {
+   "id": "110-05",
+   "t": "V",
+   "a": "So before you tear open a single seed packet tonight,",
+   "show": "Tay cắm nhiệt kế đầu dò inox chuyên dụng đất (không hiện số) vào ô đất khay ươm",
+   "p": "Close-up of hands gently inserting a clean stainless-steel digital probe thermometer (angled sideways with a completely blank dark display screen and zero visible digits or letters) into dark damp seed-starting mix in a black cell tray on a warm butcher-block counter beside a winter window. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "thermometer",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C01",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "$0 FIRST STEP",
+    "heroText": "SOIL USE ONLY",
+    "subText": "Spare probe · Never return to food",
+    "accent": "warm",
+    "icon": "thermometer",
+    "position": "top-right",
+    "duration_s": 4.4
+   },
+   "files": [
+    "110-05.mp4"
+   ]
+  },
+  {
+   "id": "110-06",
+   "t": "V",
+   "a": "and check the spot where your tray's going to sit.",
+   "show": "Toàn cảnh quầy bếp Mỹ cạnh cửa sổ mùa đông có khay ươm và nhiệt kế đo đất",
+   "p": "Establishing shot of a bright Midwest American farmhouse kitchen counter next to a paned frosty January window: a neat black seed-starting tray with a blank-screen stainless soil probe thermometer resting beside unopened kraft paper seed packets. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "thermometer",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C01 C02",
+   "files": [
+    "110-06.mp4"
+   ]
+  },
+  {
+   "id": "110-07",
+   "t": "G",
+   "a": "and you'll lock in all four timing windows",
+   "show": "thẻ timeline 4 cửa sổ thời gian ươm hạt ớt chuông từ Ngày 0 đến Tuần 8",
+   "card": {
+    "kind": "timeline_cycle",
+    "skin": "harvest",
+    "kicker": "THE 4 TIMING WINDOWS",
+    "title": "From Day Zero Seed to Stocky 8-Week Transplant",
+    "subtitle": "Miss one handoff and seedlings stall, stretch, or collapse overnight",
+    "badgeRight": "DAY 0 → WEEK 8",
+    "source": "UMD · Utah State · Clemson · Iowa State Extension",
+    "steps": [
+     {
+      "tag": "WINDOW 1",
+      "heading": "Day Zero Prep",
+      "metric": "70–80°F Warmth",
+      "detail": "Ripe seed check, clean 1:10 sanitized trays & airy soilless mix.",
+      "accent": "warm"
+     },
+     {
+      "tag": "WINDOW 2",
+      "heading": "Days 7–10 Sprout",
+      "metric": "Pull Dome Off",
+      "detail": "Remove lid & heat mat at first green hooks; drop bright lights close.",
+      "accent": "green"
+     },
+     {
+      "tag": "WINDOW 3",
+      "heading": "Weeks 3–4 Feed",
+      "metric": "1st True Leaves",
+      "detail": "Feed plain mix 1/4–1/2 strength, add gentle fan & pot up by seed leaves.",
+      "accent": "water"
+     },
+     {
+      "tag": "WINDOW 4",
+      "heading": "Weeks 6–8 Garden",
+      "metric": "60–65°F Soil",
+      "detail": "Harden off 2–3 weeks, pinch early buds & plant into warmed soil.",
+      "accent": "green"
+     }
+    ],
+    "loopBackLabel": "Starting 6–8 or 8–10 weeks before frost-free date beats direct seeding by 4 weeks"
+   },
+   "claim": "C02",
+   "hold": 6.5,
+   "topic": "day_zero_setup"
+  },
+  {
+   "id": "110-08",
+   "t": "V",
+   "a": "Fair warning, folks — there's one grocery-store pepper mistake",
+   "show": "Overhead flat-lay: quả ớt chuông xanh chưa chín đặt cạnh quả ớt chuông đỏ chín mọng",
+   "p": "Overhead top-down flat-lay of one crisp glossy green bell pepper placed beside one deep ripe red bell pepper on a weathered wooden kitchen cutting board next to a clean ceramic dish. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on warm wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no digits, no logos.",
+   "rig": "VENICE_TOP",
+   "topic": "grocery_pepper",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C03",
+   "files": [
+    "110-08.mp4",
+    "110-08-2.mp4"
+   ]
+  },
+  {
+   "id": "110-09",
+   "t": "V",
+   "a": "plus a calendar trap explaining why starting pepper seeds too early",
+   "show": "Cận cảnh cây ớt con gieo quá sớm thân cao gầy đổ nghiêng trong khay nhỏ",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Medium close-up of overly tall, pale, stretched young pepper seedlings crowding inside a small cell flat beside a frosty winter windowpane. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "rootbound_early",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C06",
+   "files": [
+    "110-09.mp4"
+   ]
+  },
+  {
+   "id": "110-10",
+   "t": "V",
+   "a": "Window number one is day zero, before a single seed touches mix,",
+   "show": "Toàn cảnh góc bếp sáng ấm bày sẵn khay ươm sạch, bao đất tơi và gói hạt giống",
+   "p": "Warm calm establishing view of a sunlit wooden potting table inside an American farmhouse kitchen with a clean black seed-starting tray, a bowl of fluffy peat-perlite starter mix, and plain unprinted kraft seed envelopes ready for Day Zero. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "day_zero_setup",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C03",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "WINDOW #1 · DAY ZERO",
+    "title": "Seeds, Calendar & Clean Trays",
+    "subtitle": "Before a single bell pepper seed touches potting mix",
+    "accent": "warm",
+    "duration_s": 4.2
+   },
+   "files": [
+    "110-10.mp4"
+   ]
+  },
+  {
+   "id": "110-11",
+   "t": "S",
+   "a": "A popular comment online says you don't need packets",
+   "show": "Stock thực tế: cắt đôi quả ớt chuông xanh tươi trên thớt bếp lộ hạt non",
+   "q": [
+    "cutting green bell pepper kitchen board",
+    "fresh green bell pepper closeup kitchen"
+   ],
+   "alt": "fresh green bell pepper closeup kitchen",
+   "topic": "grocery_pepper",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C03"
+  },
+  {
+   "id": "110-12",
+   "t": "G",
+   "a": "Penn State Extension puts it bluntly: remember that green isn't the color of a ripe pepper.",
+   "show": "thẻ Source Spotlight Penn State Extension: ớt xanh là quả non, lai F1 & cách ly 500ft",
+   "card": {
+    "kind": "source_spotlight",
+    "skin": "parchment",
+    "kicker": "UNIVERSITY EXTENSION VERIFIED",
+    "title": "Why Green Grocery Bell Pepper Seeds Stall",
+    "subtitle": "Maturity, F1 hybrid genetics & outdoor insect cross-pollination",
+    "badgeRight": "PENN STATE .EDU",
+    "source": "Penn State Extension · Seed Saving Basics",
+    "institution": "Penn State Extension",
+    "docCode": "Vegetable Seed Saving Guidance",
+    "excerptBefore": "Many grocery bell peppers are harvested well before their seeds finish developing inside the pod.",
+    "highlightedQuote": "Remember that green isn't the color of a ripe pepper — green bell peppers need two to three extra weeks on the plant to ripen fully.",
+    "excerptAfter": "Even seeds from a ripe red store pepper may come from an F1 hybrid that only holds parent traits for one generation.",
+    "takeawayLabel": "SMART DAY-ZERO RULE",
+    "takeawayHeadline": "Skip Green Pods · Test Old Packets",
+    "takeawayPoints": [
+     "Green bell peppers are immature — seeds rarely sprout well.",
+     "Ripe red hybrids won't grow true to the store fruit next year.",
+     "Saved outdoor seed needs 500 ft spacing to prevent crossing."
+    ]
+   },
+   "claim": "C03 C04",
+   "hold": 6.8,
+   "topic": "grocery_pepper"
+  },
+  {
+   "id": "110-13",
+   "t": "S",
+   "a": "Seeds from a ripe red fridge pepper can sprout fine, sure enough",
+   "show": "Stock thực tế: quả ớt chuông đỏ chín mọng cắt đôi lộ cụm hạt chín đều",
+   "q": [
+    "red bell pepper sliced seeds closeup",
+    "fresh red bell peppers kitchen wooden table"
+   ],
+   "alt": "fresh red bell peppers kitchen wooden table",
+   "topic": "red_pepper",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C04"
+  },
+  {
+   "id": "110-14",
+   "t": "S",
+   "a": "Outdoors, insects also cross-pollinate peppers unless varieties sit five hundred feet apart.",
+   "show": "Stock thực tế: ong thụ phấn hoa rau màu trong khu vườn nắng sáng",
+   "q": [
+    "bee pollinating vegetable flower garden",
+    "bumblebee garden blossom sunlit closeup"
+   ],
+   "alt": "bumblebee garden blossom sunlit closeup",
+   "topic": "red_pepper",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C04"
+  },
+  {
+   "id": "110-15",
+   "t": "V",
+   "a": "Got leftover packets? Roll twenty seeds in a damp paper towel",
+   "show": "Tay xếp 20 hạt ớt chuông trên khăn giấy ẩm, cuộn gọn cho vào túi zip hé miệng",
+   "p": "Overhead view of hands gently spacing twenty flat cream bell pepper seeds on a damp white folded paper towel and sliding it into a clear unsealed zip-top plastic bag on a clean wooden counter. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "VENICE_TOP",
+   "topic": "towel_test",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C05",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "GERMINATION TEST",
+    "heroText": "20 SEEDS",
+    "countFrom": 0,
+    "countTo": 20,
+    "countSuffix": " SEEDS",
+    "subText": "Check in 7–10 days · <50% = buy fresh",
+    "accent": "green",
+    "icon": "seed",
+    "position": "top-right",
+    "duration_s": 4.4
+   },
+   "files": [
+    "110-15.mp4",
+    "110-15-2.mp4"
+   ]
+  },
+  {
+   "id": "110-16",
+   "t": "V",
+   "a": "If fewer than half sprout, toss the packet and buy fresh bell pepper seed.",
+   "show": "Cận macro khăn giấy ẩm mở ra với các hạt ớt nhú rễ mầm trắng nhỏ sạch sẽ",
+   "p": "Macro top-down view of an opened damp white paper towel resting on a wooden kitchen counter displaying twenty creamy bell pepper seeds with small crisp white germination root tips emerging evenly. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "towel_test",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C05",
+   "files": [
+    "110-16.mp4"
+   ]
+  },
+  {
+   "id": "110-17",
+   "t": "G",
+   "a": "Now let's lock in your calendar. Here's where the timing advice splits",
+   "show": "thẻ BẢNG BẤT ĐỒNG CITE_ZONE #1 (D1): 4 trường đại học chênh lịch gieo 6–8 vs 8–10 tuần",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "EXTENSION CALENDAR SPLIT · D1",
+    "title": "When to Start Bell Pepper Seeds Indoors",
+    "subtitle": "Weeks before your average frost-free outdoor planting date",
+    "badgeRight": "4-SCHOOL TABLE",
+    "source": "UMD · Utah State · Clemson (HGIC 1316) · Iowa State Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Utah State University Extension",
+      "detail": "Optimal ~80°F · up to 12 wks for slow cultivars",
+      "value": "8–10 WEEKS",
+      "status": "good",
+      "takeaway": "Longer indoor runway when rooms run cooler or growing slow pepper varieties."
+     },
+     {
+      "label": "University of Maryland Extension",
+      "detail": "Full indoor establishment before warm 65°F soil",
+      "value": "8–10 WEEKS",
+      "status": "good",
+      "takeaway": "Beats direct-seeded beds by ~4 weeks without rushing outdoors."
+     },
+     {
+      "label": "Clemson Cooperative Extension",
+      "detail": "Warm bottom heat 70–75°F + strong grow lights",
+      "value": "6–8 WEEKS",
+      "status": "warn",
+      "takeaway": "Faster growth under strong lights & warm mats keeps stems compact."
+     },
+     {
+      "label": "Iowa State University Extension",
+      "detail": "70–75°F soil · sprouts emerge in 7–10 days",
+      "value": "6–8 WEEKS",
+      "status": "warn",
+      "takeaway": "Avoid starting too early — tall root-bound plants sulk outdoors."
+     }
+    ],
+    "footerCallout": "Warm heat mat + bright lights → 6–8 weeks · Cooler home → 8–10 weeks"
+   },
+   "claim": "C02 C06",
+   "hold": 8.5,
+   "topic": "heat_mat_vs_cold"
+  },
+  {
+   "id": "110-18",
+   "t": "V",
+   "a": "Why's there a spread? Temperature. Warm bottom heat and strong lights",
+   "show": "Khay ươm đặt trên thảm sưởi đen ấm áp dưới đèn LED sáng dịu trong bếp mùa đông",
+   "p": "Medium-wide documentary shot of a black plastic seed-starting tray resting flat on a dark matte seedling heat mat beneath a clean white overhead indoor LED shop light on a wooden farmhouse bench, cozy winter window blurred behind. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "heat_mat_vs_cold",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C02 C06",
+   "files": [
+    "110-18.mp4",
+    "110-18-2.mp4"
+   ]
+  },
+  {
+   "id": "110-19",
+   "t": "V",
+   "a": "Either way, starting too early leaves tall, root-bound plants",
+   "show": "Cận cảnh cây ớt con gieo quá sớm bó rễ trắng xoắn chặt hình đáy ô bầu nhựa",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up documentary still life of a tall, overgrown, spindly young pepper seedling gently slid out of a tiny plastic cell showing cramped tangled white circling roots tightly bound in the shape of the cell on a potting bench. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "rootbound_early",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C06",
+   "files": [
+    "110-19.mp4",
+    "110-19-2.mp4"
+   ]
+  },
+  {
+   "id": "110-20",
+   "t": "S",
+   "a": "Quick check-in before we fill a single tray: what growing zone",
+   "show": "Stock thực tế: góc trồng cây trong nhà cạnh cửa sổ nắng sớm ấm áp",
+   "q": [
+    "indoor gardening seedlings sunny window home",
+    "houseplants green pots sunny window indoor"
+   ],
+   "alt": "houseplants green pots sunny window indoor",
+   "topic": "window_q",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "L22"
+  },
+  {
+   "id": "110-21",
+   "t": "V",
+   "a": "Next, prep your trays and mix for slow-sprouting bell peppers.",
+   "show": "Overhead: cốc sữa chua tái chế đục lỗ thoát nước gọn gàng đặt cạnh khay ươm sâu 2 inch",
+   "p": "Overhead top-down flat-lay of clean plain white reused yogurt cups turned upside down showing neat punched bottom drainage holes next to a 2-inch-deep black plastic seed-starting flat on a butcher-block counter. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on warm wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no digits, no logos.",
+   "rig": "VENICE_TOP",
+   "topic": "tray_drainage",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C07",
+   "files": [
+    "110-21.mp4",
+    "110-21-2.mp4"
+   ]
+  },
+  {
+   "id": "110-22",
+   "t": "S",
+   "a": "and give each pepper nine to sixteen square inches once it sizes up.",
+   "show": "Stock thực tế: chậu nhựa nhỏ xếp gọn chuẩn bị đất ươm giống trên bàn gỗ",
+   "q": [
+    "seed starting trays potting bench garden",
+    "small plant pots soil gardening table"
+   ],
+   "alt": "small plant pots soil gardening table",
+   "topic": "tray_drainage",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C07"
+  },
+  {
+   "id": "110-23",
+   "t": "V",
+   "a": "Scrub old trays in soapy water and rinse off all the soap first",
+   "show": "Tay xả sạch hết xà phòng dưới vòi nước bếp trước khi khử trùng khay",
+   "p": "Medium close-up of hands thoroughly rinsing a washed black plastic seedling tray under clear running water in a white farmhouse kitchen sink so all soap suds wash away completely before sanitation. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "bleach_wash",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C08",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "SAFE SANITATION",
+    "heroText": "1:10 BLEACH",
+    "subText": "Rinse soap first · Ventilate · Follow label",
+    "accent": "warn",
+    "icon": "shield",
+    "position": "top-right",
+    "duration_s": 4.8
+   },
+   "files": [
+    "110-23.mp4"
+   ]
+  },
+  {
+   "id": "110-24",
+   "t": "V",
+   "a": "soak them one to two minutes in one part chlorine bleach to ten parts water,",
+   "show": "Tay ngâm khay nhựa trong chậu nước trong riêng cạnh cửa sổ mở thoáng rồi tráng sạch",
+   "p": "Medium close-up of hands dipping a clean rinsed black plastic seed flat into a separate clear soaking basin resting on a counter right beside a cracked-open bright kitchen window for ventilation. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "bleach_wash",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C08",
+   "files": [
+    "110-24.mp4",
+    "110-24-2.mp4"
+   ]
+  },
+  {
+   "id": "110-25",
+   "t": "G",
+   "a": "Never scoop dense yard dirt — it weighs about seventy-five pounds per cubic foot",
+   "show": "thẻ X-Ray Cutaway so sánh đất vườn nặng 75 lb/ft³ nghẹt rễ vs giá thể ươm 10 lb/ft³ thoáng khí",
+   "card": {
+    "kind": "cross_section",
+    "skin": "parchment",
+    "kicker": "BELOW THE SEED CELL",
+    "title": "Yard Dirt (75 lb/ft³) vs. Fluffy Soilless Mix (10 lb/ft³)",
+    "subtitle": "Heavy garden soil crushes air pockets and carries damping-off pathogens",
+    "badgeRight": "7.5× LIGHTER MIX",
+    "source": "Clemson Extension (HGIC 1259) · UMD Extension",
+    "leftPot": {
+     "label": "Dense Yard Dirt · 75 lb/ft³",
+     "badge": "AVOID",
+     "status": "bad",
+     "hasDrainHole": false,
+     "waterPoolPct": 38,
+     "saltCrust": false,
+     "showFlushArrows": false,
+     "metricPill": "75 LB / FT³",
+     "rootLabel": "Suffocated roots",
+     "soilLabel": "Heavy Compacted Dirt",
+     "callouts": [
+      {
+       "yPct": 0.22,
+       "title": "Crusts & Compacts Fast",
+       "detail": "Seals surface so delicate pepper hooks struggle."
+      },
+      {
+       "yPct": 0.55,
+       "title": "Crowds Out Oxygen",
+       "detail": "Waterlogged pores drown slow-growing roots."
+      },
+      {
+       "yPct": 0.82,
+       "title": "Carries Soil Pathogens",
+       "detail": "Unsterilized dirt brings Pythium & Rhizoctonia."
+      }
+     ]
+    },
+    "rightPot": {
+     "label": "Fluffy Soilless Mix · 10 lb/ft³",
+     "badge": "USE THIS",
+     "status": "good",
+     "hasDrainHole": true,
+     "waterPoolPct": 0,
+     "saltCrust": false,
+     "showFlushArrows": true,
+     "metricPill": "10 LB / FT³",
+     "rootLabel": "Airy white roots",
+     "soilLabel": "Peat / Coir + Perlite",
+     "callouts": [
+      {
+       "yPct": 0.22,
+       "title": "Wrung-Out Sponge Moisture",
+       "detail": "Pre-wet with lukewarm water before filling cells."
+      },
+      {
+       "yPct": 0.55,
+       "title": "High Oxygen Pore Space",
+       "detail": "Light airy texture lets tender roots anchor fast."
+      },
+      {
+       "yPct": 0.82,
+       "title": "Clean Free Drainage",
+       "detail": "Excess water exits bottom holes immediately."
+      }
+     ]
+    },
+    "bottomSummary": "Key Shift: Sterile soilless starter mix is 7.5× lighter than garden soil — roots breathe from Day 1."
+   },
+   "claim": "C09",
+   "hold": 6.8,
+   "topic": "wet_sponge_mix"
+  },
+  {
+   "id": "110-26",
+   "t": "V",
+   "a": "Stir lukewarm water into dry peat mix until it's moist like a wrung-out sponge.",
+   "show": "Tay bóp nhẹ nắm giá thể peat-perlite đã trộn nước ấm — kết khối mềm ẩm, chỉ rỉ 1-2 giọt",
+   "p": "Close-up of hands gently squeezing a handful of pre-moistened dark fluffy peat-and-perlite seed-starting mix over a stainless steel mixing bowl; the mix holds together softly like a wrung-out sponge with only a tiny glistening drop of water, no muddy runoff. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays completely locked on the close-up action, never tilts up and never pulls back. Shot on RED V-RAPTOR 8K, 85mm macro cinema lens, natural window daylight, crisp organic detail, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "wet_sponge_mix",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C09",
+   "files": [
+    "110-26.mp4"
+   ]
+  },
+  {
+   "id": "110-27",
+   "t": "V",
+   "a": "Sow bell pepper seeds one-eighth to one-quarter inch deep",
+   "show": "Cận macro tay thả 2 hạt ớt chuông vào hốc sâu 1/4 inch rồi phủ nhẹ lớp đất mịn",
+   "p": "Macro close-up of fingers carefully placing two small creamy bell pepper seeds into a shallow quarter-inch dimple in dark damp soilless mix inside a seed cell tray and dusting a whisper of fine moist mix over top. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays completely locked on the close-up action, never tilts up and never pulls back. Shot on RED V-RAPTOR 8K, 85mm macro cinema lens, natural window daylight, crisp organic detail, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "sow_quarter_inch",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C10",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "SOWING DEPTH",
+    "heroText": "1/8–1/4\"",
+    "subText": "2× seed width · Never let dry out",
+    "accent": "green",
+    "icon": "ruler",
+    "position": "top-right",
+    "duration_s": 4.2
+   },
+   "files": [
+    "110-27.mp4",
+    "110-27-2.mp4"
+   ]
+  },
+  {
+   "id": "110-28",
+   "t": "S",
+   "a": "since one dry spell after germination starts kills the embryo.",
+   "show": "Stock thực tế: phun sương mịn giữ ẩm đều bề mặt khay ươm hạt giống",
+   "q": [
+    "misting potting soil seed tray water spray",
+    "planting vegetable seeds dark soil closeup"
+   ],
+   "alt": "planting vegetable seeds dark soil closeup",
+   "topic": "sow_quarter_inch",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C10"
+  },
+  {
+   "id": "110-29",
+   "t": "V",
+   "a": "Check warmth with your spare thermometer: set trays on a heat mat,",
+   "show": "Khay ươm đậy nắp vòm nhựa trong đặt trên thảm sưởi, nhiệt kế đo đất đặt gọn bên cạnh",
+   "p": "Medium shot of a black seed-starting tray covered with a lightly misted clear plastic humidity dome resting neatly on a dark heat mat on a kitchen counter, with a blank-screen stainless probe thermometer beside it in soft natural daylight. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "warm_dome_wait",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C01 C10 C11",
+   "files": [
+    "110-29.mp4",
+    "110-29-2.mp4"
+   ]
+  },
+  {
+   "id": "110-30",
+   "t": "V",
+   "a": "Watch closely, because once green hooks pop up,",
+   "show": "Cận macro lớp hơi ẩm lấm tấm trên mặt vòm nhựa trong phủ trên khay đất ươm ấm",
+   "p": "Macro close-up looking through gentle condensation beads on a clear plastic humidity dome sitting over dark warm potting cells right before sprouts emerge. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "warm_dome_wait",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C11",
+   "files": [
+    "110-30.mp4"
+   ]
+  },
+  {
+   "id": "110-31",
+   "t": "V",
+   "a": "That brings us to window number two — around days seven through ten,",
+   "show": "Laowa probe: những mầm móc xanh non đầu tiên của ớt chuông nhú lên khỏi mặt giá thể ẩm",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Tiny bright-green arched bell pepper seedling hooks just emerging through dark damp peat-perlite starter mix inside black plastic cells, crisp micro water droplets catching morning daylight. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and tray rim, crisp soil granules and natural moisture texture, soft window rim light, National Geographic documentary style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "LAOWA_PROBE",
+   "topic": "green_hooks",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C11",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "WINDOW #2 · DAYS 7–10",
+    "title": "Pull the Dome & Drop the Lights",
+    "subtitle": "The 24-hour handoff that stops damping-off and leggy stems",
+    "accent": "green",
+    "duration_s": 4.2
+   },
+   "files": [
+    "110-31.mp4"
+   ]
+  },
+  {
+   "id": "110-32",
+   "t": "V",
+   "a": "That clear plastic dome was your best friend yesterday, and today it's a damping-off trap.",
+   "show": "Tay nhấc hẳn nắp vòm nhựa trong đọng sương ra khỏi khay mầm ớt vừa nhú",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up of hands decisively lifting a condensation-misted clear plastic humidity dome completely up and off a black cell tray filled with freshly emerged tiny green pepper sprouts, letting fresh dry room air flow over the seedlings. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "pull_dome_off",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C11",
+   "files": [
+    "110-32.mp4"
+   ]
+  },
+  {
+   "id": "110-33",
+   "t": "V",
+   "a": "Trapped moisture and still air wake up water molds and soilborne pathogens",
+   "show": "Cận cảnh mặt giá thể quá ướt đọng nước quanh chân các cây mầm ớt non",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Macro still life of overly saturated glistening black wet soil inside a crowded seedling tray with stagnant condensation moisture clinging to tiny fragile green seedling bases. Immersive soil-level still life with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K with Laowa 24mm f/14 2x wide macro probe lens, camera gliding two centimeters above soil and tray rim, crisp soil granules and natural moisture texture, soft window rim light, National Geographic documentary style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "LAOWA_PROBE",
+   "topic": "wirestem_damping",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C12",
+   "files": [
+    "110-33.mp4",
+    "110-33-2.mp4"
+   ]
+  },
+  {
+   "id": "110-34",
+   "t": "V",
+   "a": "Rhizoctonia pinches the lower stem brown or black at the soil line,",
+   "show": "RED 100mm macro: cây mầm ớt bị thắt đen nâu cổ rễ (wirestem) đổ gục ngang trên mặt đất",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Dramatic botanical macro of a delicate young green pepper seedling toppled sideways across dark overly-wet soil with its lower stem pinched thin and dark brown-black right at the soil line (classic wirestem damping-off). Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "wirestem_damping",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C12",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "DAMPING-OFF SIGN",
+    "heroText": "WIRESTEM",
+    "subText": "Pinched brown-black base · Pull dome immediately",
+    "accent": "danger",
+    "icon": "alert",
+    "position": "top-right",
+    "duration_s": 4.5
+   },
+   "files": [
+    "110-34.mp4"
+   ]
+  },
+  {
+   "id": "110-35",
+   "t": "V",
+   "a": "Right after that dome comes off, pull the tray off bottom heat too.",
+   "show": "Tay nhấc khay mầm ớt con rời khỏi thảm sưởi sang mặt bàn gỗ mát hơn",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Overhead view of hands gently lifting a black plastic tray of newly sprouted green pepper seedlings completely off a black electric seedling heat mat and setting it onto a cool bare wooden workbench. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "VENICE_TOP",
+   "topic": "off_heat_mat",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C13",
+   "files": [
+    "110-35.mp4"
+   ]
+  },
+  {
+   "id": "110-36",
+   "t": "G",
+   "a": "Once bell peppers sprout, they're happier about ten degrees cooler",
+   "show": "thẻ BẢNG ĐỐI CHIẾU phút 5:34 (bible 12.2): Hạ nhiệt 10°F + Đèn sáng vs Để thảm sưởi + Cửa sổ tối",
+   "card": {
+    "kind": "data_table",
+    "skin": "parchment",
+    "kicker": "POST-SPROUT TEMPERATURE SHIFT",
+    "title": "Why Leaving the Heat Mat On Stretches Stems",
+    "subtitle": "Drop ~10°F right after sprouting to build thick, upright pepper stems",
+    "badgeRight": "DAY 7–10 SHIFT",
+    "source": "Clemson Extension · Iowa State Extension · UMD Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Germination Target (Days 0–10)",
+      "detail": "Warm bottom heat wakes dormant pepper embryos fast",
+      "value": "70–80°F SOIL",
+      "status": "warn",
+      "takeaway": "Keep warm ONLY until green hooks break the mix surface."
+     },
+     {
+      "label": "Post-Sprout Daytime Target",
+      "detail": "Pull off heat mat as soon as sprouts appear",
+      "value": "65–70°F DAY",
+      "status": "good",
+      "takeaway": "Cooler daytime air slows rapid upward stem stretching."
+     },
+     {
+      "label": "Post-Sprout Nighttime Target",
+      "detail": "Gentle evening cool-down builds sturdy compact stems",
+      "value": "55–60°F NIGHT",
+      "status": "good",
+      "takeaway": "Matches healthy spring greenhouse rhythm indoors."
+     },
+     {
+      "label": "Heat Mat + Dim Winter Window",
+      "detail": "Warm roots chasing weak glass light = tall floppy stems",
+      "value": "LEGGY TRAP",
+      "status": "danger",
+      "takeaway": "A winter window is seldom bright enough without close shop lights."
+     }
+    ],
+    "footerCallout": "Rule #2: Pull the dome AND pull off bottom heat the day green hooks emerge"
+   },
+   "claim": "C13 C14",
+   "hold": 7.5,
+   "topic": "off_heat_mat"
+  },
+  {
+   "id": "110-37",
+   "t": "V",
+   "a": "Under our first bell pepper video, one comment described trying to start peppers",
+   "show": "Cây ớt con thân mảnh dài lêu nghêu nghiêng hẳn về phía cửa sổ mùa đông thiếu sáng",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Medium shot of weak, pale, excessively tall leggy young pepper seedlings stretching and leaning sharply sideways toward a cold frosted winter window in dim indoor light, floppy thin stems. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "leggy_window",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C14",
+   "files": [
+    "110-37.mp4",
+    "110-37-2.mp4"
+   ]
+  },
+  {
+   "id": "110-38",
+   "t": "S",
+   "a": "A regular winter window's seldom bright enough for sturdy bell peppers",
+   "show": "Stock thực tế: cây non nghiêng về phía cửa sổ mùa đông ánh sáng yếu",
+   "q": [
+    "seedlings leaning window indoor light",
+    "winter window houseplants dim light"
+   ],
+   "alt": "winter window houseplants dim light",
+   "topic": "leggy_window",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C14"
+  },
+  {
+   "id": "110-39",
+   "t": "G",
+   "a": "Grow-light heights split a little too",
+   "show": "thẻ BẢNG BẤT ĐỒNG CITE_ZONE #2 (D2): chiều cao đèn, số giờ chiếu & chi phí giàn tự chế ~$75 của 4 trường",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "EXTENSION LIGHT SPLIT · D2",
+    "title": "Grow-Light Height, Daily Hours & DIY Rack Cost",
+    "subtitle": "Cool fluorescent tubes hover close; brighter LEDs need extra clearance",
+    "badgeRight": "4-SCHOOL TABLE",
+    "source": "Utah State · Clemson (HGIC 1259) · UMD · Iowa State Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Utah State University Extension",
+      "detail": "Cool-white fluorescent tubes suspended right above foliage",
+      "value": "2–3\" · 14–16 HR",
+      "status": "good",
+      "takeaway": "Keep tubes on chains and raise every few days with leaf growth."
+     },
+     {
+      "label": "Clemson Cooperative Extension",
+      "detail": "DIY shop-light stand (~$75) · longest daily timer window",
+      "value": "2–4\" · 16–18 HR",
+      "status": "good",
+      "takeaway": "~$75 DIY rack pays off across years of compact spring trays."
+     },
+     {
+      "label": "University of Maryland Extension",
+      "detail": "2–6\" general · drops to 1–2\" once potted up",
+      "value": "2–6\" · 14–16 HR",
+      "status": "good",
+      "takeaway": "Use an inexpensive outlet timer for consistent daily light cycles."
+     },
+     {
+      "label": "Iowa State University Extension",
+      "detail": "Extra clearance for higher-output modern LED shop lights",
+      "value": "4–6\" · 12–16 HR",
+      "status": "warn",
+      "takeaway": "Prevents leaf scorch under intense LEDs while blocking legginess."
+     }
+    ],
+    "footerCallout": "Adjustable chains + $10 outlet timer = uniform thick stems across every cell"
+   },
+   "claim": "C14 C15",
+   "hold": 8.5,
+   "topic": "grow_light_stocky"
+  },
+  {
+   "id": "110-40",
+   "t": "V",
+   "a": "Why's there a gap? Cool fluorescents hover right over foliage,",
+   "show": "Đèn shop-light treo dây xích cách ngọn khay cây ớt con thân mập lá xanh đậm chỉ 3 inch",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Clean documentary shot of a hanging white LED shop-light fixture suspended on thin silver chains just three inches above a uniform tray of short, stocky, dark-green bell pepper seedlings glowing crisply on a wooden rack. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "grow_light_stocky",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C14 C15",
+   "files": [
+    "110-40.mp4"
+   ]
+  },
+  {
+   "id": "110-41",
+   "t": "S",
+   "a": "Keep your shop light adjustable on an outlet timer,",
+   "show": "Stock thực tế: giàn đèn trồng cây trong nhà chiếu sáng đều khay cây con xanh mướt",
+   "q": [
+    "indoor grow light seedlings shelf plants",
+    "young green vegetable seedlings tray indoor"
+   ],
+   "alt": "young green vegetable seedlings tray indoor",
+   "topic": "grow_light_stocky",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C15"
+  },
+  {
+   "id": "110-42",
+   "t": "V",
+   "a": "Watering changes here too, since pepper roots stall fast",
+   "show": "Tay đặt nhẹ khay ươm ớt vào khay nước nông 1–2 inch tưới thấm ngược",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up of hands gently lowering a black seedling cell tray of young green bell pepper sprouts into a shallow dark tray holding one inch of clear water for bottom watering on a butcher-block counter, water wicking neatly through bottom holes. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "bottom_water",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C16",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "BOTTOM WATERING",
+    "heroText": "3–10 MIN",
+    "subText": "1–2\" pan water · Lift out · No puddles",
+    "accent": "water",
+    "icon": "drop",
+    "position": "top-right",
+    "duration_s": 4.4
+   },
+   "files": [
+    "110-42.mp4",
+    "110-42-2.mp4"
+   ]
+  },
+  {
+   "id": "110-43",
+   "t": "V",
+   "a": "and lift it out so tender roots don't sit in puddles.",
+   "show": "Tay nhấc khay ươm ớt ra khỏi chậu nước cho ráo đáy trên bàn gỗ sáng",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up of hands smoothly lifting a dark watered seedling flat out of a shallow water pan so excess clear droplets drain back down cleanly, keeping tender young pepper roots oxygenated. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "bottom_water",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C16",
+   "files": [
+    "110-43.mp4"
+   ]
+  },
+  {
+   "id": "110-44",
+   "t": "V",
+   "a": "Yet even with bright lights and steady water, clean seed-starting mix can freeze",
+   "show": "Cận macro cây ớt con nhỏ còi lá vàng nhạt đứng hình trong giá thể sạch không dinh dưỡng",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Macro close-up of tiny stunted pale yellowish-green bell pepper seedlings sitting stalled in bright clean sterile coco-coir and white perlite seed-starting mix, leaves noticeably pale and small from zero nutrients. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "stalled_mix",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C17",
+   "files": [
+    "110-44.mp4"
+   ]
+  },
+  {
+   "id": "110-45",
+   "t": "V",
+   "a": "Window number three lands around weeks three and four,",
+   "show": "RED 100mm macro: cây ớt chuông con mở cặp lá thật đầu tiên bên trên 2 lá mầm hẹp",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Razor-sharp botanical macro of a healthy young bell pepper seedling showing its two narrow oval lower seed leaves (cotyledons) below and its crisp first pair of glossy dark-green true pepper leaves opening cleanly at the center. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "first_true_leaves",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C17 C18",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "WINDOW #3 · WEEKS 3–4",
+    "title": "First True Leaves, Feeding & Potting Up",
+    "subtitle": "Unfreezing plain mix, adding airflow & protecting indoor pets",
+    "accent": "water",
+    "duration_s": 4.2
+   },
+   "files": [
+    "110-45.mp4"
+   ]
+  },
+  {
+   "id": "110-46",
+   "t": "S",
+   "a": "Two commenters under a huge pepper video asked why seedlings sat stuck",
+   "show": "Stock thực tế: cận cảnh khay cây giống non màu xanh dưới ánh sáng tự nhiên",
+   "q": [
+    "seedlings growing in starter tray closeup",
+    "green vegetable sprouts potting soil tray"
+   ],
+   "alt": "green vegetable sprouts potting soil tray",
+   "topic": "first_true_leaves",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C17"
+  },
+  {
+   "id": "110-47",
+   "t": "G",
+   "a": "Here's why that bag label matters so much.",
+   "show": "thẻ BẢNG BẤT ĐỒNG CITE_ZONE #3 (D3): giá thể có sẵn phân ≥6 tuần (UMD) vs giá thể trơn bón 1/4–1/2 liều",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "FERTILIZER BAG SPLIT · D3",
+    "title": "When & How Strong to Feed Pepper Seedlings",
+    "subtitle": "Read the bag first: pre-charged potting mix vs. plain soilless starter mix",
+    "badgeRight": "4-SCHOOL TABLE",
+    "source": "UMD · Iowa State · Utah State · Clemson Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "University of Maryland (Charged Mix)",
+      "detail": "Most commercial potting mixes include starter fertilizer",
+      "value": "≥ 6 WEEKS",
+      "status": "good",
+      "takeaway": "Skip extra fertilizer early if your bag already includes starter food."
+     },
+     {
+      "label": "Iowa State (Plain Soilless Mix)",
+      "detail": "Start dilute liquid food once first true leaves appear",
+      "value": "¼ STRENGTH",
+      "status": "good",
+      "takeaway": "Gentle starter dose wakes up stalled coir/peat seedlings safely."
+     },
+     {
+      "label": "Utah State (Plain Soilless Mix)",
+      "detail": "Balanced water-soluble fertilizer on a steady cadence",
+      "value": "½ STRENGTH WKLY",
+      "status": "good",
+      "takeaway": "Builds rich dark-green leaves and thick stems before potting up."
+     },
+     {
+      "label": "Clemson Extension (Salt Prevention)",
+      "detail": "Alternate liquid feed with plain clear watering",
+      "value": "EVERY OTHER",
+      "status": "warn",
+      "takeaway": "Flushes excess mineral salts; rinse any stray fertilizer off leaves."
+     }
+    ],
+    "footerCallout": "Plain coir/peat mix = ZERO nutrients → feed ¼–½ strength at first true leaves"
+   },
+   "claim": "C17 C18",
+   "hold": 8.5,
+   "topic": "dilute_feed"
+  },
+  {
+   "id": "110-48",
+   "t": "V",
+   "a": "Check your bag: if it's plain seed-starting mix with no slow-release food,",
+   "show": "Tay rót dung dịch phân lỏng pha loãng vào khay đáy cây ớt con có cặp lá thật đầu tiên",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up of hands pouring pale diluted liquid plant fertilizer gently from a small glass measuring pitcher into the base of a tray of healthy young green bell pepper seedlings with first true leaves on a sunlit wooden bench. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and work surface, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm Cooke prime, natural soft kitchen window light, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "dilute_feed",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C18",
+   "files": [
+    "110-48.mp4",
+    "110-48-2.mp4"
+   ]
+  },
+  {
+   "id": "110-49",
+   "t": "V",
+   "a": "Once two true leaves open up, set a small fan nearby for a gentle sway",
+   "show": "Chiếc quạt bàn mini thổi gió nhẹ làm khay cây ớt con rung rinh đều đặn giúp cứng thân",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Medium documentary shot of a compact matte-white quiet desk fan set on low speed on a wooden table creating a soft gentle breeze that makes the dark-green leaves of a tray of sturdy bell pepper seedlings sway subtly. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "gentle_fan",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C19",
+   "files": [
+    "110-49.mp4",
+    "110-49-2.mp4"
+   ]
+  },
+  {
+   "id": "110-50",
+   "t": "S",
+   "a": "This three-to-four-week window's also when you give crowded peppers room.",
+   "show": "Stock thực tế: sang bầu cây giống non từ vỉ ươm sang chậu riêng rộng rãi",
+   "q": [
+    "transplanting seedlings into bigger pots hands",
+    "potting up young green seedlings garden soil"
+   ],
+   "alt": "potting up young green seedlings garden soil",
+   "topic": "potting_up",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C20"
+  },
+  {
+   "id": "110-51",
+   "t": "V",
+   "a": "Move bell peppers into individual pots giving nine to sixteen square inches",
+   "show": "Khay các bầu cây ớt con 4 inch xếp đều tăm tắp trên bàn gỗ sáng sau khi tách bầu",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Overhead view of six individual 4-inch black nursery pots freshly planted with sturdy young green bell pepper seedlings neatly spaced out on a clean butcher-block counter beside dark airy potting mix. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on warm wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no digits, no logos.",
+   "rig": "VENICE_TOP",
+   "topic": "potting_up",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C20",
+   "files": [
+    "110-51.mp4",
+    "110-51-2.mp4"
+   ]
+  },
+  {
+   "id": "110-52",
+   "t": "V",
+   "a": "Here's a non-negotiable rule: always lift a baby pepper by its seed leaves, never by its stem.",
+   "show": "RED 100mm macro: hai đầu ngón tay nâng cây ớt con CHỈ bằng hai lá mầm, tuyệt đối không kẹp thân",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Extreme macro close-up of thumb and forefinger gently holding a baby bell pepper seedling STRICTLY by one tiny oval green seed leaf (cotyledon) with roots dangling cleanly in mid-air above a 4-inch pot of dark potting soil — fingers never touch or pinch the fragile green stem. ONLY the hands and wrists of an older woman wearing a cream cable-knit sweater cuff (short clean nails, one plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays completely locked on the close-up action, never tilts up and never pulls back. Shot on RED V-RAPTOR 8K, 85mm macro cinema lens, natural window daylight, crisp organic detail, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "hold_seed_leaves",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C20",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "NON-NEGOTIABLE RULE",
+    "heroText": "SEED LEAVES ONLY",
+    "subText": "Never pinch the stem · 9–16 sq in per plant",
+    "accent": "danger",
+    "icon": "hand",
+    "position": "top-right",
+    "duration_s": 4.6
+   },
+   "files": [
+    "110-52.mp4",
+    "110-52-2.mp4"
+   ]
+  },
+  {
+   "id": "110-53",
+   "t": "G",
+   "a": "Before you set those trays on a low indoor shelf, let's clear up one pet-safety warning.",
+   "show": "thẻ CẢNH BÁO YMYL ASPCA: ớt chuông ăn vs ớt cảnh độc Solanum pseudocapsicum + số tổng đài (888) 426-4435",
+   "card": {
+    "kind": "source_spotlight",
+    "skin": "parchment",
+    "kicker": "ASPCA ANIMAL POISON CONTROL · YMYL SAFETY",
+    "title": "Edible Bell Pepper vs. Toxic Ornamental Pepper",
+    "subtitle": "Do not confuse edible seedlings with Jerusalem / Winter Cherry plants",
+    "badgeRight": "(888) 426-4435",
+    "source": "ASPCA Animal Poison Control · Toxic & Non-Toxic Plants Database",
+    "institution": "ASPCA Animal Poison Control",
+    "docCode": "Hotline: (888) 426-4435",
+    "docSubtitle": "24/7 Veterinary Toxicology Reference",
+    "stampLabel": "PET SAFETY",
+    "excerptBefore": "Sweet bell peppers (Capsicum annuum) are not on the ASPCA toxic plants list, though chewed leaves can still cause vomiting or mild stomach upset.",
+    "highlightedQuote": "Ornamental Pepper (Solanum pseudocapsicum — Jerusalem or Winter Cherry) IS listed toxic to dogs, cats, and horses.",
+    "excerptAfter": "Keep all indoor trays elevated out of pet reach, and keep tobacco products away from peppers (Tobacco Mosaic Virus).",
+    "takeawayLabel": "IF A PET CHEWS UNKNOWN FOLIAGE",
+    "takeawayHeadline": "Call Vet or (888) 426-4435",
+    "takeawayPoints": [
+     "Bell Pepper (Capsicum annuum): Not ASPCA toxic; avoid leaf chewing.",
+     "Ornamental Pepper (Solanum pseudocapsicum): Toxic — keep away.",
+     "Wash hands & keep tobacco away to prevent TMV on seedlings."
+    ],
+    "rightFooter": "ASPCA Animal Poison Control Center · (888) 426-4435"
+   },
+   "claim": "C21 C22",
+   "hold": 7.5,
+   "topic": "ornamental_compare"
+  },
+  {
+   "id": "110-54",
+   "t": "V",
+   "a": "The real hazard's Ornamental Pepper, Solanum pseudocapsicum",
+   "show": "Tĩnh vật đối chiếu: bên trái cây ớt chuông non lá xanh vs bên phải cây ớt cảnh quả bi tròn đỏ cam (Solanum pseudocapsicum)",
+   "p": "Clean documentary still-life side-by-side comparison on a bright wooden table with NO pets and NO people: on the left, a plain potted green bell pepper seedling with broad leaves and zero fruit; on the right, a small potted Jerusalem Cherry (Solanum pseudocapsicum) houseplant covered in small round glossy marble-like red-orange berries. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "ornamental_compare",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C21",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "ASPCA POISON CONTROL",
+    "heroText": "(888) 426-4435",
+    "subText": "Keep trays high · Don't confuse with Jerusalem Cherry",
+    "source": "ASPCA.org",
+    "accent": "danger",
+    "icon": "phone",
+    "position": "top-right",
+    "duration_s": 5.0
+   },
+   "files": [
+    "110-54.mp4",
+    "110-54-2.mp4"
+   ]
+  },
+  {
+   "id": "110-55",
+   "t": "S",
+   "a": "Keep seedling trays out of pet reach, don't mix up ornamental winter cherries",
+   "show": "Stock thực tế: chó mèo nằm ngủ yên bình trên sofa phòng khách hoàn toàn tách biệt khỏi cây trồng",
+   "q": [
+    "dog sleeping living room sofa sunny home",
+    "calm pet cat resting indoors sofa window"
+   ],
+   "alt": "calm pet cat resting indoors sofa window",
+   "topic": "pets_safe_room",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C21"
+  },
+  {
+   "id": "110-56",
+   "t": "V",
+   "a": "And keep tobacco products away from pepper seedlings indoors or out,",
+   "show": "Tay rửa sạch gọn gàng bên bồn rửa trước khi chăm khay cây ớt chuông con khỏe mạnh trên kệ cao",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Clean documentary shot of a neat elevated wooden indoor plant shelf holding uniform trays of vibrant healthy dark-green bell pepper seedlings high off the floor out of reach in bright daylight. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "grow_light_stocky",
+   "look": "GD-Day-Natural",
+   "lock": "REAL",
+   "claim": "C22",
+   "files": [
+    "110-56.mp4",
+    "110-56-2.mp4"
+   ]
+  },
+  {
+   "id": "110-57",
+   "t": "V",
+   "a": "Window number four runs weeks six through eight,",
+   "show": "Khay cây ớt chuông con cứng cáp đặt ngoài hiên gỗ râm mát ánh nắng nhẹ dịu để luyện nắng",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Wide establishing shot of a tray of healthy 4-inch potted green bell pepper plants sitting outdoors on a shaded weathered wooden porch bench in soft diffused overcast morning spring daylight, backyard lawn softly blurred behind. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "harden_off",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C23",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "WINDOW #4 · WEEKS 6–8",
+    "title": "Hardening Off, Bud Pinching & Warm Soil",
+    "subtitle": "Transitioning stocky transplants safely into the backyard",
+    "accent": "green",
+    "duration_s": 4.2
+   },
+   "files": [
+    "110-57.mp4",
+    "110-57-2.mp4"
+   ]
+  },
+  {
+   "id": "110-58",
+   "t": "S",
+   "a": "Set pepper trays outside in shade or cloudy light during the day,",
+   "show": "Stock thực tế: khay cây rau con đặt ngoài hiên râm vườn nhà buổi sáng",
+   "q": [
+    "potted vegetable seedlings outdoor garden bench",
+    "spring garden raised beds backyard morning"
+   ],
+   "alt": "spring garden raised beds backyard morning",
+   "topic": "harden_off",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C23"
+  },
+  {
+   "id": "110-59",
+   "t": "V",
+   "a": "By transplant day, you're aiming for dark green, stocky peppers five to eight inches tall",
+   "show": "Cận cảnh cây ớt chuông giống chuẩn xuất vườn: cao 6–7 inch, thân mập, 7–8 lá xanh đậm khỏe",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Documentary portrait shot of one exemplary, sturdy, 7-inch-tall dark-green bell pepper transplant with a thick upright woody-green stem and eight lush mature leaves standing in a 4-inch pot on an outdoor cedar potting bench. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "stocky_transplant",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C24",
+   "files": [
+    "110-59.mp4",
+    "110-59-2.mp4"
+   ]
+  },
+  {
+   "id": "110-60",
+   "t": "V",
+   "a": "Stick to what actually works: pinch out any early flower buds and tiny fruit before you transplant.",
+   "show": "RED 100mm macro: hai đầu ngón tay ngắt gọn đúng nụ hoa nhỏ xíu ở chạc cành cây ớt giống",
+   "p": "Macro close-up of gardener's thumb and forefinger cleanly pinching off ONLY one tiny unopened white flower bud tucked at the branch fork of a stocky 7-inch dark-green bell pepper transplant, leaving the sturdy main stem and all healthy green leaves completely intact and untouched. ONLY the hands and wrists of an older gardener wearing rolled light denim sleeves (short clean nails, plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and garden bed, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm prime, soft overcast spring garden daylight, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "pinch_bud",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C24",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "PRE-TRANSPLANT MOVE",
+    "heroText": "PINCH BUDS ONLY",
+    "subText": "Builds roots & branches first · Don't bruise stem",
+    "accent": "green",
+    "icon": "scissors",
+    "position": "top-right",
+    "duration_s": 4.5
+   },
+   "files": [
+    "110-60.mp4",
+    "110-60-2.mp4"
+   ]
+  },
+  {
+   "id": "110-61",
+   "t": "V",
+   "a": "so nipping those early buds lets them build roots and branches first",
+   "show": "Cận cảnh bộ rễ trắng khỏe và tán lá xanh đậm rậm đều của cây ớt giống sẵn sàng trồng vườn",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up of a robust, bushy, compact 7-inch green bell pepper transplant with strong branching nodes and thick woody stem standing proudly on a cedar garden bench in warm spring light. Still-life botanical macro with NO person, NO hands, NO face. Shot on RED V-RAPTOR 8K, Canon 100mm f/2.8L macro cinema lens, razor-sharp micro-texture, natural window daylight, velvety shallow depth of field, slow motorized slider push-in, BBC Green Planet natural history style, 24fps. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "stocky_transplant",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C24",
+   "files": [
+    "110-61.mp4"
+   ]
+  },
+  {
+   "id": "110-62",
+   "t": "G",
+   "a": "Now carry that spare thermometer out back — it's worth its weight in gold",
+   "show": "thẻ BẢNG BẤT ĐỒNG CITE_ZONE #4 (D4): nhiệt đất 60°F USU vs 65°F UMD, đêm <55–60°F rụng hoa, khoảng cách & chậu 5-gal",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "OUTDOOR SOIL & MULCH SPLIT · D4",
+    "title": "When Garden Soil Is Truly Warm Enough for Peppers",
+    "subtitle": "Frost-free air isn't enough — cold ground stalls roots and drops blooms",
+    "badgeRight": "REGIONAL SPLIT",
+    "source": "Utah State University Extension · University of Maryland Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Utah State University Extension",
+      "detail": "Plant after frost once soil warms; wait for 75°F before organic mulch",
+      "value": "60°F SOIL / 75°F MULCH",
+      "status": "good",
+      "takeaway": "Early organic mulch insulates cold soil and slows early pepper roots."
+     },
+     {
+      "label": "University of Maryland Extension",
+      "detail": "Cooler ground makes transplanted peppers 'just sit there'",
+      "value": "65°F SOIL MIN",
+      "status": "good",
+      "takeaway": "Wait an extra warm week if nights still dip chilly in your region."
+     },
+     {
+      "label": "Nighttime Temperature Cutoff",
+      "detail": "Chilly spring nights cause early pepper flowers to drop",
+      "value": "< 55–60°F DROPS",
+      "status": "warn",
+      "takeaway": "Transplant on a cool overcast afternoon once nights settle warmer."
+     },
+     {
+      "label": "Bed Spacing & Container Minimum",
+      "detail": "Generous airflow in raised beds or deep patio containers",
+      "value": "12–18\" · 5-GAL MIN",
+      "status": "good",
+      "takeaway": "Gives deep root mass for 70–85 day harvest to green bells."
+     }
+    ],
+    "footerCallout": "Test raised-bed soil with your spare thermometer BEFORE adding organic mulch"
+   },
+   "claim": "C25 C26",
+   "hold": 8.5,
+   "topic": "outdoor_thermometer"
+  },
+  {
+   "id": "110-63",
+   "t": "V",
+   "a": "Frost-free air isn't enough: chilly nights still drop blossoms,",
+   "show": "Tay cắm nhiệt kế đầu dò inox vào đất luống vườn ấm nắng trước khi trồng cây ớt giống",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up of gardener hands inserting a clean stainless-steel digital soil probe thermometer (angled sideways with a completely blank dark display screen and zero visible digits) into rich dark crumbly raised-bed garden soil beside a waiting 4-inch potted green bell pepper transplant. ONLY the hands and wrists of an older gardener wearing rolled light denim sleeves (short clean nails, plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and garden bed, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm prime, soft overcast spring garden daylight, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "outdoor_thermometer",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C25",
+   "files": [
+    "110-63.mp4",
+    "110-63-2.mp4"
+   ]
+  },
+  {
+   "id": "110-64",
+   "t": "V",
+   "a": "If you're setting peat or coir pots straight into that warm pepper bed,",
+   "show": "Tay mở đáy bầu giấy than bùn và xé bỏ toàn bộ viền miệng chậu dưới mặt đất luống vườn",
+   "p": "Young bell pepper seedlings strictly have ZERO flowers and ZERO fruit — foliage and stems only. Close-up of gardener hands gently tearing off the exposed top brown paper rim of a biodegradable peat pot holding a stocky green bell pepper transplant right below the dark raised-bed soil line so no dry pot edge sticks up into the air. ONLY the hands and wrists of an older gardener wearing rolled light denim sleeves (short clean nails, plain gold band ring) are in frame — no head, no face, no body ever enters the shot; camera stays locked tight on hands and garden bed, never tilts up and never pulls back. Shot on ARRI ALEXA 35, 50mm prime, soft overcast spring garden daylight, 24fps documentary. Strictly no text, no digits, no watermarks.",
+   "rig": "RED_MACRO",
+   "topic": "peat_pot_tear",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C25",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "PEAT / COIR POT FIX",
+    "heroText": "TEAR RIM DOWN",
+    "subText": "Open base & bury rim below soil line",
+    "accent": "warm",
+    "icon": "layers",
+    "position": "top-right",
+    "duration_s": 4.4
+   },
+   "files": [
+    "110-64.mp4"
+   ]
+  },
+  {
+   "id": "110-65",
+   "t": "S",
+   "a": "because an exposed edge acts like a wick and dries pepper roots out.",
+   "show": "Stock thực tế: ấn nhẹ đất tơi ẩm quanh gốc cây giống mới trồng trong luống vườn",
+   "q": [
+    "planting seedling raised bed garden soil hands",
+    "backyard vegetable garden soil planting"
+   ],
+   "alt": "backyard vegetable garden soil planting",
+   "topic": "peat_pot_tear",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C25"
+  },
+  {
+   "id": "110-66",
+   "t": "S",
+   "a": "From transplant day, plan on seventy to eighty-five days to full-size green bells,",
+   "show": "Stock thực tế: cây ớt chuông vườn mùa hè sai quả xanh và đỏ chín bóng dưới nắng ấm",
+   "q": [
+    "bell pepper plant ripe red green garden",
+    "harvesting fresh bell peppers backyard garden"
+   ],
+   "alt": "harvesting fresh bell peppers backyard garden",
+   "topic": "harvest_peppers",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C26",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "HARVEST TIMELINE",
+    "heroText": "70–85 DAYS",
+    "subText": "Full green bells · +2–3 wks on vine for red",
+    "accent": "green",
+    "icon": "calendar",
+    "position": "top-right",
+    "duration_s": 4.2
+   }
+  },
+  {
+   "id": "110-67",
+   "t": "V",
+   "a": "Before you open a single seed packet tonight, grab a spare kitchen thermometer",
+   "show": "Ánh đèn bếp ấm buổi tối: nhiệt kế đầu dò đặt gọn cạnh khay ươm trên mặt gỗ sẵn sàng kiểm nhiệt",
+   "p": "Warm evening kitchen lamp light overhead flat-lay: a sleek blank-screen stainless-steel soil probe thermometer resting neatly beside a clean black seed-starting tray and plain kraft seed packet on a butcher-block counter. Overhead top-down flat-lay shot on Sony VENICE 2, 50mm cinema prime, even soft north-window daylight on warm wood counter, clean documentary composition, subtle slow push-in, 24fps. Strictly no faces, no text, no digits, no logos.",
+   "rig": "VENICE_TOP",
+   "topic": "evening_callback",
+   "look": "GD-Holiday-Interior",
+   "lock": "REAL",
+   "claim": "C01",
+   "files": [
+    "110-67.mp4"
+   ]
+  },
+  {
+   "id": "110-68",
+   "t": "V",
+   "a": "Want to keep those bell pepper plants producing past one season?",
+   "show": "Cây ớt chuông xanh khỏe đặt gọn 1/3 bên trái khung hình, 2/3 bên phải tường ván sáng thoáng cho End Screen nối Phần 1",
+   "p": "A lush healthy dark-green potted bell pepper plant positioned cleanly in the left third of the frame on a sunlit cedar garden bench in warm golden morning light, while the right two-thirds is a calm uncluttered softly-blurred white shiplap wall leaving open space for YouTube end-screen cards. Shot on ARRI ALEXA 35, 35mm Cooke cinema lens, soft diffused natural daylight 5400K, natural organic foliage greens, subtle 35mm fine grain, slow locked slider drift, 24fps documentary. Strictly no faces, no heads, no text, no digits, no watermarks.",
+   "rig": "ARRI_WIDE",
+   "topic": "end_screen",
+   "look": "GD-Golden-Hour",
+   "lock": "REAL",
+   "claim": "C26",
+   "files": [
+    "110-68.mp4",
+    "110-68-2.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+TRỤC CHÍNH:         6 đối chiếu — bình thủy tinh trong thay nước 2–3 tuần (gây mùi, muỗi, tảo, vàng lá) vs hệ bình tối màu thay nước 7 ngày + phân loãng 1/4 cho phòng thiếu sáng
+LỜI HỨA (1 câu):    chọn đúng cây chịu thiếu sáng sống được trong nước và tối nay dựng xong bình nước sạch không mùi, không muỗi, không cháy rễ
+ĐỐI THỦ ĐÃ NÓI:     (4 transcript: syQmi03Xwp4, fD5DyTryDkI, fishaN87OdE, HVh59_-aTZ0) liệt kê 7–30 cây cơ bản (Pothos, Lucky Bamboo, Philodendron, Spider, Aglaonema, Arrowhead, Peace Lily), cắt dưới đốt, bỏ lá dưới mực nước, khuyên chung chung "thay nước 2–3 tuần/lần" và "ít tốn công"
+3 LỖ HỔNG:          1) 0/4 đối thủ nhắc đến muỗi, mùi hôi hay cách chặn tảo — cả 4 khuyên thay nước 2–3 tuần (chậm hơn chu kỳ muỗi ≤1 tuần); syQmi03Xwp4 (67,9K view) nói sai 6/7 cây là an toàn chó mèo theo ASPCA
+                    2) Câu hỏi thật lặp lại dưới cTuGnXMSdnw (987K view): căn hộ thiếu nắng trực tiếp, lịch thay nước 8–10 ngày, loại phân bón lỏng, Aglaonema úng đất, Peace Lily (32 likes), an toàn chó mèo
+                    3) Thiếu định lượng ánh sáng cửa sổ (25–100 fc, bác "zero sunlight") + thiếu phân loại trung thực cây sống bền vs ngắn hạn và liều phân loãng 1/4 theo mùa

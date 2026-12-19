@@ -1,0 +1,1757 @@
+{
+ "topics": {
+  "mushy_water_hook": [
+   "112-01"
+  ],
+  "seed_vs_cutting": [
+   "112-02",
+   "112-06"
+  ],
+  "rosemary_bush": [
+   "112-03"
+  ],
+  "first_step_snip": [
+   "112-04"
+  ],
+  "water_warning": [
+   "112-05",
+   "112-13"
+  ],
+  "rosemary_clone": [
+   "112-07"
+  ],
+  "two_zones_stem": [
+   "112-08"
+  ],
+  "sanitize_gear": [
+   "112-09",
+   "112-10"
+  ],
+  "rosemary_prep": [
+   "112-11"
+  ],
+  "grocery_pack": [
+   "112-12"
+  ],
+  "perlite_vs_water": [
+   "112-14"
+  ],
+  "extension_split_1": [
+   "112-15"
+  ],
+  "comment_checkin": [
+   "112-16"
+  ],
+  "oxygen_soil": [
+   "112-17"
+  ],
+  "powder_vs_honey": [
+   "112-18",
+   "112-19"
+  ],
+  "honey_trial_card": [
+   "112-20"
+  ],
+  "water_setup": [
+   "112-21"
+  ],
+  "perlite_bag_setup": [
+   "112-22"
+  ],
+  "humidity_vent": [
+   "112-23"
+  ],
+  "rooting_speed": [
+   "112-24"
+  ],
+  "perlite_roots_wait": [
+   "112-25"
+  ],
+  "one_inch_roots": [
+   "112-26",
+   "112-29"
+  ],
+  "mediterranean_cliffs": [
+   "112-27",
+   "112-28"
+  ],
+  "pot_cross_section": [
+   "112-30"
+  ],
+  "clay_potting": [
+   "112-31",
+   "112-35"
+  ],
+  "gentle_watering": [
+   "112-32"
+  ],
+  "winter_indoor_trap": [
+   "112-33",
+   "112-34"
+  ],
+  "sun_and_light": [
+   "112-36"
+  ],
+  "grow_light_indoor": [
+   "112-37"
+  ],
+  "winter_frost_yard": [
+   "112-38",
+   "112-41"
+  ],
+  "usda_zones_card": [
+   "112-39"
+  ],
+  "arp_mulch_wall": [
+   "112-40"
+  ],
+  "pinching_tips": [
+   "112-42"
+  ],
+  "aspca_pet_card": [
+   "112-43"
+  ],
+  "pets_safe_yard": [
+   "112-44"
+  ],
+  "summary_4fixes": [
+   "112-45"
+  ],
+  "end_screen_part1": [
+   "112-46"
+  ]
+ },
+ "topic_fallback": {
+  "mushy_water_hook": [
+   "water_warning",
+   "water_setup",
+   "perlite_vs_water",
+   "rosemary_bush",
+   "humidity_vent",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "seed_vs_cutting": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "rosemary_bush": [
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "first_step_snip": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "water_warning": [
+   "water_setup",
+   "perlite_vs_water",
+   "rosemary_bush",
+   "humidity_vent",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting",
+   "gentle_watering"
+  ],
+  "rosemary_clone": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "two_zones_stem": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "oxygen_soil"
+  ],
+  "sanitize_gear": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "rosemary_prep": [
+   "rosemary_bush",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "grocery_pack": [
+   "rosemary_clone",
+   "rosemary_prep",
+   "rosemary_bush",
+   "sanitize_gear",
+   "perlite_vs_water",
+   "oxygen_soil",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "perlite_vs_water": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil"
+  ],
+  "extension_split_1": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "comment_checkin": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "oxygen_soil": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "clay_potting"
+  ],
+  "powder_vs_honey": [
+   "rosemary_clone",
+   "rosemary_prep",
+   "rosemary_bush",
+   "sanitize_gear",
+   "perlite_vs_water",
+   "oxygen_soil",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "honey_trial_card": [
+   "rosemary_clone",
+   "rosemary_prep",
+   "rosemary_bush",
+   "sanitize_gear",
+   "perlite_vs_water",
+   "oxygen_soil",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "water_setup": [
+   "water_warning",
+   "perlite_vs_water",
+   "rosemary_bush",
+   "humidity_vent",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting",
+   "gentle_watering"
+  ],
+  "perlite_bag_setup": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "humidity_vent": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "rooting_speed": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "perlite_roots_wait": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "one_inch_roots": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "mediterranean_cliffs": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "pot_cross_section": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "clay_potting": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil"
+  ],
+  "gentle_watering": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil"
+  ],
+  "winter_indoor_trap": [
+   "winter_frost_yard",
+   "arp_mulch_wall",
+   "clay_potting",
+   "sun_and_light",
+   "grow_light_indoor",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting",
+   "gentle_watering"
+  ],
+  "sun_and_light": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil"
+  ],
+  "grow_light_indoor": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "winter_frost_yard": [
+   "winter_indoor_trap",
+   "arp_mulch_wall",
+   "clay_potting",
+   "sun_and_light",
+   "grow_light_indoor",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting",
+   "gentle_watering"
+  ],
+  "usda_zones_card": [
+   "winter_frost_yard",
+   "winter_indoor_trap",
+   "arp_mulch_wall",
+   "clay_potting",
+   "sun_and_light",
+   "grow_light_indoor",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting"
+  ],
+  "arp_mulch_wall": [
+   "winter_frost_yard",
+   "winter_indoor_trap",
+   "clay_potting",
+   "sun_and_light",
+   "grow_light_indoor",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem",
+   "oxygen_soil",
+   "clay_potting",
+   "gentle_watering"
+  ],
+  "pinching_tips": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "aspca_pet_card": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "pets_safe_yard": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "summary_4fixes": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ],
+  "end_screen_part1": [
+   "rosemary_bush",
+   "rosemary_prep",
+   "oxygen_soil",
+   "clay_potting",
+   "sun_and_light",
+   "perlite_vs_water",
+   "rosemary_clone",
+   "gentle_watering",
+   "rosemary_bush",
+   "rosemary_prep",
+   "rosemary_clone",
+   "two_zones_stem"
+  ]
+ },
+ "topic_last": [
+  "rosemary_bush",
+  "rosemary_prep",
+  "rosemary_clone",
+  "two_zones_stem",
+  "oxygen_soil",
+  "clay_potting",
+  "gentle_watering",
+  "perlite_vs_water",
+  "sun_and_light",
+  "grow_light_indoor",
+  "winter_frost_yard",
+  "arp_mulch_wall",
+  "water_setup",
+  "water_warning",
+  "humidity_vent",
+  "perlite_roots_wait",
+  "comment_checkin",
+  "sanitize_gear",
+  "pinching_tips",
+  "mediterranean_cliffs"
+ ],
+ "no_borrow": [
+  "112-12",
+  "112-19",
+  "112-22",
+  "112-29",
+  "112-43",
+  "112-44",
+  "112-46",
+  "112-09",
+  "112-26"
+ ],
+ "video": "big-idea-112-grow-rosemary-from-cuttings",
+ "script": "script.md",
+ "wpm": 142.5,
+ "bible": "garden-doc-v1",
+ "look": "GD-Day-Natural",
+ "style": "Photorealistic American home-garden documentary: sunlit kitchen wooden windowsill, clean potting bench, damp white perlite & terracotta clay pots, Mediterranean coastal rock cliffs, crisp winter evergreens, wood-chip mulched beds against brick walls. Faceless framing: hands/wrists only when trimming or potting, strictly NO faces or heads. Zero logos/stickers on grocery clamshell pack. Natural color science, true-to-life greens, 24fps.",
+ "negative": "text, captions, letters, numbers, logos, brand labels, stickers, barcodes, watermarks, faces, heads, flowers on young cuttings, glass of water on success side, essential oil bottle near pets",
+ "rules": {
+  "max_uses_per_clip": 2,
+  "no_repeat": true,
+  "ai_only_if_stock_missing": false,
+  "ai_label_on_screen": false,
+  "voice": "Quentin ElevenLabs, voice/voice.words.json (142.5 wpm · 825.5s · 0 hum)",
+  "an_toan": "0 logo trên hộp siêu thị; thẻ 10% Bleach (1:9) 10 min rinse & ventilate; thẻ scope UH CTAHR Hibiscus 450; CITE_ZONE #1 & #4 đủ nguồn .edu; ASPCA non-toxic / không tinh dầu gần thú cưng; End Screen 1/3 trái nối Part 1 9qcpNPXL4f8; Altered Content YES (L34); en-US only (L28) | v2: 100% real 24fps Muse + HD stock, 0 zoompan still images, 0 aspect stretch."
+ },
+ "scenes": [
+  {
+   "id": "112-01",
+   "t": "S",
+   "a": "Why's that fresh rosemary sprig you dropped into water turning black",
+   "show": "Cốc thủy tinh nước đục trên bệ cửa sổ nắng: hai ngọn hương thảo lá ngập nước, gốc thâm đen úng mềm",
+   "topic": "mushy_water_hook",
+   "look": "GD-Day-Natural",
+   "claim": "C02 C04",
+   "q": [
+    "fresh rosemary cutting",
+    "plant roots water jar"
+   ],
+   "alt": "112-03",
+   "lock": "REAL"
+  },
+  {
+   "id": "112-02",
+   "t": "G",
+   "a": "Starting rosemary from seed isn't quick either",
+   "show": "Thẻ Remotion so sánh gieo hạt hương thảo (14–21 ngày ở 60°F · tới 3 năm mới thành bụi thu hoạch) vs giâm cành nhanh hơn",
+   "topic": "seed_vs_cutting",
+   "look": "GD-Day-Natural",
+   "hold": 6.4,
+   "claim": "C01",
+   "card": {
+    "kind": "gauge",
+    "skin": "parchment",
+    "kicker": "SEEDS VS. CUTTINGS",
+    "title": "Why Rosemary Seeds Test Your Patience",
+    "subtitle": "Germination drags on for weeks — and a harvestable bush takes years",
+    "badgeRight": "14–21 DAYS",
+    "source": "UW–Madison · Penn State · UNL Extension",
+    "metrics": [
+     {
+      "kind": "scale",
+      "label": "Seed Germination Time at ~60°F (Days)",
+      "unit": " d",
+      "min": 0,
+      "max": 28,
+      "optimalMin": 14,
+      "optimalMax": 21,
+      "currentValue": 21,
+      "currentLabel": "14–21 DAYS TO SPROUT",
+      "lowLabel": "0d Sown",
+      "midLabel": "14d Earliest",
+      "highLabel": "21d+ Slow"
+     }
+    ],
+    "takeaway": "Seeds take up to 3 years to form a real bush and don't come true to type."
+   }
+  },
+  {
+   "id": "112-03",
+   "t": "S",
+   "a": "You'll grow rosemary from cuttings way faster",
+   "show": "Cành hương thảo xanh tươi ngoài vườn nắng và cành cắt sạch trên nền sáng",
+   "topic": "rosemary_bush",
+   "look": "GD-Day-Natural",
+   "q": [
+    "fresh rosemary bush",
+    "rosemary sprigs"
+   ],
+   "alt": "112-01",
+   "lock": "REAL",
+   "claim": "C01 C03"
+  },
+  {
+   "id": "112-04",
+   "t": "S",
+   "a": "Tonight, don't grab a woody brown branch",
+   "show": "Kéo cắt vườn sạch cắt ngọn hương thảo xanh non ngay dưới mắt lá và tuốt sạch nửa dưới",
+   "topic": "first_step_snip",
+   "look": "GD-Day-Natural",
+   "q": [
+    "pruning shears cutting herb",
+    "fresh herb cutting"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C02 C04",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "TONIGHT'S FIRST STEP",
+    "heroText": "4–6\" GREEN TIP",
+    "subText": "Cut below a node · strip lower half bare",
+    "accent": "warm",
+    "icon": "check",
+    "position": "top-right",
+    "duration_s": 4.6
+   }
+  },
+  {
+   "id": "112-05",
+   "t": "S",
+   "a": "Fair warning, folks: plain water often grows weaker roots",
+   "show": "Cận cảnh cành giâm trong cốc nước kính cạnh cửa sổ sáng",
+   "topic": "water_warning",
+   "look": "GD-Day-Natural",
+   "q": [
+    "plant cutting water jar"
+   ],
+   "alt": "112-01",
+   "lock": "REAL",
+   "claim": "C05"
+  },
+  {
+   "id": "112-06",
+   "t": "S",
+   "a": "Let's start with Fix One: why the rosemary stem you pick",
+   "show": "Bụi hương thảo ngoài vườn xanh mướt và gieo hạt vào khay đất",
+   "topic": "seed_vs_cutting",
+   "look": "GD-Day-Natural",
+   "q": [
+    "rosemary garden",
+    "sowing seeds tray"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C01",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "FIX #1",
+    "title": "Pick the Right Stem",
+    "subtitle": "Clone a fresh green tip — skip seeds & old wood",
+    "accent": "warm",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "112-07",
+   "t": "S",
+   "a": "Rosemary doesn't come true to type from seed anyway",
+   "show": "Cành hương thảo cắt tươi xếp đều trên bàn gỗ/đá sạch",
+   "topic": "rosemary_clone",
+   "look": "GD-Day-Natural",
+   "q": [
+    "fresh rosemary sprigs flat lay"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C01"
+  },
+  {
+   "id": "112-08",
+   "t": "S",
+   "a": "Look closely at any rosemary branch and you'll spot two zones",
+   "show": "Nhánh hương thảo thân gỗ già dưới gốc vs ngọn xanh non mềm trên đầu",
+   "topic": "two_zones_stem",
+   "look": "GD-Day-Natural",
+   "q": [
+    "rosemary woody stem green tip"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C02"
+  },
+  {
+   "id": "112-09",
+   "t": "V",
+   "a": "Before you cut a single rosemary stem, prep your gear first",
+   "show": "Bàn làm vườn sạch sáng: 2 chậu đất nung rửa sạch úp trên khăn vải, kéo cắt bạc sạch và chai dung dịch trắng trơn không nhãn",
+   "topic": "sanitize_gear",
+   "look": "GD-Day-Natural",
+   "files": [
+    "112-09.mp4"
+   ],
+   "p": "Clean bright potting table with two clean terracotta pots drying on a white linen towel, clean silver pruning shears, folded white cotton cloth, and a plain unlabeled frosted bottle. No text, no labels, no hands, no faces.",
+   "claim": "C03",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "SANITIZE FIRST (3R SAFETY)",
+    "heroText": "10% BLEACH (1:9)",
+    "subText": "10 min soak · Rinse well & ventilate",
+    "accent": "warm",
+    "icon": "alert",
+    "position": "top-right",
+    "duration_s": 5.2
+   }
+  },
+  {
+   "id": "112-10",
+   "t": "S",
+   "a": "Swish your sharp shears or razor blade in rubbing alcohol",
+   "show": "Dụng cụ làm vườn gọn gàng và kéo cắt thảo mộc sạch sẽ",
+   "topic": "sanitize_gear",
+   "look": "GD-Day-Natural",
+   "q": [
+    "garden shears tools clean cloth"
+   ],
+   "alt": "112-09",
+   "lock": "REAL",
+   "claim": "C03"
+  },
+  {
+   "id": "112-11",
+   "t": "S",
+   "a": "Now pick a healthy, flower-free rosemary shoot three to six inches long",
+   "show": "Bụi hương thảo có nụ hoa tím cần ngắt bỏ và ngọn xanh khỏe sạch hoa",
+   "topic": "rosemary_prep",
+   "look": "GD-Day-Natural",
+   "q": [
+    "rosemary flowers bush",
+    "rosemary tips cutting"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C02 C04",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "CUTTING SPEC",
+    "heroText": "3–6 IN · 2+ NODES",
+    "subText": "Pinch off buds · strip lower half bare",
+    "accent": "green",
+    "icon": "check",
+    "position": "top-right",
+    "duration_s": 4.6
+   }
+  },
+  {
+   "id": "112-12",
+   "t": "S",
+   "a": "Working from a three-dollar store pack, give or take?",
+   "show": "Hộp nhựa trong siêu thị không nhãn/barcode đựng ngọn hương thảo tươi trên mặt bàn gỗ sáng",
+   "topic": "grocery_pack",
+   "look": "GD-Day-Natural",
+   "claim": "C04",
+   "q": [
+    "fresh rosemary cutting",
+    "plant roots water jar"
+   ],
+   "alt": "112-03",
+   "lock": "REAL"
+  },
+  {
+   "id": "112-13",
+   "t": "S",
+   "a": "Even one submerged needle starts decaying and turns a clean jar sour",
+   "show": "Cận cảnh cành giâm trong lọ thủy tinh nước trong đặt ở cửa sổ",
+   "topic": "water_warning",
+   "look": "GD-Day-Natural",
+   "q": [
+    "rosemary stem water jar"
+   ],
+   "alt": "112-01",
+   "lock": "REAL",
+   "claim": "C04 C05"
+  },
+  {
+   "id": "112-14",
+   "t": "S",
+   "a": "Now let's hit Fix Two — where most rosemary cuttings turn to mush",
+   "show": "Hỗn hợp perlite trắng thoáng khí trộn đất trồng màu tối trong chậu vườn",
+   "topic": "perlite_vs_water",
+   "look": "GD-Day-Natural",
+   "q": [
+    "perlite potting mix"
+   ],
+   "alt": "112-12",
+   "lock": "REAL",
+   "claim": "C05 C06",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "FIX #2",
+    "title": "Water vs. Perlite",
+    "subtitle": "What university extensions actually recommend",
+    "accent": "green",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "112-15",
+   "t": "G",
+   "a": "Here's where extension recommendations split between water and aerated media",
+   "show": "Thẻ Remotion CITE_ZONE #1: Đối chiếu khuyến nghị các trường đại học Mỹ giữa nước lã và giá thể thoáng khí perlite",
+   "topic": "extension_split_1",
+   "look": "GD-Day-Natural",
+   "hold": 7.6,
+   "claim": "C05 C06 C07",
+   "card": {
+    "kind": "data_table",
+    "skin": "greenhouse",
+    "kicker": "EXTENSION SPLIT · WATER VS. PERLITE",
+    "title": "Why Universities Disagree on Water Rooting",
+    "subtitle": "Direct comparison across 5 U.S. Cooperative Extension guides",
+    "badgeRight": "CITE ZONE #1",
+    "source": "Penn State · Arizona · Illinois · SDSU · UF/IFAS Extension",
+    "activeRow": -1,
+    "rows": [
+     {
+      "label": "Penn State & Arizona",
+      "detail": "Plain water still listed for stem tips",
+      "value": "WATER OK",
+      "status": "warn",
+      "takeaway": "Keep every needle strictly above water; swap jar water regularly."
+     },
+     {
+      "label": "Illinois & South Dakota St.",
+      "detail": "Skip plain water — use aerated media",
+      "value": "USE PERLITE",
+      "status": "good",
+      "takeaway": "Water roots turn out weaker & struggle when moved to potting mix."
+     },
+     {
+      "label": "UF/IFAS (Florida)",
+      "detail": "Rosemary is tough from seed or cuttings",
+      "value": "NURSERY OK",
+      "status": "warn",
+      "takeaway": "Many gardeners simply buy a healthy nursery start for speed."
+     }
+    ],
+    "footerCallout": "Our #1 rule: match water or perlite on purpose — zero leaves below the waterline."
+   }
+  },
+  {
+   "id": "112-16",
+   "t": "S",
+   "a": "Quick check-in before we unpack why: are you starting from a backyard bush",
+   "show": "Dãy chậu thảo mộc nhỏ xếp đẹp trên bệ cửa sổ nắng sáng",
+   "topic": "comment_checkin",
+   "look": "GD-Day-Natural",
+   "q": [
+    "herb pots sunny windowsill"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C04",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "JOIN THE COMMENTS",
+    "heroText": "WATER OR PERLITE?",
+    "subText": "Drop your source (bush/$3 pack) & USDA zone",
+    "accent": "green",
+    "icon": "message",
+    "position": "top-right",
+    "duration_s": 5.0
+   }
+  },
+  {
+   "id": "112-17",
+   "t": "S",
+   "a": "Here's the honest part about why: woody Mediterranean rosemary stems need oxygen",
+   "show": "Trộn đất trồng tơi xốp thoáng khí trộn đá perlite trắng bằng xẻng nhỏ và tay đeo găng",
+   "topic": "oxygen_soil",
+   "look": "GD-Day-Natural",
+   "q": [
+    "mixing perlite potting soil"
+   ],
+   "alt": "112-14",
+   "lock": "REAL",
+   "claim": "C06"
+  },
+  {
+   "id": "112-18",
+   "t": "S",
+   "a": "And here's one more twist before we set up your jar or tray",
+   "show": "Cận cảnh bàn gỗ với thảo mộc xanh và dụng cụ chuẩn bị giâm",
+   "topic": "powder_vs_honey",
+   "look": "GD-Day-Natural",
+   "q": [
+    "rosemary cuttings bench"
+   ],
+   "alt": "112-19",
+   "lock": "REAL",
+   "claim": "C08 C09"
+  },
+  {
+   "id": "112-19",
+   "t": "V",
+   "a": "Here's where rooting powder and honey split in one controlled trial",
+   "show": "Flat-lay bàn gỗ: một nhúm bột trắng nhỏ trên khăn giấy cạnh hũ trắng không nhãn, chén mật ong vàng bên phải, 3 ngọn hương thảo ở giữa",
+   "topic": "powder_vs_honey",
+   "look": "GD-Day-Natural",
+   "files": [
+    "112-19.mp4"
+   ],
+   "p": "Overhead rustic wood bench flat-lay: small pinch of white powder on folded paper towel beside blank open white jar, tiny glass ramekin of golden honey on right, three stripped green rosemary cuttings in front. No text, no labels, no hands, no faces.",
+   "claim": "C08 C09"
+  },
+  {
+   "id": "112-20",
+   "t": "G",
+   "a": "In a University of Hawaii Master Gardener trial with four hundred fifty woody hibiscus",
+   "show": "Thẻ Remotion đối chiếu số liệu thử nghiệm UH CTAHR (450 cành hibiscus gỗ, 3/4 perlite + 1/4 vermiculite — ghi rõ KHÔNG phải hương thảo trong nước)",
+   "topic": "honey_trial_card",
+   "look": "GD-Day-Natural",
+   "hold": 7.8,
+   "claim": "C09",
+   "card": {
+    "kind": "data_table",
+    "skin": "parchment",
+    "kicker": "CONTROLLED TRIAL · KEEP SCOPE STRAIGHT",
+    "title": "Rooting Powder (IBA) vs. Honey vs. Control",
+    "subtitle": "UH CTAHR · 450 Woody Hibiscus in 3/4 Perlite + 1/4 Vermiculite (NOT Rosemary in Water)",
+    "badgeRight": "450 CUTTINGS",
+    "source": "University of Hawaiʻi CTAHR Master Gardener / McBryde NTBG Trial",
+    "activeRow": 0,
+    "rows": [
+     {
+      "label": "IBA Rooting Powder",
+      "detail": "Synthetic auxin · tap off excess first",
+      "value": "44% ROOTED",
+      "status": "good",
+      "takeaway": "Heavy coating slows roots — never dip straight into the bottle."
+     },
+     {
+      "label": "Diluted Kitchen Honey",
+      "detail": "Mild sugars & gluconic acid hygiene",
+      "value": "18% ROOTED",
+      "status": "warn",
+      "takeaway": "NOT a woody rooting hormone — don't stir sugar into standing water."
+     },
+     {
+      "label": "Untreated Control",
+      "detail": "No powder, no honey — plain misted mix",
+      "value": "11% ROOTED",
+      "status": "bad",
+      "takeaway": "Vigorous fresh cuttings still benefit from sterile aerated mix."
+     }
+    ],
+    "footerCallout": "Scope check: woody hibiscus trial in misted perlite/vermiculite — NOT rosemary in jar water."
+   }
+  },
+  {
+   "id": "112-21",
+   "t": "S",
+   "a": "Now let's match the setup to the lane you picked",
+   "show": "Cốc thủy tinh sạch đựng cành giâm đón ánh sáng gián tiếp qua cửa sổ",
+   "topic": "water_setup",
+   "look": "GD-Day-Natural",
+   "q": [
+    "cutting glass jar bright window"
+   ],
+   "alt": "112-01",
+   "lock": "REAL",
+   "claim": "C04 C05"
+  },
+  {
+   "id": "112-22",
+   "t": "V",
+   "a": "Want sturdier, soil-ready roots from day one?",
+   "show": "Chậu đất nung 6 inch đầy perlite trắng trộn than bùn, 6 ngọn hương thảo cắm đều, trùm túi nilon trong giữ ẩm hé nhẹ có giọt sương mảnh",
+   "topic": "perlite_bag_setup",
+   "look": "GD-Day-Natural",
+   "files": [
+    "112-22.mp4"
+   ],
+   "p": "Sunlit indoor windowsill potting table: 6-inch clean terracotta pot with damp white coarse perlite and peat mix holding six neatly spaced upright green rosemary cuttings, loosely covered with a clear gallon plastic humidity bag propped slightly open with light mist droplets inside. No text, no labels, no hands, no faces.",
+   "claim": "C06 C07 C10",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "AERATED MIX SETUP",
+    "heroText": "50:50 PERLITE & PEAT",
+    "subText": "2\" deep · 2\" apart · ~90% humidity bag",
+    "accent": "green",
+    "icon": "droplet",
+    "position": "top-right",
+    "duration_s": 4.8
+   }
+  },
+  {
+   "id": "112-23",
+   "t": "S",
+   "a": "Nothing fancy, just don't trap a swamp",
+   "show": "Xịt sương nhẹ cho cây con trong nhà và kiểm tra dãy chậu thoáng khí trong nhà kính",
+   "topic": "humidity_vent",
+   "look": "GD-Day-Natural",
+   "q": [
+    "misting plant spray bottle",
+    "greenhouse pots airflow"
+   ],
+   "alt": "112-22",
+   "lock": "REAL",
+   "claim": "C10"
+  },
+  {
+   "id": "112-24",
+   "t": "G",
+   "a": "Rooting speed splits mainly on warmth at the base",
+   "show": "Thẻ Remotion đo tốc độ ra rễ: có tấm sưởi đáy 70–75°F (10–20 ngày) vs nhiệt độ phòng thường (4–6 tuần)",
+   "topic": "rooting_speed",
+   "look": "GD-Day-Natural",
+   "hold": 6.8,
+   "claim": "C11",
+   "card": {
+    "kind": "gauge",
+    "skin": "greenhouse",
+    "kicker": "HEAT AT THE BASE · PENN STATE",
+    "title": "Rooting Speed: Bottom Heat vs. Room Temp",
+    "subtitle": "Keep warm at the base — never yank stems out to peek",
+    "badgeRight": "10–20 DAYS",
+    "source": "Penn State Extension · Houseplant Propagation Guide",
+    "metrics": [
+     {
+      "kind": "scale",
+      "label": "Bottom Heat Temperature Sweet Spot (°F)",
+      "unit": "°F",
+      "min": 55,
+      "max": 85,
+      "optimalMin": 70,
+      "optimalMax": 75,
+      "currentValue": 73,
+      "currentLabel": "70–75°F ROSEMARY",
+      "lowLabel": "60°F Slow",
+      "midLabel": "70–75°F (10–20d)",
+      "highLabel": "75–80°F Mix Max"
+     },
+     {
+      "kind": "scale",
+      "label": "Days to Visible Roots (Aerated Mix)",
+      "unit": " d",
+      "min": 0,
+      "max": 48,
+      "optimalMin": 10,
+      "optimalMax": 20,
+      "currentValue": 42,
+      "currentLabel": "4–6 WKS NO HEAT",
+      "lowLabel": "10d Heated",
+      "midLabel": "20d Heated",
+      "highLabel": "42d Cool Sill"
+     }
+    ],
+    "takeaway": "Use a gentle tug test for root resistance — don't pull cuttings out to check."
+   }
+  },
+  {
+   "id": "112-25",
+   "t": "S",
+   "a": "On a normal sill without bottom heat, rosemary cuttings take four to six weeks",
+   "show": "Dãy chậu cây nhỏ đặt gọn cạnh cửa sổ kính sáng và đồng hồ đếm thời gian",
+   "topic": "perlite_roots_wait",
+   "look": "GD-Day-Natural",
+   "q": [
+    "potted herbs window light",
+    "analog clock"
+   ],
+   "alt": "112-22",
+   "lock": "REAL",
+   "claim": "C11"
+  },
+  {
+   "id": "112-26",
+   "t": "V",
+   "a": "Still, don't celebrate too soon — one inch is the cutoff",
+   "show": "Cận cảnh chậu đất nung perlite ẩm lộ chùm rễ trắng khỏe nổi bật",
+   "topic": "one_inch_roots",
+   "look": "GD-Day-Natural",
+   "files": [
+    "112-26.mp4"
+   ],
+   "p": "Macro crisp terracotta pot filled with damp white coarse perlite holding a vibrant green rosemary cutting revealing sturdy white fibrous roots. No text, no hands, no faces.",
+   "claim": "C12"
+  },
+  {
+   "id": "112-27",
+   "t": "S",
+   "a": "To see why Fix Three matters, picture where rosemary comes from",
+   "show": "Vách đá ven biển Địa Trung Hải đầy nắng gió và hơi sương biển tự nhiên",
+   "topic": "mediterranean_cliffs",
+   "look": "GD-Day-Natural",
+   "q": [
+    "mediterranean rocky cliff coast"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C13",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "FIX #3",
+    "title": "Dew of the Sea",
+    "subtitle": "Why dry rocky grit beats soggy potting soil",
+    "accent": "gold",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "112-28",
+   "t": "S",
+   "a": "Its old Latin name means dew of the sea, because it's built for dry",
+   "show": "Bờ biển đá vôi Địa Trung Hải ngập nắng vàng và bụi hương thảo khô thoáng",
+   "topic": "mediterranean_cliffs",
+   "look": "GD-Day-Natural",
+   "q": [
+    "rocky sea coast sunlight"
+   ],
+   "alt": "112-27",
+   "lock": "REAL",
+   "claim": "C13"
+  },
+  {
+   "id": "112-29",
+   "t": "S",
+   "a": "Here's why this works on potting day: move it into its own pot",
+   "show": "Cành hương thảo với chùm rễ trắng khoảng 1 inch đặt ngang cạnh chậu đất nung nhỏ chứa đất pha cát sỏi thoát nước tốt",
+   "topic": "one_inch_roots",
+   "look": "GD-Day-Natural",
+   "claim": "C12 C14",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "POTTING-UP CUTOFF",
+    "heroText": "1-INCH ROOTS",
+    "subText": "Move from water/perlite to snug clay pot",
+    "accent": "warm",
+    "icon": "check",
+    "position": "top-right",
+    "duration_s": 4.6
+   },
+   "q": [
+    "fresh rosemary cutting",
+    "plant roots water jar"
+   ],
+   "alt": "112-03",
+   "lock": "REAL"
+  },
+  {
+   "id": "112-30",
+   "t": "G",
+   "a": "Skip oversized pots that keep Mediterranean roots wet way too long",
+   "show": "Thẻ Remotion mặt cắt ngang chậu: Chậu quá to đất ướt úng thối rễ vs Chậu đất nung nhỏ vừa khít đất pha cát pH 6.5–7.0",
+   "topic": "pot_cross_section",
+   "look": "GD-Day-Natural",
+   "hold": 7.6,
+   "claim": "C14 C15",
+   "card": {
+    "kind": "cross_section",
+    "skin": "parchment",
+    "kicker": "POTTING DAY PHYSICS · FIX 03",
+    "title": "Oversized Wet Pot vs. Snug Clay Pot",
+    "subtitle": "Porous terracotta walls dry fast — never use heavy garden clay",
+    "badgeRight": "pH 6.5–7.0",
+    "source": "Iowa State · NC State · UDel · Penn State Extension",
+    "leftPot": {
+     "label": "Oversized Soggy Pot",
+     "badge": "STEM ROT",
+     "status": "bad",
+     "hasDrainHole": false,
+     "waterPoolPct": 45,
+     "saltCrust": false,
+     "showFlushArrows": false,
+     "metricPill": "NO OXYGEN",
+     "rootLabel": "Roots suffocate & rot",
+     "soilLabel": "Heavy Wet Garden Soil",
+     "callouts": [
+      {
+       "yPct": 0.24,
+       "title": "Excess Wet Soil",
+       "detail": "Holds water for weeks around small 1\" roots."
+      },
+      {
+       "yPct": 0.56,
+       "title": "Low Oxygen Pocket",
+       "detail": "Triggers root rot fungus fast after transplant."
+      },
+      {
+       "yPct": 0.84,
+       "title": "No Fast Drying",
+       "detail": "Plastic walls trap winter moisture inside."
+      }
+     ]
+    },
+    "rightPot": {
+     "label": "Snug Clay / Terracotta",
+     "badge": "HEALTHY",
+     "status": "good",
+     "hasDrainHole": true,
+     "waterPoolPct": 0,
+     "saltCrust": false,
+     "showFlushArrows": true,
+     "metricPill": "pH 6.5–7.0",
+     "rootLabel": "Fast airy root grip",
+     "soilLabel": "Sandy / Gravelly Mix",
+     "callouts": [
+      {
+       "yPct": 0.24,
+       "title": "Real Drainage Hole",
+       "detail": "Excess water exits fast after thorough soaking."
+      },
+      {
+       "yPct": 0.56,
+       "title": "Breathable Clay Walls",
+       "detail": "Terracotta wicks spare moisture out sideways."
+      },
+      {
+       "yPct": 0.84,
+       "title": "Light Sandy Mix",
+       "detail": "pH 6.5–7.0 · keep lightly moist, never soggy."
+      }
+     ]
+    },
+    "bottomSummary": "Wait for spring & summer to feed at 1/4–1/2 strength — heavy feeding dulls scent."
+   }
+  },
+  {
+   "id": "112-31",
+   "t": "S",
+   "a": "Fill it with light sandy or gravelly mix around pH six point five to seven",
+   "show": "Đổ đất tơi thoáng vào chậu đất nung nhỏ và đặt cây con vào ngay ngắn",
+   "topic": "clay_potting",
+   "look": "GD-Day-Natural",
+   "q": [
+    "terracotta pot sandy soil"
+   ],
+   "alt": "112-29",
+   "lock": "REAL",
+   "claim": "C14"
+  },
+  {
+   "id": "112-32",
+   "t": "S",
+   "a": "You'll want to save fertilizer for spring and summer at half or quarter strength",
+   "show": "Tưới nước nhẹ tay vào chậu đất nung nhỏ và đặt kệ chậu thảo mộc thoáng sáng",
+   "topic": "gentle_watering",
+   "look": "GD-Day-Natural",
+   "q": [
+    "watering terracotta pot indoor"
+   ],
+   "alt": "112-31",
+   "lock": "REAL",
+   "claim": "C15"
+  },
+  {
+   "id": "112-33",
+   "t": "S",
+   "a": "That brings us to Fix Four — keeping your rooted rosemary alive through winter",
+   "show": "Mùa đông nhìn qua cửa sổ phủ tuyết và cây thảo mộc đặt gần kính lạnh",
+   "topic": "winter_indoor_trap",
+   "look": "GD-Day-Natural",
+   "q": [
+    "winter snow window plants"
+   ],
+   "alt": "112-35",
+   "lock": "REAL",
+   "claim": "C16",
+   "chapter": {
+    "comp": "GardenChapterBadge",
+    "badge": "FIX #4",
+    "title": "Survive Winter",
+    "subtitle": "Why brown leaf tips trick gardeners into rot",
+    "accent": "danger",
+    "duration_s": 4.0
+   }
+  },
+  {
+   "id": "112-34",
+   "t": "S",
+   "a": "Here's the indoor trap: dry heated winter air dries needles out",
+   "show": "Chậu cây trong nhà bên máy tạo ẩm/cửa sổ mùa đông khô hanh",
+   "topic": "winter_indoor_trap",
+   "look": "GD-Day-Natural",
+   "q": [
+    "indoor potted plant dry winter"
+   ],
+   "alt": "112-32",
+   "lock": "REAL",
+   "claim": "C16",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "THE BROWN-TIP PARADOX",
+    "heroText": "DON'T SOAK IT",
+    "subText": "Brown tips = root rot OR dry heated air",
+    "accent": "warm",
+    "icon": "alert",
+    "position": "top-right",
+    "duration_s": 4.8
+   }
+  },
+  {
+   "id": "112-35",
+   "t": "S",
+   "a": "Keep the potting mix on the dry side between thorough waterings",
+   "show": "Đất trong chậu khô mặt trước khi tưới và chăm chậu đất nung đúng cách",
+   "topic": "clay_potting",
+   "look": "GD-Day-Natural",
+   "q": [
+    "checking potting soil moisture"
+   ],
+   "alt": "112-31",
+   "lock": "REAL",
+   "claim": "C16"
+  },
+  {
+   "id": "112-36",
+   "t": "S",
+   "a": "Next, give your rosemary real sun and moving air",
+   "show": "Cây thảo mộc ngoài trời tắm nắng trực tiếp và luống vườn sáng rỡ",
+   "topic": "sun_and_light",
+   "look": "GD-Day-Natural",
+   "q": [
+    "sunlit herb garden outdoor"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C17",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "LIGHT & AIRFLOW TARGET",
+    "heroText": "8+ HRS SUN",
+    "subText": "Or 12–16h LED @ 6–12\" · cool 50–55°F",
+    "accent": "green",
+    "icon": "sun",
+    "position": "top-right",
+    "duration_s": 4.8
+   }
+  },
+  {
+   "id": "112-37",
+   "t": "S",
+   "a": "If winter windows run dim, you'll do way better hanging a full-spectrum L-E-D",
+   "show": "Đèn trồng cây trong nhà và dãy chậu thảo mộc sáng thoáng không khí lưu thông",
+   "topic": "grow_light_indoor",
+   "look": "GD-Day-Natural",
+   "q": [
+    "indoor grow light plants"
+   ],
+   "alt": "112-36",
+   "lock": "REAL",
+   "claim": "C17"
+  },
+  {
+   "id": "112-38",
+   "t": "S",
+   "a": "Before planting out back come spring, check your hardiness map",
+   "show": "Bụi cây xanh ngoài vườn mùa đông có tuyết nhẹ phủ và sương giá sáng sớm",
+   "topic": "winter_frost_yard",
+   "look": "GD-Day-Natural",
+   "q": [
+    "frost evergreen shrub winter"
+   ],
+   "alt": "112-33",
+   "lock": "REAL",
+   "claim": "C18"
+  },
+  {
+   "id": "112-39",
+   "t": "G",
+   "a": "Outdoor winter hardiness splits right along Zone eight",
+   "show": "Thẻ Remotion CITE_ZONE #4: Phân vùng USDA mùa đông cho hương thảo (Standard Zones 8–10 vs UNL Zones 7–10 vs 'Arp' 1972 Zone 7a & Zone 6 che chắn)",
+   "topic": "usda_zones_card",
+   "look": "GD-Day-Natural",
+   "hold": 7.8,
+   "claim": "C18",
+   "card": {
+    "kind": "data_table",
+    "skin": "harvest",
+    "kicker": "USDA HARDINESS SPLIT · CITE ZONE #4",
+    "title": "Where Rosemary Survives Winter Outdoors",
+    "subtitle": "Soggy winter soil kills faster than cold air across every cold zone",
+    "badgeRight": "ZONES 6–10",
+    "source": "NC State · Penn State · Illinois · Wisconsin · UNL Extension",
+    "activeRow": 1,
+    "rows": [
+     {
+      "label": "Zones 8–10 (Standard)",
+      "detail": "NC State · Penn State · Illinois · Wisconsin",
+      "value": "OUTDOORS",
+      "status": "good",
+      "takeaway": "Needs sharp drainage and 6+ hrs direct sun year-round."
+     },
+     {
+      "label": "Zone 7–10 (UNL Note)",
+      "detail": "Nebraska Extension: sharp-draining beds",
+      "value": "BORDERLINE",
+      "status": "warn",
+      "takeaway": "'Arp' (1972, Texas) reaches Zone 7a & sheltered Zone 6 walls."
+     },
+     {
+      "label": "Below Zone 8 (Grocery)",
+      "detail": "Standard/store-pack rosemary in containers",
+      "value": "BRING INSIDE",
+      "status": "bad",
+      "takeaway": "Move pots indoors 2–3 wks before first fall frost — skip digging up."
+     }
+    ],
+    "footerCallout": "Sheltered Zone 6 'Arp': plant against south/west brick wall + 5–6\" wood-chip mulch."
+   }
+  },
+  {
+   "id": "112-40",
+   "t": "S",
+   "a": "Back in nineteen seventy-two, herb grower Madalene Hill found a cold-tough upright shrub",
+   "show": "Trải lớp mulch dăm gỗ dày quanh gốc cây cạnh tường đá/gạch chắn gió mùa đông",
+   "topic": "arp_mulch_wall",
+   "look": "GD-Day-Natural",
+   "q": [
+    "wood chip mulch garden wall"
+   ],
+   "alt": "112-38",
+   "lock": "REAL",
+   "claim": "C18",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "COLD-HARDY FIND · 1972",
+    "heroText": "'ARP' ROSEMARY",
+    "subText": "Zone 7a · sheltered Zone 6 + 5–6\" mulch",
+    "accent": "warm",
+    "icon": "sun",
+    "position": "top-right",
+    "duration_s": 4.8
+   }
+  },
+  {
+   "id": "112-41",
+   "t": "S",
+   "a": "Even there, soggy winter soil kills faster than cold air",
+   "show": "Cành lá thường xanh phủ băng tuyết ngoài trời và vườn phủ tuyết dày",
+   "topic": "winter_frost_yard",
+   "look": "GD-Day-Natural",
+   "q": [
+    "snowy winter shrubs garden"
+   ],
+   "alt": "112-38",
+   "lock": "REAL",
+   "claim": "C18"
+  },
+  {
+   "id": "112-42",
+   "t": "S",
+   "a": "Two quick questions once your new plants take off",
+   "show": "Tay tỉa nhẹ ngọn thảo mộc xanh non giúp bụi cây mọc tròn gọn",
+   "topic": "pinching_tips",
+   "look": "GD-Day-Natural",
+   "q": [
+    "pinching herb tips scissors"
+   ],
+   "alt": "112-04",
+   "lock": "REAL",
+   "claim": "C02",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "SHAPING RULE",
+    "heroText": "MAX 20% CUT",
+    "subText": "Pinch soft tips only — skip bare old wood",
+    "accent": "green",
+    "icon": "check",
+    "position": "top-right",
+    "duration_s": 4.6
+   }
+  },
+  {
+   "id": "112-43",
+   "t": "G",
+   "a": "And what if a curious dog or cat nibbles a sprig on the windowsill?",
+   "show": "Thẻ Remotion ASPCA: Rosemary an toàn (Non-Toxic) với chó, mèo và ngựa — lưu ý giữ tinh dầu đậm đặc xa thú cưng",
+   "topic": "aspca_pet_card",
+   "look": "GD-Day-Natural",
+   "hold": 7.0,
+   "claim": "C19",
+   "card": {
+    "kind": "source_spotlight",
+    "skin": "parchment",
+    "kicker": "PET SAFETY CHECK · ASPCA VERIFIED",
+    "title": "Is Rosemary Safe Around Dogs & Cats?",
+    "subtitle": "Salvia rosmarinus · Fresh garden foliage vs. concentrated oil",
+    "badgeRight": "NON-TOXIC",
+    "source": "ASPCA Animal Poison Control · Toxic & Non-Toxic Plants Database",
+    "institution": "ASPCA Animal Poison Control",
+    "docCode": "Rosemary (Salvia rosmarinus)",
+    "docSubtitle": "Verified Live: Non-Toxic Database",
+    "stampLabel": "PET SAFE",
+    "excerptBefore": "The ASPCA lists fresh rosemary plants as ",
+    "highlightedQuote": "non-toxic to dogs, cats, and horses — suitable for sunny kitchen windowsills.",
+    "excerptAfter": " Keep concentrated essential oils strictly away from pets.",
+    "takeawayLabel": "SIMPLE HOUSEHOLD RULE",
+    "takeawayHeadline": "Fresh Foliage OK · Essential Oils Out of Reach",
+    "takeawayPoints": [
+     "Do not let pets chew large handfuls of fibrous needles (stomach upset)",
+     "Keep concentrated rosemary essential oil bottles sealed & away from pets",
+     "ASPCA 24/7 Helpline: (888) 426-4435 (consultation fee may apply)"
+    ],
+    "rightFooter": "Verified live at aspca.org — Salvia rosmarinus"
+   }
+  },
+  {
+   "id": "112-44",
+   "t": "S",
+   "a": "Good news: the A-S-P-C-A lists rosemary plants as safe for dogs, cats, and horses",
+   "show": "Mèo nằm ngoan trên bệ cửa sổ nắng và chó thư giãn ngoài vườn sạch cạnh cây xanh (không chai tinh dầu, không nhai lá)",
+   "topic": "pets_safe_yard",
+   "look": "GD-Day-Natural",
+   "q": [
+    "cat sunny windowsill",
+    "dog backyard garden"
+   ],
+   "alt": "112-03",
+   "lock": "REAL",
+   "claim": "C19"
+  },
+  {
+   "id": "112-45",
+   "t": "G",
+   "a": "Tonight, wipe your shears clean, snip a four-to-six-inch flower-free tip",
+   "show": "Thẻ Remotion tóm tắt 4 bước/lỗi cần tránh để giâm hương thảo không bị thối gốc",
+   "topic": "summary_4fixes",
+   "look": "GD-Day-Natural",
+   "hold": 7.6,
+   "claim": "C02 C03 C06 C12 C14 C16",
+   "card": {
+    "kind": "timeline_cycle",
+    "skin": "harvest",
+    "kicker": "YOUR 4-FIX ROSEMARY PLAN",
+    "title": "From Cutting to Thriving Bush — Zero Stem Rot",
+    "subtitle": "Clean shears tonight · aerated roots · snug clay · dry winter soil",
+    "badgeRight": "TONIGHT'S STEP",
+    "source": "Penn State · Illinois · SDSU · Iowa State · NC State · ASPCA",
+    "steps": [
+     {
+      "tag": "FIX 1 · PREP",
+      "heading": "Green Tip & Clean Gear",
+      "metric": "4–6\" Bare",
+      "detail": "Alcohol shears, 10% bleach pots, strip lower half leaves completely.",
+      "accent": "warm"
+     },
+     {
+      "tag": "FIX 2 · MEDIA",
+      "heading": "Water or 50:50 Perlite",
+      "metric": "10–20d Heat",
+      "detail": "Zero leaves in water; or damp perlite-peat + vented bag at 70–75°F.",
+      "accent": "green"
+     },
+     {
+      "tag": "FIX 3–4 · POT",
+      "heading": "1\" Roots → Snug Clay",
+      "metric": "Dry Winter",
+      "detail": "Sandy mix pH 6.5–7.0, 8+ hrs sun/LED, resist soaking brown winter tips.",
+      "accent": "green"
+     }
+    ],
+    "loopBackLabel": "Tonight: wipe shears · cut below a node · strip the lower half · start clean"
+   }
+  },
+  {
+   "id": "112-46",
+   "t": "V",
+   "a": "Want the full perlite propagation box setup for more free backyard cuttings?",
+   "show": "End Screen thoáng sạch: chậu đất nung perlite trắng ẩm lộ rễ khỏe đặt gọn 1/3 trái, 2/3 phải tường kem mờ sạch gắn thẻ Part 1 (9qcpNPXL4f8)",
+   "topic": "end_screen_part1",
+   "look": "GD-Golden-Hour",
+   "files": [
+    "112-46.mp4"
+   ],
+   "p": "Clean YouTube end-screen frame: terracotta pot with damp white perlite and healthy rooted rosemary cutting cleanly in left third; calm uncluttered softly blurred warm cream space across right two-thirds. No text, no hands, no faces.",
+   "claim": "C06",
+   "overlay": {
+    "comp": "GardenStatOverlay",
+    "mode": "stat",
+    "kicker": "WATCH PART 1 NEXT",
+    "heroText": "PERLITE PROP BOX",
+    "subText": "50 plants free · stop water-rooting rot →",
+    "accent": "warm",
+    "icon": "check",
+    "position": "top-right",
+    "duration_s": 6.5
+   }
+  }
+ ]
+}
